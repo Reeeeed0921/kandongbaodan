@@ -2,6 +2,38 @@
 
 基于 FastAPI 的 Python 服务，提供账号与保单归属、PDF 解析与 OCR、条款检索、摘要与问答、理赔核验及雷达发现等能力。前端位于 [`../frontend/`](../frontend/README.md)，后端专题文档统一放在 [`../docs/backend/`](../docs/backend/README.md)。
 
+## LLM
+
+后端通过 OpenAI 兼容接口调用 DeepSeek。各功能共用 `DEEPSEEK_MODEL`，具体实现见 [app/llm](app/llm/)。
+
+| 功能 | 模型处理的内容 | 实现 |
+| --- | --- | --- |
+| 保单摘要 | 根据条款证据整理保障、限制和待核实事项 | [摘要生成](app/llm/summary_deepseek.py) |
+| 条款问答 | 结合用户问题和检索到的条款片段生成回答 | [问答生成](app/llm/deepseek_provider.py) |
+| 销售说法核验 | 对照保单证据判断说法是否有依据 | [说法核验](app/llm/claim_deepseek.py) |
+| 保险雷达 | 筛选抓取的文章，解释事件与保单的关联 | [文章筛选](app/llm/radar_discovery.py)、[关联解读](app/llm/radar_explanation_deepseek.py) |
+
+### 配置与验证
+
+1. 在仓库根目录执行 `cp -n backend/.env.example backend/.env`。已有文件时直接编辑，保留其他业务配置。
+2. 在后端 `.env` 中填写自己的 `DEEPSEEK_API_KEY`，核对以下配置并重启后端。已导出的同名环境变量优先。请勿将密钥提交到 Git 或写入前端。
+
+```dotenv
+LLM_PROVIDER=deepseek
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-flash
+DEEPSEEK_API_KEY=
+```
+
+3. 使用完整 Mac 包时，运行根目录的 `检查运行环境.command`。脚本会联网查询模型列表及账户余额。请明确设置模型名，因为省略时[后端](app/config.py)默认使用 `deepseek-v4-pro`，而[检查脚本](../scripts/mac/mac_runtime.py)默认检查 `deepseek-flash`。若模型不可用，请改为账户支持的模型 ID。
+4. 用公开条款提问，例如“这份合同的等待期是多久？请标出页码”。对照原文核对答案与引用。环境检查只验证连接和配置，实际生成可能产生费用。
+
+### 外部服务与数据范围
+
+- **DeepSeek** 会收到生成所需的问题、待核验说法、条款证据或雷达材料。雷达另用 [Search 和 Fetch](app/services/radar_web.py) 发送搜索词和网页地址。`DEEPSEEK_SEARCH_API_KEY`、`DEEPSEEK_FETCH_API_KEY` 留空时复用主密钥。
+- **检索重排** 默认使用 SiliconFlow 的 `BAAI/bge-reranker-v2-m3`。启用云端重排需配置 `SILICONFLOW_API_KEY`，查询和候选片段会发往该服务。要在本机重排，可准备对应权重并设置 `RERANKER_PROVIDER=local_bge`。
+- **测试范围** 设为 `LLM_PROVIDER=fake` 只会替换[问答生成器](app/llm/factory.py)。摘要、核验、雷达和检索重排仍可能联网。测试请使用公开或脱敏材料。
+
 ## 支付宝网页收款
 
 已接入官方 `alipay-sdk-python`，提供网页下单、交易查询、关闭、退款、退款查询、异步通知和支付结果页。安装或更新后端依赖后重启服务。
