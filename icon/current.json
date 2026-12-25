@@ -1,0 +1,13 @@
+{
+  "version": "3e864df11ddf",
+  "master_sha256": "3e864df11ddf00d870c4022b7345816dd8a9f360a261092d4fbee194af78ec7f",
+  "master": "source/master.png",
+  "exports": "exports/3e864df11ddf",
+  "archive": "package/icons.tar.gz",
+  "sizes": [
+    64,
+    180,
+    192,
+    512
+  ]
+}

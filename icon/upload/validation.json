@@ -1,0 +1,11 @@
+{
+  "widget_regression_tests_passed": 34,
+  "preview_export": "actual widget screenshot",
+  "production_build": "passed",
+  "combined_upload_and_navigation_package": "verified",
+  "transparent_pngs": "3 verified",
+  "backup_and_rollback": "passed",
+  "server_deployed": true,
+  "online_main_js_and_all_upload_images_verified": true,
+  "browser_render_status": "blocked: incorrect application/octet-stream MIME on WASM; repair prepared, awaiting password authentication"
+}

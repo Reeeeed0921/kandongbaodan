@@ -1,0 +1,308 @@
+[
+  {
+    "case_id": "cpic_jindian_rensheng",
+    "filename": "cpic_jindian_rensheng.pdf",
+    "product_name": "金典人生重大疾病保险",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "327f4cc3-dc94-4190-a3f1-a8633fbee4b1",
+          "original_filename": "cpic_jindian_rensheng.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 551113,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 8.66,
+        "response": {
+          "policy_id": "327f4cc3-dc94-4190-a3f1-a8633fbee4b1",
+          "status": "parsed",
+          "page_count": 44,
+          "total_characters": 51923,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "327f4cc3-dc94-4190-a3f1-a8633fbee4b1",
+          "status": "chunked",
+          "chunk_count": 77,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 61086
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 59.78,
+        "response": {
+          "policy_id": "327f4cc3-dc94-4190-a3f1-a8633fbee4b1",
+          "indexed_chunks": 77,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "327f4cc3-dc94-4190-a3f1-a8633fbee4b1"
+  },
+  {
+    "case_id": "chinalife_zhengbao_hezuo",
+    "filename": "chinalife_zhengbao_hezuo.pdf",
+    "product_name": "国寿重大疾病保险(政保合作版)(A款)",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "b6f7f9fe-ac83-44da-8114-8c20297167a0",
+          "original_filename": "chinalife_zhengbao_hezuo.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 387582,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 0.05,
+        "response": {
+          "policy_id": "b6f7f9fe-ac83-44da-8114-8c20297167a0",
+          "status": "parsed",
+          "page_count": 9,
+          "total_characters": 11499,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "b6f7f9fe-ac83-44da-8114-8c20297167a0",
+          "status": "chunked",
+          "chunk_count": 17,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 13427
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 19.05,
+        "response": {
+          "policy_id": "b6f7f9fe-ac83-44da-8114-8c20297167a0",
+          "indexed_chunks": 17,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "b6f7f9fe-ac83-44da-8114-8c20297167a0"
+  },
+  {
+    "case_id": "chinalife_kangning_xiangban",
+    "filename": "chinalife_kangning_xiangban.pdf",
+    "product_name": "国寿康宁相伴重大疾病保险",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "0f1eae65-2c22-4047-8915-19c8b7d1b8b1",
+          "original_filename": "chinalife_kangning_xiangban.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 773850,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 0.1,
+        "response": {
+          "policy_id": "0f1eae65-2c22-4047-8915-19c8b7d1b8b1",
+          "status": "parsed",
+          "page_count": 41,
+          "total_characters": 52416,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "0f1eae65-2c22-4047-8915-19c8b7d1b8b1",
+          "status": "chunked",
+          "chunk_count": 77,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 61576
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 55.48,
+        "response": {
+          "policy_id": "0f1eae65-2c22-4047-8915-19c8b7d1b8b1",
+          "indexed_chunks": 77,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "0f1eae65-2c22-4047-8915-19c8b7d1b8b1"
+  },
+  {
+    "case_id": "nci_dawanqu_chongji",
+    "filename": "nci_dawanqu_chongji.pdf",
+    "product_name": "粤港澳大湾区深圳专属一年期重大疾病保险",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "1236b1c3-54b6-4397-a0f2-4897d34ef248",
+          "original_filename": "nci_dawanqu_chongji.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 660111,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 0.04,
+        "response": {
+          "policy_id": "1236b1c3-54b6-4397-a0f2-4897d34ef248",
+          "status": "parsed",
+          "page_count": 14,
+          "total_characters": 15223,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "1236b1c3-54b6-4397-a0f2-4897d34ef248",
+          "status": "chunked",
+          "chunk_count": 23,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 17876
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 22.6,
+        "response": {
+          "policy_id": "1236b1c3-54b6-4397-a0f2-4897d34ef248",
+          "indexed_chunks": 23,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "1236b1c3-54b6-4397-a0f2-4897d34ef248"
+  },
+  {
+    "case_id": "taikang_anxin_gaoduan_yiliao",
+    "filename": "taikang_anxin_gaoduan_yiliao.pdf",
+    "product_name": "泰康安心有约高端医疗保险",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "64d23189-ff99-4f8a-9d7e-49723fcecc25",
+          "original_filename": "taikang_anxin_gaoduan_yiliao.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 915205,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 0.08,
+        "response": {
+          "policy_id": "64d23189-ff99-4f8a-9d7e-49723fcecc25",
+          "status": "parsed",
+          "page_count": 22,
+          "total_characters": 32364,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "64d23189-ff99-4f8a-9d7e-49723fcecc25",
+          "status": "chunked",
+          "chunk_count": 48,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 38025
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 40.88,
+        "response": {
+          "policy_id": "64d23189-ff99-4f8a-9d7e-49723fcecc25",
+          "indexed_chunks": 48,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "64d23189-ff99-4f8a-9d7e-49723fcecc25"
+  },
+  {
+    "case_id": "pingan_henghuang_jinsheng_nianjin",
+    "filename": "pingan_henghuang_jinsheng_nianjin.pdf",
+    "product_name": "平安恒耀金生年金保险(分红型)",
+    "steps": {
+      "upload": {
+        "http": 200,
+        "duration_s": 0.01,
+        "response": {
+          "policy_id": "06111b28-f84c-4a08-a929-68025a547330",
+          "original_filename": "pingan_henghuang_jinsheng_nianjin.pdf",
+          "content_type": "application/pdf",
+          "size_bytes": 692996,
+          "status": "uploaded"
+        }
+      },
+      "parse": {
+        "http": 200,
+        "duration_s": 0.05,
+        "response": {
+          "policy_id": "06111b28-f84c-4a08-a929-68025a547330",
+          "status": "parsed",
+          "page_count": 8,
+          "total_characters": 8348,
+          "needs_ocr": false
+        }
+      },
+      "chunk": {
+        "http": 200,
+        "duration_s": 0.0,
+        "response": {
+          "policy_id": "06111b28-f84c-4a08-a929-68025a547330",
+          "status": "chunked",
+          "chunk_count": 13,
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "total_characters": 9795
+        }
+      },
+      "index": {
+        "http": 200,
+        "duration_s": 17.8,
+        "response": {
+          "policy_id": "06111b28-f84c-4a08-a929-68025a547330",
+          "indexed_chunks": 13,
+          "status": "indexed"
+        }
+      }
+    },
+    "policy_id": "06111b28-f84c-4a08-a929-68025a547330"
+  }
+]

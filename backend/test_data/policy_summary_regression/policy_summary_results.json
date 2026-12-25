@@ -1,0 +1,949 @@
+{
+  "meta": {
+    "phase": "9.8",
+    "evaluator": "adjudicated",
+    "api_key_present": true,
+    "siliconflow_key_present": true
+  },
+  "metrics": {
+    "fact_status_accuracy": 0.96,
+    "fact_value_accuracy_raw": 0.8261,
+    "fact_value_accuracy_normalized": 1.0,
+    "citation_invalid_count": 0,
+    "hallucinated_fact_count": 0,
+    "missing_fact_count": 1,
+    "false_found_count": 0,
+    "core_coverage_recall": 1.0,
+    "core_exclusion_recall": 1.0
+  },
+  "rows": [
+    {
+      "case_id": "cpic_jindian_rensheng",
+      "policy_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 86.223,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "金典人生重大疾病保险",
+          "pred_value": "金典人生重大疾病保险",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国太平洋人寿保险股份有限公司",
+          "pred_value": "中国太平洋人寿保险股份有限公司",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "终身",
+          "pred_value": "终身",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "cooling_off_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "15日",
+          "pred_value": "15日",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "故意行为/违法导致的保险事故免责",
+          "hit": true
+        },
+        {
+          "semantic_label": "遗传性/先天性疾病免责",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 76.905,
+      "prompt_tokens": 8625,
+      "completion_tokens": 7495,
+      "insurer_pred": {
+        "status": "found",
+        "value": "中国太平洋人寿保险股份有限公司",
+        "citations": [
+          {
+            "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00000",
+            "page_start": 1,
+            "page_end": 1
+          }
+        ]
+      },
+      "exclusions_full": [
+        {
+          "title": "故意行为免责",
+          "summary": "投保人故意杀害或伤害被保险人、被保险人故意犯罪、故意自伤、2年内自杀等，保险公司不承担保险责任。",
+          "citations": [
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00006",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00007",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ]
+        },
+        {
+          "title": "滥用药物与交通违法",
+          "summary": "被保险人服用、吸食或注射毒品，酒后驾驶、无合法有效驾驶证驾驶或驾驶无有效行驶证机动车，保险公司不承担保险责任。",
+          "citations": [
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00006",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00007",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ]
+        },
+        {
+          "title": "战争与核风险",
+          "summary": "战争、军事冲突、暴乱、武装叛乱，核爆炸、核辐射或核污染导致的事故，保险公司不承担保险责任。",
+          "citations": [
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00006",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00007",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ]
+        },
+        {
+          "title": "遗传性疾病与先天畸形",
+          "summary": "因遗传性疾病、先天性畸形、变形或染色体异常导致的疾病，保险公司不承担疾病类保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00007",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ]
+        },
+        {
+          "title": "艾滋病",
+          "summary": "被保险人感染艾滋病病毒或患艾滋病，保险公司不承担疾病类保险金责任，但经输血或职业关系导致的感染除外。",
+          "citations": [
+            {
+              "chunk_id": "d00fecb5-cb7c-47ea-b30a-d79170ebeb36-c00007",
+              "page_start": 4,
+              "page_end": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "chinalife_zhengbao_hezuo",
+      "policy_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 73.344,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "国寿重大疾病保险(政保合作版)(A款)",
+          "pred_value": "国寿重大疾病保险（政保合作版）（A款）利益条款",
+          "status_match": true,
+          "value_match_raw": false,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国人寿保险股份有限公司",
+          "pred_value": "中国人寿保险股份有限公司",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "一年",
+          "pred_value": "1年",
+          "status_match": true,
+          "value_match_raw": false,
+          "value_match_norm": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "故意行为/违法导致的保险事故免责",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 64.857,
+      "prompt_tokens": 5604,
+      "completion_tokens": 6685,
+      "insurer_pred": {
+        "status": "found",
+        "value": "中国人寿保险股份有限公司",
+        "citations": [
+          {
+            "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00000",
+            "page_start": 1,
+            "page_end": 1
+          }
+        ]
+      },
+      "exclusions_full": [
+        {
+          "title": "投保人故意杀害、故意伤害",
+          "summary": "投保人对被保险人的故意杀害、故意伤害导致被保险人患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "被保险人故意自伤、故意犯罪或抗拒依法采取的刑事强制措施",
+          "summary": "因被保险人故意自伤、故意犯罪或抗拒依法采取的刑事强制措施导致患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "服用、吸食或注射毒品",
+          "summary": "因被保险人服用、吸食或注射毒品导致患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "酒后驾驶、无合法有效驾驶证驾驶或驾驶无合法有效行驶证的机动车",
+          "summary": "因被保险人酒后驾驶、无合法有效驾驶证驾驶或驾驶无合法有效行驶证的机动车导致患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "感染艾滋病病毒或患艾滋病",
+          "summary": "因被保险人感染艾滋病病毒或患艾滋病导致患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "战争、军事冲突、暴乱或武装叛乱",
+          "summary": "因战争、军事冲突、暴乱或武装叛乱导致被保险人患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "核爆炸、核辐射或核污染",
+          "summary": "因核爆炸、核辐射或核污染导致被保险人患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "遗传性疾病、先天性畸形、变形或染色体异常",
+          "summary": "因遗传性疾病，先天性畸形、变形或染色体异常导致被保险人患重大疾病，保险公司不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "7238c384-b9d6-4be9-b3bf-ce2d422f520d-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "chinalife_kangning_xiangban",
+      "policy_id": "5e3880cf-1107-4a46-abc7-9f40632f283b",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 135.177,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "国寿康宁相伴重大疾病保险",
+          "pred_value": "国寿康宁相伴重大疾病保险",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国人寿保险股份有限公司",
+          "pred_value": "中国人寿保险股份有限公司",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "cooling_off_period": {
+          "gold_status": "not_found",
+          "pred_status": "not_found",
+          "gold_value": null,
+          "pred_value": null,
+          "status_match": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "故意行为/违法导致的保险事故免责",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 127.09,
+      "prompt_tokens": 8019,
+      "completion_tokens": 12612,
+      "insurer_pred": {
+        "status": "found",
+        "value": "中国人寿保险股份有限公司",
+        "citations": [
+          {
+            "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00076",
+            "page_start": 41,
+            "page_end": 41
+          }
+        ]
+      },
+      "exclusions_full": [
+        {
+          "title": "投保人故意杀害、故意伤害",
+          "summary": "导致被保险人身故或发生重大疾病、轻度疾病、特定疾病、少儿疾病的，本公司不承担给付责任。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00060",
+              "page_start": 30,
+              "page_end": 31
+            },
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "被保险人故意犯罪、抗拒刑事强制措施、故意自伤或两年内自杀",
+          "summary": "导致身故或疾病，免除责任。但被保险人自杀时为无民事行为能力人的除外。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00060",
+              "page_start": 30,
+              "page_end": 31
+            },
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "吸毒、酒驾、无证驾驶、驾驶无有效行驶证机动车",
+          "summary": "被保险人服用、吸食或注射毒品，或酒后驾驶、无合法有效驾驶证驾驶，或驾驶无合法有效行驶证的机动车导致保险事故，免除责任。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00060",
+              "page_start": 30,
+              "page_end": 31
+            },
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "感染艾滋病病毒或患艾滋病",
+          "summary": "因感染艾滋病病毒或患艾滋病导致重大疾病、轻度疾病、特定疾病、少儿疾病，免除责任。身故责任未列此项。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "战争、军事冲突、暴乱或武装叛乱",
+          "summary": "因上述原因导致身故或疾病，免除责任。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00060",
+              "page_start": 30,
+              "page_end": 31
+            },
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "核爆炸、核辐射或核污染",
+          "summary": "因核爆炸、核辐射或核污染导致身故或疾病，免除责任。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00060",
+              "page_start": 30,
+              "page_end": 31
+            },
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        },
+        {
+          "title": "遗传性疾病、先天性畸形等",
+          "summary": "因遗传性疾病、先天性畸形、变形或染色体异常导致重大疾病等，免除责任。但有部分疾病例外（如严重肌营养不良症等）。",
+          "citations": [
+            {
+              "chunk_id": "5e3880cf-1107-4a46-abc7-9f40632f283b-c00059",
+              "page_start": 30,
+              "page_end": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "nci_dawanqu_chongji",
+      "policy_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 131.373,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "粤港澳大湾区深圳专属一年期重大疾病保险",
+          "pred_value": "新华人寿保险股份有限公司粤港澳大湾区深圳专属一年期重大疾病保险",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "新华人寿保险股份有限公司",
+          "pred_value": "新华人寿保险股份有限公司",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "waiting_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "90日",
+          "pred_value": "90日",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "故意行为/违法导致的保险事故免责",
+          "hit": true
+        },
+        {
+          "semantic_label": "遗传性/先天性疾病免责",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 123.137,
+      "prompt_tokens": 5726,
+      "completion_tokens": 12936,
+      "insurer_pred": {
+        "status": "found",
+        "value": "新华人寿保险股份有限公司",
+        "citations": [
+          {
+            "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00000",
+            "page_start": 1,
+            "page_end": 2
+          },
+          {
+            "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00001",
+            "page_start": 1,
+            "page_end": 2
+          }
+        ]
+      },
+      "exclusions_full": [
+        {
+          "title": "既往重大疾病不再次赔付",
+          "summary": "被保险人在合同生效前已发生某重大疾病，合同生效后再次发生该重大疾病的，不承担重大疾病保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00001",
+              "page_start": 1,
+              "page_end": 2
+            }
+          ]
+        },
+        {
+          "title": "投保人的故意杀害、故意伤害",
+          "summary": "因投保人对被保险人故意杀害、故意伤害导致发生重大疾病的，不承担给付保险金责任；发生该情形合同终止，向被保险人退还现金价值。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00003",
+              "page_start": 3,
+              "page_end": 3
+            },
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00004",
+              "page_start": 3,
+              "page_end": 4
+            }
+          ]
+        },
+        {
+          "title": "故意犯罪或抗拒依法采取的刑事强制措施",
+          "summary": "因被保险人故意犯罪或抗拒依法采取的刑事强制措施导致发生重大疾病的，不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00003",
+              "page_start": 3,
+              "page_end": 3
+            }
+          ]
+        },
+        {
+          "title": "故意自伤或合同成立2年内自杀",
+          "summary": "因被保险人故意自伤，或自合同成立之日起2年内自杀导致重大疾病的，不承担给付保险金责任；自杀时无民事行为能力除外。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00003",
+              "page_start": 3,
+              "page_end": 3
+            }
+          ]
+        },
+        {
+          "title": "毒品及交通违法",
+          "summary": "因服用、吸食、注射毒品，或酒后驾驶、无合法有效驾驶证驾驶、驾驶无合法有效行驶证机动车导致重大疾病的，不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00003",
+              "page_start": 3,
+              "page_end": 3
+            },
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00004",
+              "page_start": 3,
+              "page_end": 4
+            },
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00005",
+              "page_start": 4,
+              "page_end": 4
+            }
+          ]
+        },
+        {
+          "title": "感染艾滋病病毒或患艾滋病",
+          "summary": "因感染艾滋病病毒或患艾滋病导致重大疾病的，不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00004",
+              "page_start": 3,
+              "page_end": 4
+            }
+          ]
+        },
+        {
+          "title": "战争、暴乱及核危险",
+          "summary": "因战争、军事冲突、暴乱或武装叛乱，或核爆炸、核辐射或核污染导致重大疾病的，不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00004",
+              "page_start": 3,
+              "page_end": 4
+            }
+          ]
+        },
+        {
+          "title": "遗传性疾病、先天畸形等",
+          "summary": "因遗传性疾病、先天性畸形、变形或染色体异常导致重大疾病的，不承担给付保险金责任。",
+          "citations": [
+            {
+              "chunk_id": "bef8b53e-3354-40a1-8e43-d8e3c54cbe52-c00004",
+              "page_start": 3,
+              "page_end": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "policy_id": "2e67743f-8b68-4b99-ba62-31bd372852ef",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 60.317,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "泰康安心有约高端医疗保险",
+          "pred_value": "有约高端医疗保险",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "not_found",
+          "gold_value": "泰康人寿保险股份有限公司",
+          "pred_value": null,
+          "status_match": false
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "medical",
+          "pred_value": "medical",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "一年",
+          "pred_value": "1年",
+          "status_match": true,
+          "value_match_raw": false,
+          "value_match_norm": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "既往症/特别约定除外免责",
+          "hit": true
+        },
+        {
+          "semantic_label": "遗传性/先天性疾病免责",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [
+        "insurer"
+      ],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 51.316,
+      "prompt_tokens": 8977,
+      "completion_tokens": 4804,
+      "insurer_pred": {
+        "status": "not_found",
+        "value": null,
+        "citations": []
+      },
+      "exclusions_full": [
+        {
+          "title": "既往症及特别约定除外疾病",
+          "summary": "未书面告知的既往症、合同特别约定除外的疾病导致的医疗费用不承担给付责任。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00013",
+              "page_start": 7,
+              "page_end": 7
+            }
+          ]
+        },
+        {
+          "title": "遗传性疾病、先天性畸形",
+          "summary": "遗传性疾病、先天性畸形、变形和染色体异常（以ICD-10为准）导致的医疗费用免责。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            }
+          ]
+        },
+        {
+          "title": "美容、整形及非医学必需项目",
+          "summary": "美容、减肥、丰胸缩胸、脱发治疗、矫形、非意外所致整容手术等费用不赔。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            }
+          ]
+        },
+        {
+          "title": "故意行为及违法情形",
+          "summary": "故意自伤、故意犯罪、抗拒刑事强制措施、自杀、醉酒、吸毒、无证驾驶等不赔。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            }
+          ]
+        },
+        {
+          "title": "高风险运动",
+          "summary": "潜水、滑水、跳伞、攀岩、蹦极、赛车等高风险运动导致的医疗费用免责。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            }
+          ]
+        },
+        {
+          "title": "境外停留超90日部分费用（计划三至六）",
+          "summary": "计划三至六被保险人每保险期间在中国境外国家或地区停留累计超过90日的，超过部分不承担境外治疗费用。",
+          "citations": [
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00014",
+              "page_start": 7,
+              "page_end": 8
+            },
+            {
+              "chunk_id": "2e67743f-8b68-4b99-ba62-31bd372852ef-c00013",
+              "page_start": 7,
+              "page_end": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "policy_id": "dd4839a7-b191-4e7a-a340-40b72d0a232d",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 69.301,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "平安恒耀金生年金保险(分红型)",
+          "pred_value": "平安恒耀金生年金保险（分红型）",
+          "status_match": true,
+          "value_match_raw": false,
+          "value_match_norm": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国平安人寿保险股份有限公司",
+          "pred_value": "中国平安人寿保险股份有限公司",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "annuity",
+          "pred_value": "annuity",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        },
+        "cooling_off_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "20日",
+          "pred_value": "20日",
+          "status_match": true,
+          "value_match_raw": true,
+          "value_match_norm": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "exclusion_detail": [
+        {
+          "semantic_label": "身故责任免除",
+          "hit": true
+        }
+      ],
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 61.203,
+      "prompt_tokens": 6337,
+      "completion_tokens": 5769,
+      "insurer_pred": {
+        "status": "found",
+        "value": "中国平安人寿保险股份有限公司",
+        "citations": [
+          {
+            "chunk_id": "dd4839a7-b191-4e7a-a340-40b72d0a232d-c00001",
+            "page_start": 1,
+            "page_end": 2
+          }
+        ]
+      },
+      "exclusions_full": [
+        {
+          "title": "投保人故意杀害、伤害被保险人不赔",
+          "summary": "投保人对被保险人故意杀害、故意伤害导致身故，不承担给付责任",
+          "citations": [
+            {
+              "chunk_id": "dd4839a7-b191-4e7a-a340-40b72d0a232d-c00003",
+              "page_start": 2,
+              "page_end": 3
+            }
+          ]
+        },
+        {
+          "title": "被保险人故意犯罪、自杀、吸毒、酒驾等不赔",
+          "summary": "被保险人故意犯罪、抗拒刑事强制措施、2年内自杀（无民事行为能力除外）、吸毒、酒后驾驶机动车导致身故，不承担给付责任",
+          "citations": [
+            {
+              "chunk_id": "dd4839a7-b191-4e7a-a340-40b72d0a232d-c00003",
+              "page_start": 2,
+              "page_end": 3
+            }
+          ]
+        },
+        {
+          "title": "战争、核爆炸等不赔",
+          "summary": "战争、军事冲突、暴乱或武装叛乱，核爆炸、核辐射或核污染导致被保险人身故，不承担给付责任",
+          "citations": [
+            {
+              "chunk_id": "dd4839a7-b191-4e7a-a340-40b72d0a232d-c00003",
+              "page_start": 2,
+              "page_end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

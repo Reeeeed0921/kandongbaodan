@@ -1,0 +1,14 @@
+{
+  "backend_http": 200,
+  "fresh_test_login": true,
+  "empty_personal_policy_list": true,
+  "authenticated_radar_restore": true,
+  "anonymous_radar_denied": true,
+  "frontend_http": 200,
+  "packaged_web_served_exactly": true,
+  "html_no_store": true,
+  "native_mac_execution_verified": false,
+  "used_installed_windows_dependencies": true,
+  "external_paid_api_calls": 0,
+  "all_smoke_checks_passed": true
+}

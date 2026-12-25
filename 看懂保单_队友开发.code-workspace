@@ -1,0 +1,53 @@
+{
+  "folders": [
+    {
+      "name": "前端",
+      "path": "frontend"
+    },
+    {
+      "name": "后端",
+      "path": "backend"
+    },
+    {
+      "name": "项目文档与工具",
+      "path": "."
+    }
+  ],
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "后端 8001",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder:后端}/run_backend.py",
+        "cwd": "${workspaceFolder:后端}",
+        "console": "integratedTerminal",
+        "python": "${workspaceFolder:后端}/../.local/current/bin/python3",
+        "env": {
+          "DYLD_LIBRARY_PATH": "${workspaceFolder:后端}/../runtime/native/current",
+          "KDBD_BUNDLED_DYLD": "1"
+        }
+      },
+      {
+        "name": "前端 Flutter 开发",
+        "type": "dart",
+        "request": "launch",
+        "program": "lib/main.dart",
+        "cwd": "${workspaceFolder:前端}",
+        "deviceId": "chrome",
+        "toolArgs": [
+          "--web-hostname",
+          "127.0.0.1",
+          "--web-port",
+          "8080",
+          "--dart-define=KDBD_API_BASE_URL=http://127.0.0.1:8001",
+          "--dart-define=AUTH_MOCK_ENABLED=true"
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder:后端}/../.local/current/bin/python3"
+  }
+}

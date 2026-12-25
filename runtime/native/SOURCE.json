@@ -1,0 +1,60 @@
+{
+  "url": "https://mac.r-project.org/tools/gfortran-14.2-darwin20-r2-universal.tar.xz",
+  "bytes": 182520988,
+  "archive_sha256": "adf14be50fa59e8cdd3d67ee727556e6b7559949101065d8218628c46e896903",
+  "release": "https://github.com/R-macos/gcc-14-branch/releases/tag/gcc-14.2-darwin-r2.1",
+  "upstream_source": "https://github.com/R-macos/gcc-14-branch",
+  "files": [
+    {
+      "arch": "arm64",
+      "filename": "libgfortran.5.dylib",
+      "bytes": 1967328,
+      "sha256": "25295e6a3aa3c3a05375a1870c94d48b49b0c4fbec54c9b8e18a28a7a3c6162f"
+    },
+    {
+      "arch": "arm64",
+      "filename": "libgomp.1.dylib",
+      "bytes": 439296,
+      "sha256": "ddb02e2280aa77a75c6f5469aa8709f2b97d64658e4a70a188a0a5c402f6ceb5"
+    },
+    {
+      "arch": "arm64",
+      "filename": "libquadmath.0.dylib",
+      "bytes": 378592,
+      "sha256": "311f1d15315d94de0f4fedcd14ab6d163349ea0e95322f4b6f1c1302e5862a2c"
+    },
+    {
+      "arch": "arm64",
+      "filename": "libgcc_s.1.1.dylib",
+      "bytes": 219744,
+      "sha256": "c384107300d607990ca6801c3c61db5d0018ba33e53c6ebe287ce5bb1e97bc1d"
+    },
+    {
+      "arch": "x86_64",
+      "filename": "libgfortran.5.dylib",
+      "bytes": 3649088,
+      "sha256": "696b0b07e6dc77399aa23919f42791dfc77b525ce549f302ce2880a9ca5ac2ae"
+    },
+    {
+      "arch": "x86_64",
+      "filename": "libgomp.1.dylib",
+      "bytes": 441856,
+      "sha256": "be890dbf129525b8ed8bb4dfcee97dcfcc5a444b23a75f1a607f1f9e64b23951"
+    },
+    {
+      "arch": "x86_64",
+      "filename": "libquadmath.0.dylib",
+      "bytes": 374224,
+      "sha256": "db7250734cc98273a68edd7c3400a5fac70f1a2833a2d94ee2bb2f85b2466458"
+    },
+    {
+      "arch": "x86_64",
+      "filename": "libgcc_s.1.1.dylib",
+      "bytes": 248512,
+      "sha256": "8fc071a1e69545baf668b13e813fc5339008391d6d82d0906aba4170f71ad85a"
+    }
+  ],
+  "installer_run": false,
+  "global_directories_modified": false,
+  "resolution": "DYLD_LIBRARY_PATH set to the bundled native/current architecture directory"
+}

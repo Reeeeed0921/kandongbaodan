@@ -1,0 +1,31 @@
+fastapi
+alipay-sdk-python==3.7.1411
+alibabacloud-dysmsapi20170525>=4.6,<5
+alibabacloud-dypnsapi20170525>=2,<3
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+pymupdf
+Pillow
+
+# OCR 兜底引擎（扫描件 / 缺字页面）。惰性导入，未安装时应用自动回退原生文本层。
+# 注意：paddleocr 不会自动拉入 paddlepaddle（推理引擎），二者需分别安装。
+# 已验证可用组合（macOS arm64 / Python 3.11）：
+paddleocr==3.7.0
+paddlepaddle==3.3.1
+
+# ---------- Phase 9.6：云端 Reranker HTTP 客户端 ----------
+# app/reranking/siliconflow.py 直接 import requests 调用 SiliconFlow /v1/rerank。
+requests>=2.31.0
+
+# Existing DeepSeek generators and Radar R2 use the OpenAI-compatible SDK.
+openai>=1.0,<4
+
+# ---------- Embedding + 向量库（Phase 6） ----------
+# pymilvus 3.x 本地文件连接（Milvus Lite）必须同时装 milvus_lite 额外依赖。
+# 已验证组合（macOS arm64 / Python 3.11 / 2026-09-27）：
+pymilvus[model,milvus_lite]==3.0.2
+FlagEmbedding==1.4.2
+sentence-transformers==6.1.0

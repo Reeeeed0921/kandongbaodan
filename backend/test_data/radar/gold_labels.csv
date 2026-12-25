@@ -1,0 +1,3 @@
+event_external_id,policy_id,human_label,expected_evidence,review_note
+radar_synthetic_claim_001,radar_synthetic_policy_001,related,"第1页疾病定义","第2页还有给付条件，可人工复核召回；不得推断真实理赔风险"
+radar_synthetic_auto_002,radar_synthetic_policy_001,unrelated,,"车险道路救援与合成重疾合同无实质关联"

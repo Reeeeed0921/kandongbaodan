@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-25",
+  "tests": {
+    "passed": 113,
+    "skipped": 1
+  },
+  "defaults": {
+    "processing_concurrency": 4,
+    "per_account": 1,
+    "pdf_pages": 200,
+    "disk_warning_percent": 80,
+    "disk_critical_percent": 90,
+    "disk_min_free_mb": 1024
+  },
+  "verified": [
+    "atomic threaded admission",
+    "cross-process exclusion and worker-crash release",
+    "busy before costly dependency and charging",
+    "PDF limit before text extraction/render/OCR",
+    "single and merged PDF cleanup",
+    "disk gate before multipart parsing",
+    "disk alert repeat/recovery and private state",
+    "encrypted SMTP and persistent retry",
+    "context merge preserves existing server payment variant",
+    "candidate smoke and rollback on failed restart"
+  ],
+  "server_status": "pending password-only deployment",
+  "email_status": "recipient selected; sender SMTP setup pending",
+  "package_sha256": "8965782b855945be02cf5608f12d75d82fbff79a07452cb80262b5d9444f2afa"
+}

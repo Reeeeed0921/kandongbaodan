@@ -1,0 +1,392 @@
+--- a/app/config.py
++++ b/app/config.py
+@@ -46,6 +46,16 @@
+     # Comma-separated browser origins for production (for example,
+     # https://app.example.com). Development additionally permits local ports.
+     cors_allow_origins: str = ""
++
++    # Durable rate limits; daily budgets reset at midnight Asia/Shanghai.
++    sms_daily_limit: int = Field(default=100, ge=0)
++    sms_ip_ten_minute_limit: int = Field(default=5, ge=1)
++    sms_ip_daily_limit: int = Field(default=20, ge=1)
++    site_ip_minute_limit: int = Field(default=120, ge=1)
++    upload_ip_minute_limit: int = Field(default=6, ge=1)
++    upload_user_daily_limit: int = Field(default=20, ge=1)
++    upload_user_daily_files: int = Field(default=100, ge=1)
++    upload_batch_max_files: int = Field(default=9, ge=1, le=9)
+ 
+     # ---------- 服务监听（Phase 10A） ----------
+     # 生产由 systemd / 容器注入。默认仅本机回环，避免误暴露到公网。
+--- a/app/main.py
++++ b/app/main.py
+@@ -2,6 +2,13 @@
+ 
+ from fastapi import FastAPI, Request
+ from fastapi.middleware.cors import CORSMiddleware
++from fastapi.exceptions import RequestValidationError
++from app.security import security_responses, validation_error
++from fastapi.responses import JSONResponse
++from starlette.concurrency import run_in_threadpool
++from functools import lru_cache
++from pathlib import Path
++from app.services.rate_limits import Budget, QuotaStore, RateLimited
+ 
+ from app.api.router import api_router
+ from app.config import settings
+@@ -30,7 +37,6 @@
+     description="看懂保单 Web 与移动端后端服务",
+     version="0.1.0",
+ )
+-app.add_middleware(CORSMiddleware, **cors_options(settings.app_env, settings.cors_allow_origins))
+ 
+ 
+ @app.middleware("http")
+@@ -67,3 +73,38 @@
+ def health() -> dict[str, str]:
+     """健康检查接口。"""
+     return {"status": "ok"}
++
++
++@lru_cache(maxsize=8)
++def _request_quotas(path: Path) -> QuotaStore:
++    return QuotaStore(path)
++
++
++@app.exception_handler(RateLimited)
++async def quota_exceeded(request: Request, exc: RateLimited):
++    return JSONResponse(status_code=429, content={"detail": str(exc)},
++                        headers={"Retry-After": str(exc.retry_after), "Cache-Control": "no-store"})
++
++
++@app.middleware("http")
++async def limit_requests(request: Request, call_next):
++    # Uvicorn accepts forwarding headers only from the trusted local proxy.
++    # Never read X-Forwarded-For supplied directly by the caller here.
++    source = request.client.host if request.client else "unknown"
++    try:
++        store = _request_quotas(settings.data_dir / "rate_limits.sqlite3")
++        budgets = [Budget('site:ip:minute:' + source, settings.site_ip_minute_limit)]
++        if request.url.path.rstrip('/') in {'/api/v1/policies/upload', '/api/v1/policies/upload-batch'}:
++            # Check before FastAPI parses multipart bodies, even for anonymous calls.
++            budgets.append(Budget('upload:request:ip:minute:' + source, settings.upload_ip_minute_limit))
++        await run_in_threadpool(store.consume, budgets)
++    except RateLimited as exc:
++        return await quota_exceeded(request, exc)
++    return await call_next(request)
++
++
++# Wrap rate limiting and routes; CORS sits outside to cover sanitized failures.
++app.add_exception_handler(RequestValidationError, validation_error)
++app.middleware("http")(security_responses)
++
++app.add_middleware(CORSMiddleware, **cors_options(settings.app_env, settings.cors_allow_origins))
+--- a/app/api/auth.py
++++ b/app/api/auth.py
+@@ -150,7 +150,7 @@
+     try:
+         store.reserve_code(body.phone, code, source_ip)
+     except AuthRateLimited:
+-        raise HTTPException(status_code=429, detail="请求过于频繁，请稍后再试") from None
++        raise HTTPException(status_code=429, detail="请求过于频繁，请稍后再试", headers={"Retry-After": "3600"}) from None
+     try:
+         sender.send_code(body.phone, code)
+     except Exception:
+@@ -192,7 +192,7 @@
+     try:
+         store.reserve_password_code(body.phone, body.purpose, code, request.client.host if request.client else 'unknown')
+     except AuthRateLimited:
+-        raise HTTPException(status_code=429, detail='请求过于频繁，请稍后再试') from None
++        raise HTTPException(status_code=429, detail='请求过于频繁，请稍后再试', headers={'Retry-After': '3600'}) from None
+     try:
+         sender.send_code(body.phone, code, body.purpose)
+     except Exception as exc:
+@@ -222,7 +222,7 @@
+     try:
+         result = store.password_login(body.phone, body.password, request.client.host if request.client else 'unknown')
+     except AuthRateLimited:
+-        raise HTTPException(status_code=429, detail='操作过于频繁，请稍后再试') from None
++        raise HTTPException(status_code=429, detail='操作过于频繁，请稍后再试', headers={'Retry-After': '900'}) from None
+     if result is None:
+         raise HTTPException(status_code=401, detail='手机号或密码错误')
+     token, user = result
+--- a/app/api/policies.py
++++ b/app/api/policies.py
+@@ -453,6 +453,7 @@
+ 
+ @router.post("/upload", response_model=PolicyUploadResponse)
+ async def upload_policy(
++    request: Request,
+     background_tasks: BackgroundTasks,
+     file: UploadFile = File(..., description="待上传的 PDF 保单文件"),
+     insured_name: str | None = Form(default=None),
+@@ -479,6 +480,8 @@
+             status_code=400,
+             detail=f"不支持的文件类型：{content_type or '未知'}，只接受 PDF",
+         )
++
++    auth_store.reserve_upload(user.id, request.client.host if request.client else "unknown", 1)
+ 
+     # 4. 生成唯一 ID，不使用原始文件名
+     policy_id = str(uuid.uuid4())
+@@ -544,6 +547,7 @@
+ 
+ @router.post("/upload-batch", response_model=PolicyBatchUploadResponse)
+ async def upload_policy_batch(
++    request: Request,
+     background_tasks: BackgroundTasks,
+     files: list[UploadFile] = File(..., description="同一份保单的有序 PDF/图片附件"),
+     insured_name: str | None = Form(default=None),
+@@ -553,8 +557,8 @@
+     auth_store: AuthStore = Depends(get_auth_store),
+ ) -> PolicyBatchUploadResponse:
+     person = _uploaded_insured_person(insured_name, insured_relationship)
+-    if not 1 <= len(files) <= 9:
+-        raise HTTPException(status_code=400, detail="附件数量须为 1 至 9 个")
++    if not 1 <= len(files) <= settings.upload_batch_max_files:
++        raise HTTPException(status_code=400, detail=f"附件数量须为 1 至 {settings.upload_batch_max_files} 个")
+ 
+     filenames = []
+     for index, upload in enumerate(files):
+@@ -568,6 +572,7 @@
+             raise HTTPException(status_code=400, detail=f"第 {index + 1} 个附件类型不匹配")
+         filenames.append(filename)
+ 
++    auth_store.reserve_upload(user.id, request.client.host if request.client else "unknown", len(files))
+     policy_id = str(uuid.uuid4())
+     try:
+         size_bytes = await storage.save_batch(policy_id, files)
+@@ -992,7 +997,7 @@
+ 
+         results = retriever.retrieve(policy_id, query, top_k=top_k, mode=body.mode)
+     except Exception as exc:
+-        raise HTTPException(status_code=500, detail=f"检索失败：{exc}") from exc
++        raise HTTPException(status_code=500, detail="检索失败，请稍后重试") from exc
+ 
+     return PolicySearchResponse(
+         policy_id=policy_id,
+--- a/app/api/payments.py
++++ b/app/api/payments.py
+@@ -34,7 +34,7 @@
+     try:
+         return _service()
+     except PaymentError as exc:
+-        raise HTTPException(503, str(exc)) from None
++        raise HTTPException(503, "支付服务暂不可用，请稍后重试") from None
+ 
+ 
+ def admin_access(token: str = Depends(get_bearer_token)) -> None:
+--- a/app/services/auth_store.py
++++ b/app/services/auth_store.py
+@@ -14,6 +14,9 @@
+ import sqlite3
+ import time
+ import uuid
++
++from app.config import settings
++from app.services.rate_limits import Budget, QuotaStore
+ from contextlib import contextmanager
+ from dataclasses import dataclass
+ from pathlib import Path
+@@ -46,6 +49,7 @@
+ class AuthStore:
+     def __init__(self, path: Path) -> None:
+         self.path = Path(path)
++        self.quotas = QuotaStore(self.path.parent / "rate_limits.sqlite3")
+         self.path.parent.mkdir(parents=True, exist_ok=True)
+         with self._connect() as db:
+             db.executescript(
+@@ -140,6 +144,7 @@
+                 or ip_count >= _OTP_IP_HOURLY_LIMIT
+             ):
+                 raise AuthRateLimited()
++            self._reserve_sms_budget(source_ip)
+             db.execute(
+                 """INSERT INTO otp_challenges
+                    (phone, code_salt, code_hash, expires_at, attempts, requested_at)
+@@ -155,6 +160,20 @@
+                 (phone, source_ip, now),
+             )
+ 
++    def _reserve_sms_budget(self, source_ip: str) -> None:
++        self.quotas.consume([
++            Budget('sms:global:day', settings.sms_daily_limit, daily=True),
++            Budget('sms:ip:ten:' + source_ip, settings.sms_ip_ten_minute_limit, seconds=600),
++            Budget('sms:ip:day:' + source_ip, settings.sms_ip_daily_limit, daily=True),
++        ])
++
++    def reserve_upload(self, user_id: str, source_ip: str, files: int) -> None:
++        self.quotas.consume([
++            Budget('upload:ip:minute:' + source_ip, settings.upload_ip_minute_limit),
++            Budget('upload:user:day:' + user_id, settings.upload_user_daily_limit, daily=True),
++            Budget('upload:files:day:' + user_id, settings.upload_user_daily_files, units=files, daily=True),
++        ])
++
+     def discard_code(self, phone: str) -> None:
+         """Do not leave a usable challenge after SMS delivery fails."""
+         with self._connect() as db:
+@@ -172,6 +191,7 @@
+             ip_count = db.execute("SELECT COUNT(*) FROM otp_requests WHERE source_ip=?", (source_ip,)).fetchone()[0]
+             if (last and last[0] is not None and now - last[0] < _OTP_RESEND_SECONDS) or phone_count >= _OTP_PHONE_HOURLY_LIMIT or ip_count >= _OTP_IP_HOURLY_LIMIT:
+                 raise AuthRateLimited()
++            self._reserve_sms_budget(source_ip)
+             db.execute("INSERT OR REPLACE INTO password_codes VALUES(?,?,?,?,?,?,?)",
+                        (phone, purpose, salt, digest, now + _OTP_TTL_SECONDS, 0, now))
+             db.execute("INSERT INTO otp_requests(phone,source_ip,requested_at) VALUES(?,?,?)", (phone,source_ip,now))
+--- /dev/null
++++ b/app/services/rate_limits.py
+@@ -0,0 +1,66 @@
++"""Durable, atomic request budgets shared by processes on this server."""
++from dataclasses import dataclass
++from datetime import datetime, timedelta
++from zoneinfo import ZoneInfo
++from pathlib import Path
++import sqlite3
++import time
++
++
++class RateLimited(Exception):
++    def __init__(self, retry_after: int):
++        self.retry_after = max(1, retry_after)
++        super().__init__('请求过于频繁或今日额度已用完，请稍后再试')
++
++
++@dataclass(frozen=True)
++class Budget:
++    key: str
++    limit: int
++    seconds: int = 60
++    units: int = 1
++    daily: bool = False
++
++
++class QuotaStore:
++    def __init__(self, path: Path):
++        self.path = Path(path)
++        self.path.parent.mkdir(parents=True, exist_ok=True)
++        with sqlite3.connect(self.path, timeout=10) as db:
++            db.executescript('''
++                CREATE TABLE IF NOT EXISTS quota_events (
++                    key TEXT NOT NULL, at REAL NOT NULL, units INTEGER NOT NULL,
++                    expires REAL NOT NULL
++                );
++                CREATE INDEX IF NOT EXISTS quota_key_time ON quota_events(key, at);
++                CREATE INDEX IF NOT EXISTS quota_expiry ON quota_events(expires);
++            ''')
++
++    def consume(self, budgets: list[Budget], now: float | None = None):
++        now = time.time() if now is None else now
++        today = datetime.fromtimestamp(now, ZoneInfo('Asia/Shanghai')).replace(hour=0, minute=0, second=0, microsecond=0)
++        midnight = (today + timedelta(days=1)).timestamp()
++        # BEGIN IMMEDIATE makes the check and reservation one indivisible action.
++        with sqlite3.connect(self.path, timeout=10) as db:
++            db.execute('BEGIN IMMEDIATE')
++            db.execute('DELETE FROM quota_events WHERE expires <= ?', (now,))
++            inserts = []
++            waits = []
++            for rule in budgets:
++                start = today.timestamp() if rule.daily else now - rule.seconds
++                rows = db.execute('SELECT at, units FROM quota_events WHERE key=? AND at>? ORDER BY at',
++                                  (rule.key, start - 0.000001 if rule.daily else start)).fetchall()
++                used = sum(row[1] for row in rows)
++                if used + rule.units > rule.limit:
++                    retry_at = midnight if rule.daily else now + rule.seconds
++                    if not rule.daily:
++                        for at, units in rows:
++                            used -= units
++                            if used + rule.units <= rule.limit:
++                                retry_at = at + rule.seconds
++                                break
++                    waits.append(int(retry_at - now) + 1)
++                inserts.append((rule.key, now, rule.units, midnight if rule.daily else now + rule.seconds))
++            if waits:
++                raise RateLimited(max(waits))
++            db.executemany('INSERT INTO quota_events VALUES (?,?,?,?)', inserts)
+--- /dev/null
++++ b/app/security.py
+@@ -0,0 +1,86 @@
++"""Response hardening and privacy-preserving security event logs."""
++import json
++import logging
++import uuid
++
++from fastapi import Request
++from fastapi.exceptions import RequestValidationError
++from fastapi.responses import JSONResponse
++
++
++logger = logging.getLogger('uvicorn.error.security')
++HEADERS = {
++    'X-Content-Type-Options': 'nosniff',
++    'X-Frame-Options': 'DENY',
++    'Referrer-Policy': 'strict-origin-when-cross-origin',
++    'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
++    # Flutter Web and payment forms need script/worker/form capabilities.
++    # These directives add protection without restricting those capabilities.
++    'Content-Security-Policy': "base-uri 'self'; object-src 'none'; frame-ancestors 'none'",
++}
++ERRORS = {
++    500: '服务处理失败，请稍后重试',
++    502: '上游服务暂不可用，请稍后重试',
++    503: '服务暂不可用，请稍后重试',
++    504: '服务响应超时，请稍后重试',
++}
++SENSITIVE_ROUTES = {
++    ('POST', '/api/v1/auth/password/login'): 'login',
++    ('POST', '/api/v1/auth/password/set'): 'password_set',
++    ('POST', '/api/v1/auth/password/code'): 'sms_request',
++    ('POST', '/api/v1/auth/sms/request'): 'sms_request',
++    ('POST', '/api/v1/auth/sms/verify'): 'sms_verify',
++    ('POST', '/api/v1/auth/logout'): 'logout',
++    ('POST', '/api/v1/payments/orders/{order_id}/refund'): 'refund',
++    ('DELETE', '/api/v1/policies/{policy_id}'): 'policy_delete',
++}
++
++
++async def validation_error(request: Request, exc: RequestValidationError):
++    # Pydantic's default validation output includes submitted values, possibly
++    # passwords, codes or tokens. Return locations and fixed error types only.
++    errors = [{'loc': list(error['loc']), 'type': error['type'], 'msg': '输入格式不正确'}
++              for error in exc.errors()]
++    return JSONResponse(status_code=422, content={'detail': errors},
++                        headers={'Cache-Control': 'no-store'})
++
++
++async def security_responses(request: Request, call_next):
++    # Always generate our own identifier; client headers must not inject log data.
++    request_id = uuid.uuid4().hex
++    request.state.request_id = request_id
++    error_type = None
++    try:
++        response = await call_next(request)
++    except Exception as exc:
++        error_type = type(exc).__name__
++        response = JSONResponse(status_code=500, content={})
++    status = response.status_code
++    if status >= 500:
++        response = JSONResponse(status_code=status, content={
++            'detail': ERRORS.get(status, ERRORS[500]), 'request_id': request_id,
++        }, headers={'Cache-Control': 'no-store'})
++
++    route = request.scope.get('route')
++    route_path = getattr(route, 'path', '<unmatched>')
++    # A limiter can return before routing. Only accept exact known static paths.
++    action = SENSITIVE_ROUTES.get((request.method, route_path))
++    if action is None:
++        action = SENSITIVE_ROUTES.get((request.method, request.url.path))
++    if action is not None or status >= 500:
++        event = {'event': 'security_request', 'action': action or 'server_error',
++                 'request_id': request_id, 'status': status, 'route': route_path,
++                 'outcome': 'success' if status < 400 else 'rejected' if status < 500 else 'error'}
++        if error_type:
++            event['error_type'] = error_type
++        # No raw URL/query/body, account identifiers, IP, headers or exceptions.
++        logger.warning(json.dumps(event, ensure_ascii=True, separators=(',', ':')))
++
++    for name, value in HEADERS.items():
++        response.headers[name] = value
++    response.headers['X-Request-ID'] = request_id
++    if request.url.scheme == 'https':
++        response.headers['Strict-Transport-Security'] = 'max-age=86400'
++    if request.url.path.startswith('/api/v1/auth'):
++        response.headers['Cache-Control'] = 'no-store'
++    return response

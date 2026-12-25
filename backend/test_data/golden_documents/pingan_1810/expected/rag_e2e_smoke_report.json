@@ -1,0 +1,100 @@
+{
+  "policy_id": "pingan_1810",
+  "model": "DEEPSEEK_API_KEY loaded from temporary shell environment",
+  "queries": [
+    {
+      "qid": "Q06",
+      "query": "这个月保费没交是不是马上失效？",
+      "insufficient_evidence": false,
+      "answer": "不是马上失效。根据条款，若到期未支付保险费，自保险费约定支付日的次日零时起有60日宽限期；宽限期内发生的保险事故仍承担保险责任。若宽限期结束之时仍未支付保险费，则合同自宽限期满的次日零时起效力中止[E1]。",
+      "evidence_ids": [
+        "E1"
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "page_start": 5,
+          "page_end": 6,
+          "chunk_id": "pingan_1810-c00008",
+          "mapped_from_pack": true
+        }
+      ],
+      "retrieval_candidate_k": 10,
+      "evidence_count": 5,
+      "deepseek_latency_s": 9.487,
+      "total_latency_s": 38.583,
+      "prompt_tokens": 2787,
+      "completion_tokens": 561,
+      "llm_call_count": 1,
+      "citation_validation_ok": true
+    },
+    {
+      "qid": "Q15",
+      "query": "退保是不是把以前交的钱全退给我？",
+      "insufficient_evidence": false,
+      "answer": "不是所有情况都全额退还。自签收合同之日起20日犹豫期内解除合同，退还您所支付的全部保险费[E1][E3]。犹豫期后解除合同，自收到解除合同通知书之日起30日内退还本合同的现金价值，可能会遭受一定损失[E2]。",
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "page_start": 6,
+          "page_end": 7,
+          "chunk_id": "pingan_1810-c00010",
+          "mapped_from_pack": true
+        },
+        {
+          "evidence_id": "E2",
+          "page_start": 7,
+          "page_end": 8,
+          "chunk_id": "pingan_1810-c00011",
+          "mapped_from_pack": true
+        },
+        {
+          "evidence_id": "E3",
+          "page_start": 1,
+          "page_end": 1,
+          "chunk_id": "pingan_1810-c00000",
+          "mapped_from_pack": true
+        }
+      ],
+      "retrieval_candidate_k": 10,
+      "evidence_count": 5,
+      "deepseek_latency_s": 7.571,
+      "total_latency_s": 18.062,
+      "prompt_tokens": 2694,
+      "completion_tokens": 384,
+      "llm_call_count": 2,
+      "citation_validation_ok": true
+    },
+    {
+      "qid": "Q19",
+      "query": "甲状腺癌都属于重疾保障吗？",
+      "insufficient_evidence": false,
+      "answer": "不是。根据条款，恶性肿瘤——重度保障中，TNM分期为Ⅰ期或更轻分期的甲状腺癌不属于保障范围[E1]，因此并非所有甲状腺癌都属于重疾保障。",
+      "evidence_ids": [
+        "E1"
+      ],
+      "citations": [
+        {
+          "evidence_id": "E1",
+          "page_start": 8,
+          "page_end": 8,
+          "chunk_id": "pingan_1810-c00012",
+          "mapped_from_pack": true
+        }
+      ],
+      "retrieval_candidate_k": 10,
+      "evidence_count": 5,
+      "deepseek_latency_s": 13.605,
+      "total_latency_s": 23.13,
+      "prompt_tokens": 2989,
+      "completion_tokens": 622,
+      "llm_call_count": 3,
+      "citation_validation_ok": true
+    }
+  ]
+}

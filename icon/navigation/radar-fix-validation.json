@@ -1,0 +1,14 @@
+{
+  "desktop_checks_passed": 10,
+  "chrome_render_checks_passed": 3,
+  "renderer_checks": "radar remains filled with transparent scan details for selected, unselected and dark colors",
+  "production_build": "passed",
+  "small_patch_size_bytes": 954526,
+  "changed_files": [
+    "flutter_bootstrap.js",
+    "index.html",
+    "main.dart.js"
+  ],
+  "patch_install_and_rollback": "passed",
+  "server_deployed": false
+}

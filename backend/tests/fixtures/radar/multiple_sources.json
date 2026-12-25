@@ -1,0 +1,28 @@
+{
+  "external_id": "mock_regulation_003",
+  "title": "模拟保险信息披露规则更新",
+  "content": "本事件为测试数据，模拟一项保险信息披露规则更新，供多来源导入测试使用。",
+  "event_type": "regulation",
+  "published_at": "2026-10-18T09:30:00+08:00",
+  "insurance_type": null,
+  "keywords": ["信息披露", "监管规则"],
+  "sources": [
+    {
+      "name": "模拟规则来源甲",
+      "url": "https://example.com/mock-regulation-003-a",
+      "source_type": "test",
+      "verification_status": "unverified",
+      "published_at": "2026-10-18T09:30:00+08:00",
+      "is_primary": true
+    },
+    {
+      "name": "模拟规则来源乙",
+      "url": "https://example.com/mock-regulation-003-b",
+      "source_type": "test",
+      "verification_status": "unverified",
+      "published_at": "2026-10-18T10:15:00+08:00",
+      "is_primary": false
+    }
+  ],
+  "is_test_data": true
+}

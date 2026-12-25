@@ -1,0 +1,19 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
+data/uploads/
+data/vector_store/
+data/auth.sqlite3*
+
+# Golden 回归测试文档的二进制 PDF：只进 manifest + 生成脚本，不进仓库
+# （original/ 与 derived/ 均为大体积二进制，且 original 来源可能更新；
+#  CI 可经 scripts/build_golden_documents.py 复现，或由官方 URL 重新下载）
+test_data/**/*.pdf
+# 保留 README / expected/*.json / .gitkeep / scripts 进仓库
+!test_data/future/.gitkeep
+/.alipay-sandbox.json

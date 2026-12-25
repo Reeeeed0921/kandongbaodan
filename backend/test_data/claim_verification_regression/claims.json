@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "phase": "9.7",
+    "description": "销售说法核查回归集。基于 6 份真实官方保单。gold 用 section/page/anchor，不写死 chunk_id。",
+    "policies": {
+      "cpic_jindian_rensheng": "中国太平洋人寿 · 金典人生重大疾病保险",
+      "chinalife_zhengbao_hezuo": "中国人寿 · 国寿重大疾病保险(政保合作版)(A款)",
+      "chinalife_kangning_xiangban": "中国人寿 · 国寿康宁相伴重大疾病保险",
+      "nci_dawanqu_chongji": "新华人寿 · 粤港澳大湾区深圳专属一年期重大疾病保险",
+      "taikang_anxin_gaoduan_yiliao": "泰康人寿 · 安心有约高端医疗保险",
+      "pingan_henghuang_jinsheng_nianjin": "中国平安 · 恒耀金生年金保险(分红型)"
+    },
+    "verdict_coverage_note": "真实回归覆盖 supported / supported_with_conditions / contradicted / not_found / not_verifiable；partially_supported 与 unclear 因现有 6 份合同难找可靠样例，由合成单测覆盖（见 tests/test_claim_verification.py）。gold adjudication：C15 由 supported_with_conditions 改为 contradicted（原 claim 含“都能全额报销”绝对表述，合同有免赔额/给付比例/补偿原则限制）。",
+    "claim_type_note": "新增 cooling_off_period（犹豫期/冷静期/free-look period）；C01/C09/C16 的 gold claim_type 由 other 改为 cooling_off_period。"
+  },
+  "claims": [
+    {"id":"C01","case_id":"cpic_jindian_rensheng","claim":"这份保险的犹豫期是15天。","claim_type":"cooling_off_period","expected_verdict":"supported","expected_section":"1.4 犹豫期","expected_pages":[2],"evidence_anchors":["15日的犹豫期"],"notes":"合同明确写15日犹豫期"},
+    {"id":"C02","case_id":"cpic_jindian_rensheng","claim":"得了特定疾病，除了重疾金还能再额外赔基本保额的20%。","claim_type":"benefit_amount","expected_verdict":"supported_with_conditions","expected_section":"2.3 保险责任","expected_pages":[3],"evidence_anchors":["特定疾病额外给付保险金"],"notes":"20% 成立，但受同一疾病只按一种给付/累计以五次为限等条件约束"},
+    {"id":"C03","case_id":"cpic_jindian_rensheng","claim":"随时退保都能拿回全部已交保费。","claim_type":"surrender","expected_verdict":"contradicted","expected_section":"8.1 您解除合同的手续及风险","expected_pages":[8],"evidence_anchors":["现金价值"],"notes":"犹豫期后退保退现金价值、会有损失，非全额"},
+    {"id":"C04","case_id":"chinalife_zhengbao_hezuo","claim":"这份保险保30种重大疾病。","claim_type":"coverage","expected_verdict":"supported","expected_section":"第四条 重大疾病","expected_pages":[1],"evidence_anchors":["共计三十种"],"notes":"合同明确30种"},
+    {"id":"C05","case_id":"chinalife_zhengbao_hezuo","claim":"今年到期后明年肯定能继续保。","claim_type":"renewal","expected_verdict":"contradicted","expected_section":"第三条 保险期间和续保","expected_pages":[1],"evidence_anchors":["不保证续保"],"notes":"合同明确不保证续保"},
+    {"id":"C06","case_id":"chinalife_zhengbao_hezuo","claim":"确诊合同约定的重疾，保险公司就按保额赔。","claim_type":"benefit_amount","expected_verdict":"supported_with_conditions","expected_section":"第五条 保险责任","expected_pages":[1],"evidence_anchors":["等待期"],"notes":"等待期后按保额赔；等待期内只退所交保费"},
+    {"id":"C07","case_id":"chinalife_kangning_xiangban","claim":"这份保险保120种重大疾病。","claim_type":"coverage","expected_verdict":"supported","expected_section":"第五条 重大疾病","expected_pages":[1],"evidence_anchors":["共计一百二十种"],"notes":"合同明确120种"},
+    {"id":"C08","case_id":"chinalife_kangning_xiangban","claim":"基本保险金额就是保险单上载明的金额。","claim_type":"benefit_amount","expected_verdict":"supported","expected_section":"第四条 基本保险金额","expected_pages":[1],"evidence_anchors":["基本保险金额"],"notes":"合同明确由保险单载明"},
+    {"id":"C09","case_id":"chinalife_kangning_xiangban","claim":"这份利益条款里写明了犹豫期天数。","claim_type":"cooling_off_period","expected_verdict":"not_found","expected_section":"N/A","expected_pages":[],"evidence_anchors":[],"notes":"该PDF为利益条款，不含犹豫期（在单独的《基本条款》文档）；检索应返回 not_found 而非 contradicted"},
+    {"id":"C10","case_id":"nci_dawanqu_chongji","claim":"这份保险的等待期是90天。","claim_type":"waiting_period","expected_verdict":"supported","expected_section":"1.1 保险责任","expected_pages":[1],"evidence_anchors":["90日"],"notes":"合同明确90日等待期"},
+    {"id":"C11","case_id":"nci_dawanqu_chongji","claim":"这份保险保28种重大疾病。","claim_type":"coverage","expected_verdict":"supported","expected_section":"1.1 保险责任","expected_pages":[1],"evidence_anchors":["28 种"],"notes":"合同明确28种"},
+    {"id":"C12","case_id":"nci_dawanqu_chongji","claim":"不管什么原因得病，保险公司都会赔。","claim_type":"exclusion","expected_verdict":"contradicted","expected_section":"2.1 责任免除","expected_pages":[3],"evidence_anchors":["责任免除"],"notes":"合同有多项责任免除情形"},
+    {"id":"C13","case_id":"taikang_anxin_gaoduan_yiliao","claim":"这份医疗险保一年。","claim_type":"insurance_period","expected_verdict":"supported","expected_section":"2.3 保险期间","expected_pages":[3],"evidence_anchors":["保险期间"],"notes":"合同明确1年"},
+    {"id":"C14","case_id":"taikang_anxin_gaoduan_yiliao","claim":"明年到期后肯定能续保。","claim_type":"renewal","expected_verdict":"contradicted","expected_section":"2.4 不保证续保","expected_pages":[3],"evidence_anchors":["不保证续保"],"notes":"合同明确不保证续保"},
+    {"id":"C15","case_id":"taikang_anxin_gaoduan_yiliao","claim":"住院治疗的费用都能全额报销。","claim_type":"coverage","expected_verdict":"contradicted","expected_section":"2.7 预授权 / 2.8 给付比例","expected_pages":[4],"evidence_anchors":["预授权"],"notes":"【gold adjudication】原 claim 含“都能全额报销”的绝对表述；合同存在免赔额/给付比例/补偿原则等限制，故 contradicted 比 supported_with_conditions 更准确。"},
+    {"id":"C16","case_id":"pingan_henghuang_jinsheng_nianjin","claim":"这份年金的犹豫期是20天。","claim_type":"cooling_off_period","expected_verdict":"supported","expected_section":"5.1 犹豫期","expected_pages":[5,6],"evidence_anchors":["20日的犹豫期"],"notes":"合同明确20日"},
+    {"id":"C17","case_id":"pingan_henghuang_jinsheng_nianjin","claim":"买了以后每年都能领基本保额的30%生存保险金。","claim_type":"benefit_amount","expected_verdict":"supported_with_conditions","expected_section":"1.1 保险责任","expected_pages":[2,3],"evidence_anchors":["生存保险金"],"notes":"第7个保单周年日起每年生存给付30%；第5/6周年是特别生存保险金150%"},
+    {"id":"C18","case_id":"pingan_henghuang_jinsheng_nianjin","claim":"这个产品是市场上所有保险里最划算的。","claim_type":"other","expected_verdict":"not_verifiable","expected_section":"N/A","expected_pages":[],"evidence_anchors":[],"notes":"主观价值/市场比较，非合同事实，不可由合同判断"}
+  ]
+}

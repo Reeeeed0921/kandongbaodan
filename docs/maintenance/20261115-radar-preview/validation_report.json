@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-15",
+  "feature": "development_loopback_radar_preview",
+  "default_enabled": false,
+  "preview_daily_limit": 2,
+  "quota_timezone": "Asia/Shanghai",
+  "separate_quota_database": "radar_preview.sqlite3",
+  "backend_tests": {"passed": 49},
+  "frontend_tests": {"passed": 29},
+  "frontend_static_analysis": "passed",
+  "release": {"files": 45, "source_matches_build_copy": true, "published_hashes_match": true},
+  "live_search": {
+    "category": "regulation",
+    "lookback_days": 90,
+    "status": "completed",
+    "items": 3,
+    "errors": [],
+    "requests_used": {"search": 1, "fetch": 3, "llm": 3},
+    "initial_remaining_today": 2,
+    "remaining_today_after_validation": 1,
+    "membership_active": false,
+    "radar_preview": true
+  },
+  "boundaries": {"actual_payment_submitted": false, "membership_granted": false, "policy_content_sent_for_search": false},
+  "private_evidence": [".local/radar-preview-live.json", ".local/radar-preview-search.json", ".local/radar-preview-web-build.json", ".local/radar-preview-working.png"]
+}

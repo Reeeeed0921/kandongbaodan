@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-13",
+  "scope": "Directory organization, launcher/configuration path updates and current documentation; no application feature changes.",
+  "original_handoff_integrity": {
+    "checked": 660,
+    "mismatches": 0
+  },
+  "file_migration": {
+    "original_files": 661,
+    "missing": 0,
+    "unchanged_files": 644,
+    "updated_files": 17,
+    "complete_backup": "/Users/redhong/Desktop/kandongbaodan/.kdbd_before_organize_20261113"
+  },
+  "unchanged_groups": {
+    "frontend_lib": 61,
+    "frontend_tests": 30,
+    "prebuilt_web": 45,
+    "backend_app": 88,
+    "embedding_model": 13,
+    "ocr_models": 6,
+    "native_runtime": 13,
+    "offline_wheels": 189,
+    "python_archives_and_manifest": 3
+  },
+  "syntax": {
+    "python_311_files": 160,
+    "shell_files": 5,
+    "passed": true
+  },
+  "paths": {
+    "launcher_roots": true,
+    "workspace_folders": true,
+    "runtime_archives_for_both_architectures": true,
+    "native_libraries_for_both_architectures": true,
+    "radar_fixtures": true,
+    "independent_review_passed": true
+  },
+  "web_http": {
+    "paths": [
+      "index.html",
+      "main.dart.js",
+      "flutter_bootstrap.js"
+    ],
+    "status": 200,
+    "byte_identical_to_preserved_artifacts": true,
+    "no_cache_headers": true
+  },
+  "frontend_tests": {
+    "flutter": "3.44.9",
+    "dart": "3.12.2",
+    "location": "Temporary independent source copy; original dependency declarations and prebuilt web unchanged.",
+    "passed": 130,
+    "skipped": 1,
+    "skip_reason": "SUMMARY_RESPONSE_PATH external sample was not provided.",
+    "original_lock_compatible_with_local_sdk": false,
+    "temporary_test_dependencies": {
+      "matcher": "0.12.19",
+      "meta": "1.18.0",
+      "test_api": "0.7.11",
+      "vector_math": "2.2.0"
+    },
+    "logs": [
+      "/tmp/kdbd-frontend-flutter-version.log",
+      "/tmp/kdbd-frontend-pub-get.log",
+      "/tmp/kdbd-frontend-temp-pub-get.log",
+      "/tmp/kdbd-frontend-temp-test.log"
+    ]
+  },
+  "backend_tests": {
+    "python": "3.14.0",
+    "test_files": [
+      "tests/test_radar_store.py",
+      "tests/test_radar_analysis_schema.py",
+      "tests/test_radar_import.py"
+    ],
+    "passed": 65,
+    "isolated_temporary_data": true,
+    "new_fixture_import": {
+      "imported": 2,
+      "skipped": 0,
+      "failed": 0
+    },
+    "offline_cli_test": "Collection blocked by missing pymupdf in local system Python; not counted as passed."
+  },
+  "boundaries": [
+    "Bundled Python/dependency installation was not executed.",
+    "Real OCR, embedding/vector search, API calls and a complete business acceptance run were not executed.",
+    "No backend business data was generated.",
+    "The original frontend lock is incompatible with the installed Flutter SDK testing pins; only a temporary source copy used compatible testing dependency versions.",
+    "Original test records and original file hashes remain historical evidence."
+  ]
+}

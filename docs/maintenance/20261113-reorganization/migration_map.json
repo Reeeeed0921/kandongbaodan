@@ -1,0 +1,2650 @@
+{
+  "date": "2026-11-13",
+  "backup": "/Users/redhong/Desktop/kandongbaodan/.kdbd_before_organize_20261113",
+  "files": [
+    {
+      "from": ".gitignore",
+      "to": ".gitignore"
+    },
+    {
+      "from": "Mac交接检查结果.json",
+      "to": "docs/archive/handoff-20261109/Mac交接检查结果.json"
+    },
+    {
+      "from": "Mac运行说明.md",
+      "to": "docs/archive/handoff-20261109/Mac运行说明.md"
+    },
+    {
+      "from": "bootstrap_mac.sh",
+      "to": "scripts/mac/bootstrap_mac.sh"
+    },
+    {
+      "from": "check_environment.py",
+      "to": "scripts/mac/check_environment.py"
+    },
+    {
+      "from": "kandongbaodan_backend/.env",
+      "to": "backend/.env"
+    },
+    {
+      "from": "kandongbaodan_backend/.env.example",
+      "to": "backend/.env.example"
+    },
+    {
+      "from": "kandongbaodan_backend/.gitignore",
+      "to": "backend/.gitignore"
+    },
+    {
+      "from": "kandongbaodan_backend/README.md",
+      "to": "backend/README.md"
+    },
+    {
+      "from": "kandongbaodan_backend/app/__init__.py",
+      "to": "backend/app/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/api/__init__.py",
+      "to": "backend/app/api/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/api/auth.py",
+      "to": "backend/app/api/auth.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/api/policies.py",
+      "to": "backend/app/api/policies.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/api/radar.py",
+      "to": "backend/app/api/radar.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/api/router.py",
+      "to": "backend/app/api/router.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/chunking/__init__.py",
+      "to": "backend/app/chunking/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/chunking/chunker.py",
+      "to": "backend/app/chunking/chunker.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/config.py",
+      "to": "backend/app/config.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/database/__init__.py",
+      "to": "backend/app/database/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/embeddings/__init__.py",
+      "to": "backend/app/embeddings/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/embeddings/embedding_engine.py",
+      "to": "backend/app/embeddings/embedding_engine.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/embeddings/hybrid_embedding_engine.py",
+      "to": "backend/app/embeddings/hybrid_embedding_engine.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/evidence/__init__.py",
+      "to": "backend/app/evidence/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/evidence/builder.py",
+      "to": "backend/app/evidence/builder.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/__init__.py",
+      "to": "backend/app/llm/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/base.py",
+      "to": "backend/app/llm/base.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/claim_base.py",
+      "to": "backend/app/llm/claim_base.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/claim_deepseek.py",
+      "to": "backend/app/llm/claim_deepseek.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/deepseek_errors.py",
+      "to": "backend/app/llm/deepseek_errors.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/deepseek_provider.py",
+      "to": "backend/app/llm/deepseek_provider.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/factory.py",
+      "to": "backend/app/llm/factory.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/fake.py",
+      "to": "backend/app/llm/fake.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/radar_deepseek.py",
+      "to": "backend/app/llm/radar_deepseek.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/radar_discovery.py",
+      "to": "backend/app/llm/radar_discovery.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/radar_explanation_deepseek.py",
+      "to": "backend/app/llm/radar_explanation_deepseek.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/summary_base.py",
+      "to": "backend/app/llm/summary_base.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/llm/summary_deepseek.py",
+      "to": "backend/app/llm/summary_deepseek.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/main.py",
+      "to": "backend/app/main.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/models/__init__.py",
+      "to": "backend/app/models/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/ocr/__init__.py",
+      "to": "backend/app/ocr/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/ocr/ocr_engine.py",
+      "to": "backend/app/ocr/ocr_engine.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/parsers/__init__.py",
+      "to": "backend/app/parsers/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/parsers/pdf_parser.py",
+      "to": "backend/app/parsers/pdf_parser.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/rag/__init__.py",
+      "to": "backend/app/rag/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/__init__.py",
+      "to": "backend/app/reranking/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/base.py",
+      "to": "backend/app/reranking/base.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/cloud.py",
+      "to": "backend/app/reranking/cloud.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/factory.py",
+      "to": "backend/app/reranking/factory.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/local_bge.py",
+      "to": "backend/app/reranking/local_bge.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/reranking/siliconflow.py",
+      "to": "backend/app/reranking/siliconflow.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/retrieval/__init__.py",
+      "to": "backend/app/retrieval/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/retrieval/retriever.py",
+      "to": "backend/app/retrieval/retriever.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/__init__.py",
+      "to": "backend/app/schemas/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/answer.py",
+      "to": "backend/app/schemas/answer.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/chunk.py",
+      "to": "backend/app/schemas/chunk.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/claim.py",
+      "to": "backend/app/schemas/claim.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/document.py",
+      "to": "backend/app/schemas/document.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/evidence.py",
+      "to": "backend/app/schemas/evidence.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/policy.py",
+      "to": "backend/app/schemas/policy.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/policy_history.py",
+      "to": "backend/app/schemas/policy_history.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/radar.py",
+      "to": "backend/app/schemas/radar.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/radar_api.py",
+      "to": "backend/app/schemas/radar_api.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/retrieval.py",
+      "to": "backend/app/schemas/retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/source_display.py",
+      "to": "backend/app/schemas/source_display.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/schemas/summary.py",
+      "to": "backend/app/schemas/summary.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/__init__.py",
+      "to": "backend/app/services/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/auth_store.py",
+      "to": "backend/app/services/auth_store.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/claim_pipeline.py",
+      "to": "backend/app/services/claim_pipeline.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/document_chunker.py",
+      "to": "backend/app/services/document_chunker.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/document_indexer.py",
+      "to": "backend/app/services/document_indexer.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/document_parser.py",
+      "to": "backend/app/services/document_parser.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/evidence_display.py",
+      "to": "backend/app/services/evidence_display.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/exchange_evidence_display.py",
+      "to": "backend/app/services/exchange_evidence_display.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/pdf_layout.py",
+      "to": "backend/app/services/pdf_layout.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/pdf_page_image.py",
+      "to": "backend/app/services/pdf_page_image.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/policy_history.py",
+      "to": "backend/app/services/policy_history.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/policy_ingestion.py",
+      "to": "backend/app/services/policy_ingestion.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/policy_list_info.py",
+      "to": "backend/app/services/policy_list_info.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/policy_storage.py",
+      "to": "backend/app/services/policy_storage.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/qa_topic_hints.py",
+      "to": "backend/app/services/qa_topic_hints.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_api.py",
+      "to": "backend/app/services/radar_api.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_api_mapper.py",
+      "to": "backend/app/services/radar_api_mapper.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_discovery_jobs.py",
+      "to": "backend/app/services/radar_discovery_jobs.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_explanation.py",
+      "to": "backend/app/services/radar_explanation.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_matching.py",
+      "to": "backend/app/services/radar_matching.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_processor.py",
+      "to": "backend/app/services/radar_processor.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_scan.py",
+      "to": "backend/app/services/radar_scan.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_store.py",
+      "to": "backend/app/services/radar_store.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_upstream.py",
+      "to": "backend/app/services/radar_upstream.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/radar_web.py",
+      "to": "backend/app/services/radar_web.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/rag_pipeline.py",
+      "to": "backend/app/services/rag_pipeline.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/retrieval_pipeline.py",
+      "to": "backend/app/services/retrieval_pipeline.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/summary_grounding.py",
+      "to": "backend/app/services/summary_grounding.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/summary_pipeline.py",
+      "to": "backend/app/services/summary_pipeline.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/services/table_projection.py",
+      "to": "backend/app/services/table_projection.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/vector_store/__init__.py",
+      "to": "backend/app/vector_store/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/app/vector_store/milvus_store.py",
+      "to": "backend/app/vector_store/milvus_store.py"
+    },
+    {
+      "from": "kandongbaodan_backend/conftest.py",
+      "to": "backend/conftest.py"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/policy_history_api_20261028.md",
+      "to": "docs/backend/policy_history_api_20261028.md"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_discovery_in_app_20261109.md",
+      "to": "docs/backend/radar_discovery_in_app_20261109.md"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_test_assets/events.json",
+      "to": "backend/test_data/radar/events.json"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_test_assets/gold_labels.csv",
+      "to": "backend/test_data/radar/gold_labels.csv"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_test_assets/review_template.csv",
+      "to": "backend/test_data/radar/review_template.csv"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_test_assets/synthetic_critical_illness_policy.pdf",
+      "to": "backend/test_data/radar/synthetic_critical_illness_policy.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_testing.md",
+      "to": "docs/backend/radar_testing.md"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/radar_upstream_20261028.md",
+      "to": "docs/backend/radar_upstream_20261028.md"
+    },
+    {
+      "from": "kandongbaodan_backend/docs/summary_correctness_fixes_20261027.md",
+      "to": "docs/backend/summary_correctness_fixes_20261027.md"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/1_Pooling/config.json",
+      "to": "backend/models/bge-m3/1_Pooling/config.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/MODEL_SOURCE.txt",
+      "to": "backend/models/bge-m3/MODEL_SOURCE.txt"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/colbert_linear.pt",
+      "to": "backend/models/bge-m3/colbert_linear.pt"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/config.json",
+      "to": "backend/models/bge-m3/config.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/config_sentence_transformers.json",
+      "to": "backend/models/bge-m3/config_sentence_transformers.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/modules.json",
+      "to": "backend/models/bge-m3/modules.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/pytorch_model.bin",
+      "to": "backend/models/bge-m3/pytorch_model.bin"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/sentence_bert_config.json",
+      "to": "backend/models/bge-m3/sentence_bert_config.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/sentencepiece.bpe.model",
+      "to": "backend/models/bge-m3/sentencepiece.bpe.model"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/sparse_linear.pt",
+      "to": "backend/models/bge-m3/sparse_linear.pt"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/special_tokens_map.json",
+      "to": "backend/models/bge-m3/special_tokens_map.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/tokenizer.json",
+      "to": "backend/models/bge-m3/tokenizer.json"
+    },
+    {
+      "from": "kandongbaodan_backend/models/bge-m3/tokenizer_config.json",
+      "to": "backend/models/bge-m3/tokenizer_config.json"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.json",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.json"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.pdiparams",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.pdiparams"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.yml",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.yml"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.json",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.json"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.pdiparams",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.pdiparams"
+    },
+    {
+      "from": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.yml",
+      "to": "backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.yml"
+    },
+    {
+      "from": "kandongbaodan_backend/pytest.ini",
+      "to": "backend/pytest.ini"
+    },
+    {
+      "from": "kandongbaodan_backend/requirements-dev.txt",
+      "to": "backend/requirements-dev.txt"
+    },
+    {
+      "from": "kandongbaodan_backend/requirements-macos.in",
+      "to": "backend/requirements-macos.in"
+    },
+    {
+      "from": "kandongbaodan_backend/requirements.txt",
+      "to": "backend/requirements.txt"
+    },
+    {
+      "from": "kandongbaodan_backend/run_backend.py",
+      "to": "backend/run_backend.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/benchmark_hybrid_retrieval.py",
+      "to": "backend/scripts/benchmark_hybrid_retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/benchmark_reranker.py",
+      "to": "backend/scripts/benchmark_reranker.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/benchmark_retrieval.py",
+      "to": "backend/scripts/benchmark_retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/build_golden_documents.py",
+      "to": "backend/scripts/build_golden_documents.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/build_retrieval_eval.py",
+      "to": "backend/scripts/build_retrieval_eval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/generate_evidence_pack_examples.py",
+      "to": "backend/scripts/generate_evidence_pack_examples.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/radar_collect.py",
+      "to": "backend/scripts/radar_collect.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/radar_import.py",
+      "to": "backend/scripts/radar_import.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/radar_scan.py",
+      "to": "backend/scripts/radar_scan.py"
+    },
+    {
+      "from": "kandongbaodan_backend/scripts/radar_test_setup.py",
+      "to": "backend/scripts/radar_test_setup.py"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/README.md",
+      "to": "backend/test_data/README.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/claim_verification_regression/CLAIM_VERIFICATION_REPORT.md",
+      "to": "backend/test_data/claim_verification_regression/CLAIM_VERIFICATION_REPORT.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/claim_verification_regression/claim_verification_results.baseline.json",
+      "to": "backend/test_data/claim_verification_regression/claim_verification_results.baseline.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/claim_verification_regression/claim_verification_results.json",
+      "to": "backend/test_data/claim_verification_regression/claim_verification_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/claim_verification_regression/claims.json",
+      "to": "backend/test_data/claim_verification_regression/claims.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/claim_verification_regression/run_claim_regression.py",
+      "to": "backend/test_data/claim_verification_regression/run_claim_regression.py"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/future/.gitkeep",
+      "to": "backend/test_data/future/.gitkeep"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_mixed.pdf",
+      "to": "backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_mixed.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_scanned.pdf",
+      "to": "backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_scanned.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/anchor_phrases.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/anchor_phrases.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/evidence_pack_examples.md",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/evidence_pack_examples.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/metadata.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/metadata.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/rag_e2e_smoke_report.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/rag_e2e_smoke_report.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.md",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.md",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.md",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_report.md",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_report.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_resolved.json",
+      "to": "backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_resolved.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/original/pingan_1810_original.pdf",
+      "to": "backend/test_data/golden_documents/pingan_1810/original/pingan_1810_original.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/ingestion_results.json",
+      "to": "backend/test_data/multi_policy_regression/ingestion_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/manifest.json",
+      "to": "backend/test_data/multi_policy_regression/manifest.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/multi_policy_regression_report.md",
+      "to": "backend/test_data/multi_policy_regression/multi_policy_regression_report.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/multi_policy_regression_results.json",
+      "to": "backend/test_data/multi_policy_regression/multi_policy_regression_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/chinalife_kangning_xiangban.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/chinalife_kangning_xiangban.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/chinalife_zhengbao_hezuo.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/chinalife_zhengbao_hezuo.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/cpic_jindian_rensheng.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/cpic_jindian_rensheng.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/nci_dawanqu_chongji.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/nci_dawanqu_chongji.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/pingan_henghuang_jinsheng_nianjin.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/pingan_henghuang_jinsheng_nianjin.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/taikang_anxin_gaoduan_yiliao.pdf",
+      "to": "backend/test_data/multi_policy_regression/pdfs/taikang_anxin_gaoduan_yiliao.pdf"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/phase_9_6_report.md",
+      "to": "backend/test_data/multi_policy_regression/phase_9_6_report.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/reranker_benchmark_results.json",
+      "to": "backend/test_data/multi_policy_regression/reranker_benchmark_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/retrieval_results.json",
+      "to": "backend/test_data/multi_policy_regression/retrieval_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/run_ingestion.py",
+      "to": "backend/test_data/multi_policy_regression/run_ingestion.py"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/run_reranker_benchmark.py",
+      "to": "backend/test_data/multi_policy_regression/run_reranker_benchmark.py"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/multi_policy_regression/run_retrieval.py",
+      "to": "backend/test_data/multi_policy_regression/run_retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/policy_summary_regression/POLICY_SUMMARY_REPORT.md",
+      "to": "backend/test_data/policy_summary_regression/POLICY_SUMMARY_REPORT.md"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/policy_summary_regression/gold.json",
+      "to": "backend/test_data/policy_summary_regression/gold.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/policy_summary_regression/policy_summary_results.baseline.json",
+      "to": "backend/test_data/policy_summary_regression/policy_summary_results.baseline.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/policy_summary_regression/policy_summary_results.json",
+      "to": "backend/test_data/policy_summary_regression/policy_summary_results.json"
+    },
+    {
+      "from": "kandongbaodan_backend/test_data/policy_summary_regression/run_policy_summary_regression.py",
+      "to": "backend/test_data/policy_summary_regression/run_policy_summary_regression.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/__init__.py",
+      "to": "backend/tests/__init__.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/fixtures/radar/duplicate_external_id.json",
+      "to": "backend/tests/fixtures/radar/duplicate_external_id.json"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/fixtures/radar/invalid_missing_required.json",
+      "to": "backend/tests/fixtures/radar/invalid_missing_required.json"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/fixtures/radar/multiple_sources.json",
+      "to": "backend/tests/fixtures/radar/multiple_sources.json"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/fixtures/radar/unrelated_event.json",
+      "to": "backend/tests/fixtures/radar/unrelated_event.json"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/fixtures/radar/valid_critical_illness.json",
+      "to": "backend/tests/fixtures/radar/valid_critical_illness.json"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_api_retrieval.py",
+      "to": "backend/tests/test_api_retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_auth.py",
+      "to": "backend/tests/test_auth.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_chunking.py",
+      "to": "backend/tests/test_chunking.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_citation_retry.py",
+      "to": "backend/tests/test_citation_retry.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_claim_verification.py",
+      "to": "backend/tests/test_claim_verification.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_compound_qa_scope.py",
+      "to": "backend/tests/test_compound_qa_scope.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_deepseek_answer.py",
+      "to": "backend/tests/test_deepseek_answer.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_deepseek_errors.py",
+      "to": "backend/tests/test_deepseek_errors.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_embedding.py",
+      "to": "backend/tests/test_embedding.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_evidence_builder.py",
+      "to": "backend/tests/test_evidence_builder.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_evidence_display.py",
+      "to": "backend/tests/test_evidence_display.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_exchange_evidence_display.py",
+      "to": "backend/tests/test_exchange_evidence_display.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_frontend_api.py",
+      "to": "backend/tests/test_frontend_api.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_golden_documents.py",
+      "to": "backend/tests/test_golden_documents.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_health.py",
+      "to": "backend/tests/test_health.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_hybrid_retrieval.py",
+      "to": "backend/tests/test_hybrid_retrieval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_hybrid_source_projection.py",
+      "to": "backend/tests/test_hybrid_source_projection.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_incomplete_ingestion.py",
+      "to": "backend/tests/test_incomplete_ingestion.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_insured_person.py",
+      "to": "backend/tests/test_insured_person.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_milvus_store.py",
+      "to": "backend/tests/test_milvus_store.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_ocr.py",
+      "to": "backend/tests/test_ocr.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_parse.py",
+      "to": "backend/tests/test_parse.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_pdf_page_image.py",
+      "to": "backend/tests/test_pdf_page_image.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_policies.py",
+      "to": "backend/tests/test_policies.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_policy_list_info.py",
+      "to": "backend/tests/test_policy_list_info.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_policy_summary.py",
+      "to": "backend/tests/test_policy_summary.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_public_policy_layout.py",
+      "to": "backend/tests/test_public_policy_layout.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_qa_topic_hints.py",
+      "to": "backend/tests/test_qa_topic_hints.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_analysis_schema.py",
+      "to": "backend/tests/test_radar_analysis_schema.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_api.py",
+      "to": "backend/tests/test_radar_api.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_discovery_jobs.py",
+      "to": "backend/tests/test_radar_discovery_jobs.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_explanation.py",
+      "to": "backend/tests/test_radar_explanation.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_explanation_generator.py",
+      "to": "backend/tests/test_radar_explanation_generator.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_import.py",
+      "to": "backend/tests/test_radar_import.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_matching.py",
+      "to": "backend/tests/test_radar_matching.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_processor.py",
+      "to": "backend/tests/test_radar_processor.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_scan.py",
+      "to": "backend/tests/test_radar_scan.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_radar_store.py",
+      "to": "backend/tests/test_radar_store.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_rag_e2e.py",
+      "to": "backend/tests/test_rag_e2e.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_rag_e2e_smoke.py",
+      "to": "backend/tests/test_rag_e2e_smoke.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_release_history.py",
+      "to": "backend/tests/test_release_history.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_reranker.py",
+      "to": "backend/tests/test_reranker.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_retrieval_benchmark.py",
+      "to": "backend/tests/test_retrieval_benchmark.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_retrieval_eval.py",
+      "to": "backend/tests/test_retrieval_eval.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_retriever.py",
+      "to": "backend/tests/test_retriever.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_siliconflow_reranker.py",
+      "to": "backend/tests/test_siliconflow_reranker.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_startup_compat.py",
+      "to": "backend/tests/test_startup_compat.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_summary_correctness.py",
+      "to": "backend/tests/test_summary_correctness.py"
+    },
+    {
+      "from": "kandongbaodan_backend/tests/test_summary_recovery.py",
+      "to": "backend/tests/test_summary_recovery.py"
+    },
+    {
+      "from": "kandongbaodan_frontend/.gitignore",
+      "to": "frontend/.gitignore"
+    },
+    {
+      "from": "kandongbaodan_frontend/.metadata",
+      "to": "frontend/.metadata"
+    },
+    {
+      "from": "kandongbaodan_frontend/README.md",
+      "to": "frontend/README.md"
+    },
+    {
+      "from": "kandongbaodan_frontend/analysis_options.yaml",
+      "to": "frontend/analysis_options.yaml"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/backgrounds/caramel.jpg",
+      "to": "frontend/assets/backgrounds/caramel.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/backgrounds/gummies.jpg",
+      "to": "frontend/assets/backgrounds/gummies.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/backgrounds/ice_cream.jpg",
+      "to": "frontend/assets/backgrounds/ice_cream.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/backgrounds/pudding.jpg",
+      "to": "frontend/assets/backgrounds/pudding.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/fonts/NotoSansSC-Regular.otf",
+      "to": "frontend/assets/fonts/NotoSansSC-Regular.otf"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/fonts/OFL.txt",
+      "to": "frontend/assets/fonts/OFL.txt"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/fonts/Roboto-Regular.ttf",
+      "to": "frontend/assets/fonts/Roboto-Regular.ttf"
+    },
+    {
+      "from": "kandongbaodan_frontend/assets/fonts/Roboto_LICENSE.txt",
+      "to": "frontend/assets/fonts/Roboto_LICENSE.txt"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/.last_build_id",
+      "to": "frontend/build/web/.last_build_id"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/AssetManifest.bin",
+      "to": "frontend/build/web/assets/AssetManifest.bin"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/AssetManifest.bin.json",
+      "to": "frontend/build/web/assets/AssetManifest.bin.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/FontManifest.json",
+      "to": "frontend/build/web/assets/FontManifest.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/NOTICES",
+      "to": "frontend/build/web/assets/NOTICES"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/caramel.jpg",
+      "to": "frontend/build/web/assets/assets/backgrounds/caramel.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/gummies.jpg",
+      "to": "frontend/build/web/assets/assets/backgrounds/gummies.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/ice_cream.jpg",
+      "to": "frontend/build/web/assets/assets/backgrounds/ice_cream.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/pudding.jpg",
+      "to": "frontend/build/web/assets/assets/backgrounds/pudding.jpg"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/fonts/NotoSansSC-Regular.otf",
+      "to": "frontend/build/web/assets/assets/fonts/NotoSansSC-Regular.otf"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/assets/fonts/Roboto-Regular.ttf",
+      "to": "frontend/build/web/assets/assets/fonts/Roboto-Regular.ttf"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/fonts/MaterialIcons-Regular.otf",
+      "to": "frontend/build/web/assets/fonts/MaterialIcons-Regular.otf"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+      "to": "frontend/build/web/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/shaders/ink_sparkle.frag",
+      "to": "frontend/build/web/assets/shaders/ink_sparkle.frag"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/assets/shaders/stretch_effect.frag",
+      "to": "frontend/build/web/assets/shaders/stretch_effect.frag"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.js",
+      "to": "frontend/build/web/canvaskit/canvaskit.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.js.symbols",
+      "to": "frontend/build/web/canvaskit/canvaskit.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.wasm",
+      "to": "frontend/build/web/canvaskit/canvaskit.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.js",
+      "to": "frontend/build/web/canvaskit/chromium/canvaskit.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.js.symbols",
+      "to": "frontend/build/web/canvaskit/chromium/canvaskit.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.wasm",
+      "to": "frontend/build/web/canvaskit/chromium/canvaskit.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm.js",
+      "to": "frontend/build/web/canvaskit/skwasm.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm.js.symbols",
+      "to": "frontend/build/web/canvaskit/skwasm.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm.wasm",
+      "to": "frontend/build/web/canvaskit/skwasm.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.js",
+      "to": "frontend/build/web/canvaskit/skwasm_heavy.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.js.symbols",
+      "to": "frontend/build/web/canvaskit/skwasm_heavy.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.wasm",
+      "to": "frontend/build/web/canvaskit/skwasm_heavy.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.js",
+      "to": "frontend/build/web/canvaskit/webparagraph/canvaskit.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.js.symbols",
+      "to": "frontend/build/web/canvaskit/webparagraph/canvaskit.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.wasm",
+      "to": "frontend/build/web/canvaskit/webparagraph/canvaskit.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/wimp.js",
+      "to": "frontend/build/web/canvaskit/wimp.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/wimp.js.symbols",
+      "to": "frontend/build/web/canvaskit/wimp.js.symbols"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/canvaskit/wimp.wasm",
+      "to": "frontend/build/web/canvaskit/wimp.wasm"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/favicon.png",
+      "to": "frontend/build/web/favicon.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/flutter.js",
+      "to": "frontend/build/web/flutter.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/flutter_bootstrap.js",
+      "to": "frontend/build/web/flutter_bootstrap.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/flutter_service_worker.js",
+      "to": "frontend/build/web/flutter_service_worker.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/icons/Icon-192.png",
+      "to": "frontend/build/web/icons/Icon-192.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/icons/Icon-512.png",
+      "to": "frontend/build/web/icons/Icon-512.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/icons/Icon-maskable-192.png",
+      "to": "frontend/build/web/icons/Icon-maskable-192.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/icons/Icon-maskable-512.png",
+      "to": "frontend/build/web/icons/Icon-maskable-512.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/index.html",
+      "to": "frontend/build/web/index.html"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/main.dart.js",
+      "to": "frontend/build/web/main.dart.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/manifest.json",
+      "to": "frontend/build/web/manifest.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/build/web/version.json",
+      "to": "frontend/build/web/version.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/adaptive_background.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/background/adaptive_background.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/background_engine.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/background/background_engine.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/background_settings.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/background/background_settings.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/main.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/main.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/analysis_progress_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/analysis_progress_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/feature_unavailable_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/feature_unavailable_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/full_report_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/full_report_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/home_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/home_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/insured_people_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/insured_people_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/login_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/login_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/my_reports_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/my_reports_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/placeholder_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/placeholder_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_document_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/policy_document_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_overview_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/policy_overview_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_qa_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/policy_qa_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/radar_event_detail_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/radar_event_detail_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/radar_page.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/pages/radar_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/glass_back_button.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/widgets/glass_back_button.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/glass_bottom_navigation.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/widgets/glass_bottom_navigation.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/insured_home_shell.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/widgets/insured_home_shell.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/policy_evidence_sheet.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/widgets/policy_evidence_sheet.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/policy_summary_content.dart",
+      "to": "docs/archive/frontend/monochrome-update-20261027/before/lib/widgets/policy_summary_content.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/changed-files.txt",
+      "to": "docs/archive/frontend/monochrome-update-20261027/changed-files.txt"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/full-tests.jsonl",
+      "to": "docs/archive/frontend/monochrome-update-20261027/full-tests.jsonl"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/monochrome-update-20261027/source-before-sha256.json",
+      "to": "docs/archive/frontend/monochrome-update-20261027/source-before-sha256.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/policy-history-20261028.md",
+      "to": "docs/frontend/policy-history-20261028.md"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/radar-alignment-20261028.md",
+      "to": "docs/frontend/radar-alignment-20261028.md"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/radar-baseline-tests.jsonl",
+      "to": "docs/archive/frontend/radar-baseline-tests.jsonl"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/radar-handoff-sha256.json",
+      "to": "docs/archive/frontend/radar-handoff-sha256.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/radar-tests.jsonl",
+      "to": "docs/archive/frontend/radar-tests.jsonl"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/text-rendering-fix/preserved-ui-sha256.json",
+      "to": "docs/archive/frontend/text-rendering-fix/preserved-ui-sha256.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/before/lib/background/adaptive_background.dart",
+      "to": "docs/archive/frontend/white-glass-update/before/lib/background/adaptive_background.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/home_page.dart",
+      "to": "docs/archive/frontend/white-glass-update/before/lib/pages/home_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/radar_event_detail_page.dart",
+      "to": "docs/archive/frontend/white-glass-update/before/lib/pages/radar_event_detail_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/radar_page.dart",
+      "to": "docs/archive/frontend/white-glass-update/before/lib/pages/radar_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/before/lib/widgets/glass_bottom_navigation.dart",
+      "to": "docs/archive/frontend/white-glass-update/before/lib/widgets/glass_bottom_navigation.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/docs/white-glass-update/source-before-sha256.json",
+      "to": "docs/archive/frontend/white-glass-update/source-before-sha256.json"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/adaptive_background.dart",
+      "to": "frontend/lib/background/adaptive_background.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/background_engine.dart",
+      "to": "frontend/lib/background/background_engine.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/background_gallery.dart",
+      "to": "frontend/lib/background/background_gallery.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/background_settings.dart",
+      "to": "frontend/lib/background/background_settings.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/theme_gallery.dart",
+      "to": "frontend/lib/background/theme_gallery.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/background/theme_preview.dart",
+      "to": "frontend/lib/background/theme_preview.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/config/api_config.dart",
+      "to": "frontend/lib/config/api_config.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/config/app_appearance.dart",
+      "to": "frontend/lib/config/app_appearance.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/config/navigation_items.dart",
+      "to": "frontend/lib/config/navigation_items.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/controllers/radar_controller.dart",
+      "to": "frontend/lib/controllers/radar_controller.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/main.dart",
+      "to": "frontend/lib/main.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/models/policy_answer_presentation.dart",
+      "to": "frontend/lib/models/policy_answer_presentation.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/models/policy_history.dart",
+      "to": "frontend/lib/models/policy_history.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/models/policy_models.dart",
+      "to": "frontend/lib/models/policy_models.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/models/radar_models.dart",
+      "to": "frontend/lib/models/radar_models.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/analysis_preview_page.dart",
+      "to": "frontend/lib/pages/analysis_preview_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/analysis_progress_page.dart",
+      "to": "frontend/lib/pages/analysis_progress_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/deep_analysis_progress_page.dart",
+      "to": "frontend/lib/pages/deep_analysis_progress_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/feature_unavailable_page.dart",
+      "to": "frontend/lib/pages/feature_unavailable_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/full_report_page.dart",
+      "to": "frontend/lib/pages/full_report_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/home_page.dart",
+      "to": "frontend/lib/pages/home_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/insured_people_page.dart",
+      "to": "frontend/lib/pages/insured_people_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/login_page.dart",
+      "to": "frontend/lib/pages/login_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/my_reports_page.dart",
+      "to": "frontend/lib/pages/my_reports_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/payment_page.dart",
+      "to": "frontend/lib/pages/payment_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/placeholder_page.dart",
+      "to": "frontend/lib/pages/placeholder_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/policy_document_page.dart",
+      "to": "frontend/lib/pages/policy_document_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/policy_overview_page.dart",
+      "to": "frontend/lib/pages/policy_overview_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/policy_qa_page.dart",
+      "to": "frontend/lib/pages/policy_qa_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/policy_upload_confirm_page.dart",
+      "to": "frontend/lib/pages/policy_upload_confirm_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/radar_discovery_page.dart",
+      "to": "frontend/lib/pages/radar_discovery_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/radar_event_detail_page.dart",
+      "to": "frontend/lib/pages/radar_event_detail_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/radar_page.dart",
+      "to": "frontend/lib/pages/radar_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/pages/user_profile_page.dart",
+      "to": "frontend/lib/pages/user_profile_page.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/auth_api.dart",
+      "to": "frontend/lib/services/auth_api.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/auth_session.dart",
+      "to": "frontend/lib/services/auth_session.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/demo_account_store.dart",
+      "to": "frontend/lib/services/demo_account_store.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/file_selection_options.dart",
+      "to": "frontend/lib/services/file_selection_options.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/file_selection_options_stub.dart",
+      "to": "frontend/lib/services/file_selection_options_stub.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/file_selection_options_web.dart",
+      "to": "frontend/lib/services/file_selection_options_web.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/pdf_window_stub.dart",
+      "to": "frontend/lib/services/pdf_window_stub.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/pdf_window_web.dart",
+      "to": "frontend/lib/services/pdf_window_web.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/policy_api.dart",
+      "to": "frontend/lib/services/policy_api.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/services/radar_api.dart",
+      "to": "frontend/lib/services/radar_api.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/ai_chat_box.dart",
+      "to": "frontend/lib/widgets/ai_chat_box.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/attachment_menu.dart",
+      "to": "frontend/lib/widgets/attachment_menu.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/glass_back_button.dart",
+      "to": "frontend/lib/widgets/glass_back_button.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/glass_bottom_navigation.dart",
+      "to": "frontend/lib/widgets/glass_bottom_navigation.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/insured_home_shell.dart",
+      "to": "frontend/lib/widgets/insured_home_shell.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/insured_person_form.dart",
+      "to": "frontend/lib/widgets/insured_person_form.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/mobile_viewport.dart",
+      "to": "frontend/lib/widgets/mobile_viewport.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/person_info_card.dart",
+      "to": "frontend/lib/widgets/person_info_card.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/person_menu.dart",
+      "to": "frontend/lib/widgets/person_menu.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_answer_body.dart",
+      "to": "frontend/lib/widgets/policy_answer_body.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_chart_card.dart",
+      "to": "frontend/lib/widgets/policy_chart_card.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_evidence_sheet.dart",
+      "to": "frontend/lib/widgets/policy_evidence_sheet.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_insured_person.dart",
+      "to": "frontend/lib/widgets/policy_insured_person.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_original_page_view.dart",
+      "to": "frontend/lib/widgets/policy_original_page_view.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_source_blocks.dart",
+      "to": "frontend/lib/widgets/policy_source_blocks.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_summary_content.dart",
+      "to": "frontend/lib/widgets/policy_summary_content.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/lib/widgets/policy_upload_materials.dart",
+      "to": "frontend/lib/widgets/policy_upload_materials.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/pubspec.lock",
+      "to": "frontend/pubspec.lock"
+    },
+    {
+      "from": "kandongbaodan_frontend/pubspec.yaml",
+      "to": "frontend/pubspec.yaml"
+    },
+    {
+      "from": "kandongbaodan_frontend/serve_web.py",
+      "to": "frontend/serve_web.py"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/app_auth_gate_test.dart",
+      "to": "frontend/test/app_auth_gate_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/auth_api_test.dart",
+      "to": "frontend/test/auth_api_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/auth_session_test.dart",
+      "to": "frontend/test/auth_session_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/background_engine_test.dart",
+      "to": "frontend/test/background_engine_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/citation_ui_test.dart",
+      "to": "frontend/test/citation_ui_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/complete_evidence_test.dart",
+      "to": "frontend/test/complete_evidence_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/document_hybrid_routes_test.dart",
+      "to": "frontend/test/document_hybrid_routes_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/fixtures/radar_fixtures.dart",
+      "to": "frontend/test/fixtures/radar_fixtures.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/inline_chart_test.dart",
+      "to": "frontend/test/inline_chart_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/insured_people_test.dart",
+      "to": "frontend/test/insured_people_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/login_page_test.dart",
+      "to": "frontend/test/login_page_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/mobile_layout_test.dart",
+      "to": "frontend/test/mobile_layout_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/monochrome_theme_test.dart",
+      "to": "frontend/test/monochrome_theme_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/policy_api_test.dart",
+      "to": "frontend/test/policy_api_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/policy_assignment_test.dart",
+      "to": "frontend/test/policy_assignment_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/policy_list_info_test.dart",
+      "to": "frontend/test/policy_list_info_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/policy_models_test.dart",
+      "to": "frontend/test/policy_models_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/qa_waiting_test.dart",
+      "to": "frontend/test/qa_waiting_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/radar_api_test.dart",
+      "to": "frontend/test/radar_api_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/radar_auth_gate_test.dart",
+      "to": "frontend/test/radar_auth_gate_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/radar_controller_test.dart",
+      "to": "frontend/test/radar_controller_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/radar_discovery_test.dart",
+      "to": "frontend/test/radar_discovery_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/radar_page_test.dart",
+      "to": "frontend/test/radar_page_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/release_history_test.dart",
+      "to": "frontend/test/release_history_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/summary_recovery_test.dart",
+      "to": "frontend/test/summary_recovery_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/table_original_layout_test.dart",
+      "to": "frontend/test/table_original_layout_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/text_rendering_regression_test.dart",
+      "to": "frontend/test/text_rendering_regression_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/upload_recovery_test.dart",
+      "to": "frontend/test/upload_recovery_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/white_glass_visual_test.dart",
+      "to": "frontend/test/white_glass_visual_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/test/widget_test.dart",
+      "to": "frontend/test/widget_test.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/tool/preview.dart",
+      "to": "frontend/tool/preview.dart"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/favicon.png",
+      "to": "frontend/web/favicon.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/flutter_bootstrap.js",
+      "to": "frontend/web/flutter_bootstrap.js"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/icons/Icon-192.png",
+      "to": "frontend/web/icons/Icon-192.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/icons/Icon-512.png",
+      "to": "frontend/web/icons/Icon-512.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/icons/Icon-maskable-192.png",
+      "to": "frontend/web/icons/Icon-maskable-192.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/icons/Icon-maskable-512.png",
+      "to": "frontend/web/icons/Icon-maskable-512.png"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/index.html",
+      "to": "frontend/web/index.html"
+    },
+    {
+      "from": "kandongbaodan_frontend/web/manifest.json",
+      "to": "frontend/web/manifest.json"
+    },
+    {
+      "from": "mac_runtime.py",
+      "to": "scripts/mac/mac_runtime.py"
+    },
+    {
+      "from": "native/SOURCE.json",
+      "to": "runtime/native/SOURCE.json"
+    },
+    {
+      "from": "native/arm64/libgcc_s.1.1.dylib",
+      "to": "runtime/native/arm64/libgcc_s.1.1.dylib"
+    },
+    {
+      "from": "native/arm64/libgcc_s.1.dylib",
+      "to": "runtime/native/arm64/libgcc_s.1.dylib"
+    },
+    {
+      "from": "native/arm64/libgfortran.5.dylib",
+      "to": "runtime/native/arm64/libgfortran.5.dylib"
+    },
+    {
+      "from": "native/arm64/libgomp.1.dylib",
+      "to": "runtime/native/arm64/libgomp.1.dylib"
+    },
+    {
+      "from": "native/arm64/libquadmath.0.dylib",
+      "to": "runtime/native/arm64/libquadmath.0.dylib"
+    },
+    {
+      "from": "native/licenses/COPYING.RUNTIME",
+      "to": "runtime/native/licenses/COPYING.RUNTIME"
+    },
+    {
+      "from": "native/licenses/COPYING3",
+      "to": "runtime/native/licenses/COPYING3"
+    },
+    {
+      "from": "native/x86_64/libgcc_s.1.1.dylib",
+      "to": "runtime/native/x86_64/libgcc_s.1.1.dylib"
+    },
+    {
+      "from": "native/x86_64/libgcc_s.1.dylib",
+      "to": "runtime/native/x86_64/libgcc_s.1.dylib"
+    },
+    {
+      "from": "native/x86_64/libgfortran.5.dylib",
+      "to": "runtime/native/x86_64/libgfortran.5.dylib"
+    },
+    {
+      "from": "native/x86_64/libgomp.1.dylib",
+      "to": "runtime/native/x86_64/libgomp.1.dylib"
+    },
+    {
+      "from": "native/x86_64/libquadmath.0.dylib",
+      "to": "runtime/native/x86_64/libquadmath.0.dylib"
+    },
+    {
+      "from": "requirements-arm64.lock",
+      "to": "runtime/locks/requirements-arm64.lock"
+    },
+    {
+      "from": "requirements-x86_64.lock",
+      "to": "runtime/locks/requirements-x86_64.lock"
+    },
+    {
+      "from": "runtime_archives/manifest.json",
+      "to": "runtime/archives/manifest.json"
+    },
+    {
+      "from": "runtime_archives/python-arm64.tar.gz",
+      "to": "runtime/archives/python-arm64.tar.gz"
+    },
+    {
+      "from": "runtime_archives/python-x86_64.tar.gz",
+      "to": "runtime/archives/python-x86_64.tar.gz"
+    },
+    {
+      "from": "start_local.py",
+      "to": "scripts/mac/start_local.py"
+    },
+    {
+      "from": "verify_integrity.py",
+      "to": "scripts/verify_integrity.py"
+    },
+    {
+      "from": "wheelhouse/arm64/PyYAML-6.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/PyYAML-6.0.2-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/aiohttp-3.14.5-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/aiohttp-3.14.5-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/chardet-7.7.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/chardet-7.7.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/frozenlist-1.8.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/frozenlist-1.8.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/httptools-0.9.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/httptools-0.9.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/jiter-0.18.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/jiter-0.18.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/lxml-6.1.3-cp311-cp311-macosx_10_9_universal2.whl",
+      "to": "runtime/wheels/arm64/lxml-6.1.3-cp311-cp311-macosx_10_9_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/lz4-4.4.5-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/lz4-4.4.5-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/markupsafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/markupsafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/multidict-7.2.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/multidict-7.2.1-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/numpy-1.26.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/numpy-1.26.4-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/onnxruntime-1.16.3-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/onnxruntime-1.16.3-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/opencv_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/opencv_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/paddlepaddle-3.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/paddlepaddle-3.0.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pandas-2.2.3-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pandas-2.2.3-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pillow-11.3.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pillow-11.3.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/propcache-0.5.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/propcache-0.5.4-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pyarrow-17.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pyarrow-17.0.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_universal2.whl",
+      "to": "runtime/wheels/arm64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pydantic_core-2.50.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pydantic_core-2.50.1-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pymupdf-1.26.6-cp310-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pymupdf-1.26.6-cp310-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/pypdfium2-4.30.0-py3-none-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/pypdfium2-4.30.0-py3-none-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/regex-2026.9.29-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/regex-2026.9.29-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/scikit_learn-1.5.2-cp311-cp311-macosx_12_0_arm64.whl",
+      "to": "runtime/wheels/arm64/scikit_learn-1.5.2-cp311-cp311-macosx_12_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/scipy-1.13.1-cp311-cp311-macosx_12_0_arm64.whl",
+      "to": "runtime/wheels/arm64/scipy-1.13.1-cp311-cp311-macosx_12_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/sentencepiece-0.2.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/sentencepiece-0.2.2-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/shapely-2.2.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/shapely-2.2.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/sqlalchemy-2.1.6-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/sqlalchemy-2.1.6-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/tiktoken-0.14.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/tiktoken-0.14.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/tokenizers-0.19.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/tokenizers-0.19.1-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/torch-2.2.2-cp311-none-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/torch-2.2.2-cp311-none-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/ujson-6.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/ujson-6.0.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/uvloop-0.21.0-cp311-cp311-macosx_10_9_universal2.whl",
+      "to": "runtime/wheels/arm64/uvloop-0.21.0-cp311-cp311-macosx_10_9_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/wcwidth-0.9.4-cp310-abi3-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/wcwidth-0.9.4-cp310-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/websockets-17.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/websockets-17.4-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/xxhash-4.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/xxhash-4.0.2-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/yarl-1.25.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/yarl-1.25.1-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/arm64/zstandard-0.25.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "to": "runtime/wheels/arm64/zstandard-0.25.0-cp311-cp311-macosx_11_0_arm64.whl"
+    },
+    {
+      "from": "wheelhouse/common/accelerate-0.34.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/accelerate-0.34.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/aiohappyeyeballs-2.7.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/aiosignal-1.4.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/aiosignal-1.4.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/annotated_doc-0.0.5-py3-none-any.whl",
+      "to": "runtime/wheels/common/annotated_doc-0.0.5-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/annotated_types-0.8.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/annotated_types-0.8.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/anyio-4.16.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/anyio-4.16.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/astor-0.8.1-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/astor-0.8.1-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/attrs-26.1.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/attrs-26.1.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/cachetools-7.2.8-py3-none-any.whl",
+      "to": "runtime/wheels/common/cachetools-7.2.8-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/certifi-2026.10.23-py3-none-any.whl",
+      "to": "runtime/wheels/common/certifi-2026.10.23-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/charset_normalizer-3.5.2-cp311-cp311-macosx_10_9_universal2.whl",
+      "to": "runtime/wheels/common/charset_normalizer-3.5.2-cp311-cp311-macosx_10_9_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/common/click-8.5.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/click-8.5.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/cloudpickle-3.1.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/cloudpickle-3.1.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/coloredlogs-15.0.1-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/coloredlogs-15.0.1-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/colorlog-6.12.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/colorlog-6.12.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/cssselect-1.6.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/cssselect-1.6.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/cssutils-2.15.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/cssutils-2.15.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/dataclasses_json-0.6.7-py3-none-any.whl",
+      "to": "runtime/wheels/common/dataclasses_json-0.6.7-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/datasets-2.21.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/datasets-2.21.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/decorator-5.3.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/decorator-5.3.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/dill-0.3.8-py3-none-any.whl",
+      "to": "runtime/wheels/common/dill-0.3.8-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/distro-1.9.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/distro-1.9.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/einops-0.8.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/einops-0.8.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/encutils-1.0.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/encutils-1.0.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/et_xmlfile-2.0.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/et_xmlfile-2.0.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/fastapi-0.156.8-py3-none-any.whl",
+      "to": "runtime/wheels/common/fastapi-0.156.8-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/filelock-4.2.6-py3-none-any.whl",
+      "to": "runtime/wheels/common/filelock-4.2.6-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/flagembedding-1.4.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/flagembedding-1.4.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/flatbuffers-25.12.19-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/fsspec-2024.6.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/fsspec-2024.6.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/ftfy-6.3.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/ftfy-6.3.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/gputil-1.4.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/gputil-1.4.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/grpcio-1.85.1-cp311-cp311-macosx_11_0_universal2.whl",
+      "to": "runtime/wheels/common/grpcio-1.85.1-cp311-cp311-macosx_11_0_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/common/h11-0.16.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/h11-0.16.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/httpcore-1.0.9-py3-none-any.whl",
+      "to": "runtime/wheels/common/httpcore-1.0.9-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/httpcore2-2.16.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/httpcore2-2.16.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/httpx-0.28.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/httpx-0.28.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/httpx2-2.16.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/httpx2-2.16.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/httpx_sse-0.4.3-py3-none-any.whl",
+      "to": "runtime/wheels/common/httpx_sse-0.4.3-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/huggingface_hub-0.36.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/huggingface_hub-0.36.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/humanfriendly-10.0-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/humanfriendly-10.0-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/idna-3.20-py3-none-any.whl",
+      "to": "runtime/wheels/common/idna-3.20-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/imagesize-2.0.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/imagesize-2.0.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/ir_datasets-0.6.3-py3-none-any.whl",
+      "to": "runtime/wheels/common/ir_datasets-0.6.3-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/jinja2-3.1.6-py3-none-any.whl",
+      "to": "runtime/wheels/common/jinja2-3.1.6-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/joblib-1.6.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/joblib-1.6.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/jsonpatch-1.39-py3-none-any.whl",
+      "to": "runtime/wheels/common/jsonpatch-1.39-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/jsonpointer-3.7-py3-none-any.whl",
+      "to": "runtime/wheels/common/jsonpointer-3.7-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langchain-0.3.27-py3-none-any.whl",
+      "to": "runtime/wheels/common/langchain-0.3.27-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langchain_community-0.3.31-py3-none-any.whl",
+      "to": "runtime/wheels/common/langchain_community-0.3.31-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langchain_core-0.3.79-py3-none-any.whl",
+      "to": "runtime/wheels/common/langchain_core-0.3.79-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langchain_openai-0.3.35-py3-none-any.whl",
+      "to": "runtime/wheels/common/langchain_openai-0.3.35-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langchain_text_splitters-0.3.11-py3-none-any.whl",
+      "to": "runtime/wheels/common/langchain_text_splitters-0.3.11-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/langsmith-0.14.17-py3-none-any.whl",
+      "to": "runtime/wheels/common/langsmith-0.14.17-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/marshmallow-3.26.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/marshmallow-3.26.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/milvus_lite-3.2.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/milvus_lite-3.2.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/more_itertools-11.2.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/more_itertools-11.2.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/mpmath-1.3.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/mpmath-1.3.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/multiprocess-0.70.16-py311-none-any.whl",
+      "to": "runtime/wheels/common/multiprocess-0.70.16-py311-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/mypy_extensions-1.1.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/mypy_extensions-1.1.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/networkx-3.6.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/networkx-3.6.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/openai-1.109.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/openai-1.109.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/openpyxl-3.1.5-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/openpyxl-3.1.5-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/opentelemetry_api-1.45.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/opentelemetry_api-1.45.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/opt_einsum-3.3.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/opt_einsum-3.3.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+      "to": "runtime/wheels/common/orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/common/packaging-25.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/packaging-25.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/paddleocr-3.0.3-py3-none-any.whl",
+      "to": "runtime/wheels/common/paddleocr-3.0.3-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/paddlex-3.0.3-py3-none-any.whl",
+      "to": "runtime/wheels/common/paddlex-3.0.3-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/peft-0.12.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/peft-0.12.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/premailer-3.10.0-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/premailer-3.10.0-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/prettytable-3.18.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/prettytable-3.18.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/protobuf-5.29.5-cp38-abi3-macosx_10_9_universal2.whl",
+      "to": "runtime/wheels/common/protobuf-5.29.5-cp38-abi3-macosx_10_9_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/common/py_cpuinfo-9.0.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/py_cpuinfo-9.0.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/pydantic-2.14.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/pydantic-2.14.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/pydantic_settings-2.16.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/pydantic_settings-2.16.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/pymilvus-3.0.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/pymilvus-3.0.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/pymilvus_model-0.3.4-py3-none-any.whl",
+      "to": "runtime/wheels/common/pymilvus_model-0.3.4-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/python_dateutil-4.0.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/python_dateutil-4.0.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/python_dotenv-1.2.4-py3-none-any.whl",
+      "to": "runtime/wheels/common/python_dotenv-1.2.4-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/python_multipart-0.0.32-py3-none-any.whl",
+      "to": "runtime/wheels/common/python_multipart-0.0.32-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/pytz-2026.6-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/pytz-2026.6-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/requests-2.34.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/requests-2.34.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/requests_toolbelt-1.0.0-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/requests_toolbelt-1.0.0-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/ruamel_yaml-0.19.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/ruamel_yaml-0.19.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/sentence_transformers-3.4.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/sentence_transformers-3.4.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/sniffio-1.3.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/sniffio-1.3.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/starlette-1.10.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/starlette-1.10.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/sympy-1.14.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/sympy-1.14.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/tenacity-9.2.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/tenacity-9.2.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/threadpoolctl-3.7.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/threadpoolctl-3.7.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/tqdm-4.70.1-py3-none-any.whl",
+      "to": "runtime/wheels/common/tqdm-4.70.1-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/transformers-4.44.2-py3-none-any.whl",
+      "to": "runtime/wheels/common/transformers-4.44.2-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/truststore-0.10.5-py3-none-any.whl",
+      "to": "runtime/wheels/common/truststore-0.10.5-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/typing_extensions-4.16.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/typing_extensions-4.16.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/typing_inspect-0.9.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/typing_inspect-0.9.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/typing_inspection-0.4.4-py3-none-any.whl",
+      "to": "runtime/wheels/common/typing_inspection-0.4.4-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/tzdata-2026.6-py2.py3-none-any.whl",
+      "to": "runtime/wheels/common/tzdata-2026.6-py2.py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/urllib3-2.8.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/urllib3-2.8.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/common/uuid_utils-0.19.0-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl",
+      "to": "runtime/wheels/common/uuid_utils-0.19.0-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl"
+    },
+    {
+      "from": "wheelhouse/common/uvicorn-0.54.0-py3-none-any.whl",
+      "to": "runtime/wheels/common/uvicorn-0.54.0-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/PyYAML-6.0.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/PyYAML-6.0.2-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/aiohttp-3.14.5-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/aiohttp-3.14.5-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/chardet-7.7.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/chardet-7.7.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_10_14_x86_64.whl",
+      "to": "runtime/wheels/x86_64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_10_14_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/frozenlist-1.8.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/frozenlist-1.8.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/hf_xet-1.8.0-cp38-abi3-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/hf_xet-1.8.0-cp38-abi3-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/httptools-0.9.0-cp311-cp311-macosx_11_0_x86_64.whl",
+      "to": "runtime/wheels/x86_64/httptools-0.9.0-cp311-cp311-macosx_11_0_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/jiter-0.18.0-cp311-cp311-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/jiter-0.18.0-cp311-cp311-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/lxml-6.1.3-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/lxml-6.1.3-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/lz4-4.4.5-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/lz4-4.4.5-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/markupsafe-3.0.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/markupsafe-3.0.4-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/multidict-7.2.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/multidict-7.2.1-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/onnxruntime-1.16.3-cp311-cp311-macosx_10_15_x86_64.whl",
+      "to": "runtime/wheels/x86_64/onnxruntime-1.16.3-cp311-cp311-macosx_10_15_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl",
+      "to": "runtime/wheels/x86_64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/opencv_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl",
+      "to": "runtime/wheels/x86_64/opencv_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/paddlepaddle-3.0.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/paddlepaddle-3.0.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pandas-2.2.3-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pandas-2.2.3-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pillow-11.3.0-cp311-cp311-macosx_10_10_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pillow-11.3.0-cp311-cp311-macosx_10_10_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/propcache-0.5.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/propcache-0.5.4-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/psutil-7.2.2-cp36-abi3-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/psutil-7.2.2-cp36-abi3-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pyarrow-17.0.0-cp311-cp311-macosx_10_15_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pyarrow-17.0.0-cp311-cp311-macosx_10_15_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pydantic_core-2.50.1-cp311-cp311-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pydantic_core-2.50.1-cp311-cp311-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pymupdf-1.26.6-cp310-abi3-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pymupdf-1.26.6-cp310-abi3-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/pypdfium2-4.30.0-py3-none-macosx_10_13_x86_64.whl",
+      "to": "runtime/wheels/x86_64/pypdfium2-4.30.0-py3-none-macosx_10_13_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/regex-2026.9.29-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/regex-2026.9.29-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/safetensors-0.8.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/safetensors-0.8.0-cp310-abi3-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/scikit_learn-1.5.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/scikit_learn-1.5.2-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/scipy-1.13.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/scipy-1.13.1-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/sentencepiece-0.2.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/sentencepiece-0.2.2-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/shapely-2.2.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/shapely-2.2.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/sqlalchemy-2.1.6-py3-none-any.whl",
+      "to": "runtime/wheels/x86_64/sqlalchemy-2.1.6-py3-none-any.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/tiktoken-0.14.0-cp311-cp311-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/tiktoken-0.14.0-cp311-cp311-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/tokenizers-0.19.1-cp311-cp311-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/tokenizers-0.19.1-cp311-cp311-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/torch-2.2.2-cp311-none-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/torch-2.2.2-cp311-none-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/ujson-6.0.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/ujson-6.0.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/uvloop-0.21.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/uvloop-0.21.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/watchfiles-1.3.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "to": "runtime/wheels/x86_64/watchfiles-1.3.0-cp310-abi3-macosx_10_12_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/wcwidth-0.9.4-cp310-abi3-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/wcwidth-0.9.4-cp310-abi3-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/websockets-17.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/websockets-17.4-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/xxhash-4.0.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/xxhash-4.0.2-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/yarl-1.25.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/yarl-1.25.1-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "wheelhouse/x86_64/zstandard-0.25.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "to": "runtime/wheels/x86_64/zstandard-0.25.0-cp311-cp311-macosx_10_9_x86_64.whl"
+    },
+    {
+      "from": "交接完整性清单.json",
+      "to": "docs/archive/handoff-20261109/交接完整性清单.json"
+    },
+    {
+      "from": "先读我_队友交接说明.md",
+      "to": "docs/archive/handoff-20261109/先读我_队友交接说明.md"
+    },
+    {
+      "from": "启动看懂保单.command",
+      "to": "启动看懂保单.command"
+    },
+    {
+      "from": "接口契约_openapi.json",
+      "to": "docs/api/openapi.json"
+    },
+    {
+      "from": "检查真实模型.command",
+      "to": "检查真实模型.command"
+    },
+    {
+      "from": "检查运行环境.command",
+      "to": "检查运行环境.command"
+    },
+    {
+      "from": "模型与运行时来源.json",
+      "to": "runtime/模型与运行时来源.json"
+    },
+    {
+      "from": "版本与测试说明.md",
+      "to": "docs/archive/handoff-20261109/版本与测试说明.md"
+    },
+    {
+      "from": "看懂保单_队友开发.code-workspace",
+      "to": "看懂保单_队友开发.code-workspace"
+    },
+    {
+      "from": "首次安装.command",
+      "to": "首次安装.command"
+    },
+    {
+      "from": "验收记录/audit_results.json",
+      "to": "docs/validation/handoff-20261109/audit_results.json"
+    },
+    {
+      "from": "验收记录/smoke_results.json",
+      "to": "docs/validation/handoff-20261109/smoke_results.json"
+    },
+    {
+      "from": "验收记录/雷达_deployment.json",
+      "to": "docs/validation/handoff-20261109/雷达_deployment.json"
+    },
+    {
+      "from": "验收记录/雷达_final_checks.json",
+      "to": "docs/validation/handoff-20261109/雷达_final_checks.json"
+    }
+  ]
+}

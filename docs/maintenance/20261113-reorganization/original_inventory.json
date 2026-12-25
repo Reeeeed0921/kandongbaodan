@@ -1,0 +1,3975 @@
+{
+  "date": "2026-11-13",
+  "original_manifest_check": {
+    "checked": 660,
+    "mismatches": 0
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 232,
+      "sha256": "e079f01a2e8087d54e87423ff1b63c127be84821b34ec2301848b5e9675e4ae8",
+      "mode": "0o644"
+    },
+    {
+      "path": "Mac交接检查结果.json",
+      "bytes": 1539,
+      "sha256": "1eeacc38e12f1bf8abc49f68ca94da941e5251aaadee313bfb8dfbabc6170e78",
+      "mode": "0o644"
+    },
+    {
+      "path": "Mac运行说明.md",
+      "bytes": 5426,
+      "sha256": "fe2356741a09aab15ab45b10ff3f98b9e233c1eab0dc8a2fee91c98db094cce3",
+      "mode": "0o644"
+    },
+    {
+      "path": "bootstrap_mac.sh",
+      "bytes": 4189,
+      "sha256": "56bf6e17cf568fd262bd5550ce6659f26f8e7c3f7cf67fdf7f1c76c408d8e090",
+      "mode": "0o755"
+    },
+    {
+      "path": "check_environment.py",
+      "bytes": 253,
+      "sha256": "6e032f1b73ce7d6b2e6582a05c3a5e2b88e7dc47f9e155cbd830394e34fed8aa",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/.env",
+      "bytes": 715,
+      "sha256": "faa3341197db7700b6791be40cbbd395998f2db3acb425284f4d126f1ef6ac20",
+      "mode": "0o600"
+    },
+    {
+      "path": "kandongbaodan_backend/.env.example",
+      "bytes": 610,
+      "sha256": "f6214c7c5e852bcb175e3098bb9bbbcd88042af03a12fb5872e044f9471d0eb5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/.gitignore",
+      "bytes": 506,
+      "sha256": "b9f2a1f426a421b80e619d61ebf065b84b085d66c647b7839b6acd771bf02661",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/README.md",
+      "bytes": 5644,
+      "sha256": "4d2e2e83133f1b052418f1e7681368eed7a38a36e3fe2b952aa44bb1578736f4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/__init__.py",
+      "bytes": 742,
+      "sha256": "0ede1b458628a7608d7f766fc6e22174227f7138e7386c6cffd7e31e670ece47",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/api/__init__.py",
+      "bytes": 23,
+      "sha256": "133be2b23344526b212f4a7c8fc444dd51c42e5231875b786fdf2768b1666e8c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/api/auth.py",
+      "bytes": 5196,
+      "sha256": "d99790e4f04c6e890633eb2cb534ec76c786b0457c8fe29bc9833bc251a17161",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/api/policies.py",
+      "bytes": 40788,
+      "sha256": "728a2496ce41f268ac7794b7dc6aab4e0300ec104bcd6851c91d8f8a07b7d554",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/api/radar.py",
+      "bytes": 5125,
+      "sha256": "952c6a1c07b8d676ecf06b57f72e693c35b0aa7a8c26065ac521f1ddd1e86aea",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/api/router.py",
+      "bytes": 720,
+      "sha256": "d5fe3b51bcff2d6c148afeb2903bc276ccd8da8d2f0b85ea6efcc8cf1eee8b6e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/chunking/__init__.py",
+      "bytes": 694,
+      "sha256": "500f37369f40575009a041c9203aa08c5c3469def37297301761276a66c1e9da",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/chunking/chunker.py",
+      "bytes": 4694,
+      "sha256": "0b4aeab31ba934ae043488c7df52279659c26096bfeed5e202daf3d4ebae87d0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/config.py",
+      "bytes": 10797,
+      "sha256": "74474ce7408e91ab48dc7ad49f7e40137e92ce1074c44b14caba458ebb03cf1e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/database/__init__.py",
+      "bytes": 40,
+      "sha256": "f2fc8da948e2997451467a88e47d5252f8e2eaf9ac0f2206b29ad6e23654b406",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/embeddings/__init__.py",
+      "bytes": 709,
+      "sha256": "a96d0ef0205cae6e6fc2b507f829496bbff1fb317b2dbfd508a13fdeb55c79b0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/embeddings/embedding_engine.py",
+      "bytes": 5360,
+      "sha256": "99b2f1d6ca8eb45d22ccb240b58a099355101ff1990e1fd092e8738bf789a0fe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/embeddings/hybrid_embedding_engine.py",
+      "bytes": 8812,
+      "sha256": "a95ed119b0f77c9ce2e08ec9fdb77cdec5c3cc58d79b4d3ee8e9fa1ec95cce75",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/evidence/__init__.py",
+      "bytes": 270,
+      "sha256": "3f15f627149e00ac81630a39c3ba860a8eabdc08213328394c23f57144f7234f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/evidence/builder.py",
+      "bytes": 9846,
+      "sha256": "913c5fcc6d04eedf818cc3bf3273a719d41174c7eb6ac46d2b2752e2ab21f25a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/__init__.py",
+      "bytes": 446,
+      "sha256": "706ec1abefae290d69ae2a6addfeed60b71c1b01de67751b53234919cd3389a3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/base.py",
+      "bytes": 1076,
+      "sha256": "965e66c3b33085aa4dc12e94e742fa6289f703694542c331378977b2d6e96bb9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/claim_base.py",
+      "bytes": 1591,
+      "sha256": "03505f1b90cffc6828e35b27a6b98e92cf98521709b8216a7da2ddf07bb8f762",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/claim_deepseek.py",
+      "bytes": 11627,
+      "sha256": "50337344a14ff14831c903300fe7ab34988374f846e92693c4d8f3c41b3eb0da",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/deepseek_errors.py",
+      "bytes": 4013,
+      "sha256": "642ef6db02509244cc1dd9c1521e5d991430683ff51792c3a6825779ae84c35c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/deepseek_provider.py",
+      "bytes": 10574,
+      "sha256": "544dc7ff957bbb4d42a9f9118fa3547e3c45e16d987318030ce0e502789ac89e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/factory.py",
+      "bytes": 1292,
+      "sha256": "3ce93704e518fb24ddb2f04297f60effaa0e3a2bf7ab1f74a724e566d7b5bab8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/fake.py",
+      "bytes": 1933,
+      "sha256": "a673ef81aa3b70da16c5dad679d9b8a37751eb7ee7cc2ebe420493b622e96c48",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/radar_deepseek.py",
+      "bytes": 12131,
+      "sha256": "8e7faf150991391cc3e0c4f54973db6bc4e0c8dc72ed509d8130f3d04955c77d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/radar_discovery.py",
+      "bytes": 3482,
+      "sha256": "d3d6ec5f288278a4913ff6a5eb25511f13633ae30a3cbb848fba392fb7450a84",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/radar_explanation_deepseek.py",
+      "bytes": 16404,
+      "sha256": "e895332387a2ad447ea3c358fc282c649bd599b18035d1a06726e9e5734626c9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/summary_base.py",
+      "bytes": 1413,
+      "sha256": "0cd35a09cc03e292c594adc6b3e70c50758a978b4c62e67871e3f3d131552dd5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/llm/summary_deepseek.py",
+      "bytes": 38568,
+      "sha256": "af12bd5d1864e98dca993f299fd3c9a46982f1b846503b19aa57ac04a13a8d0b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/main.py",
+      "bytes": 1980,
+      "sha256": "b6589c164e1c2a653c86317ee02959113d2b2b2494bfa84fc126f455505039b9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/models/__init__.py",
+      "bytes": 28,
+      "sha256": "dcbf5ed6685fc485a64e53a3b9733ee318e4fdb255c9b762fde32ff34329ebab",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/ocr/__init__.py",
+      "bytes": 498,
+      "sha256": "a0dbd2703df841f179091baa7e638de85b1d6edccbbb75dfe6a1ead998715997",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/ocr/ocr_engine.py",
+      "bytes": 6155,
+      "sha256": "af10d6c70e2c01b8bc795cf105f6c0ae5178181be446f6706edd476ff6e90c0a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/parsers/__init__.py",
+      "bytes": 191,
+      "sha256": "4386554d2b0d856f47cc998d8a4ab070ba2209796b14a43921d8a23997b7b2e3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/parsers/pdf_parser.py",
+      "bytes": 4646,
+      "sha256": "c11f5b081c86fc90b657ba9b94c13693b16dc63132965221cff8abaeaac4cfa1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/rag/__init__.py",
+      "bytes": 56,
+      "sha256": "57d3a1b15c65a679686b9fef0e1dc3f33b734cd230376e21982d4712b308765e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/__init__.py",
+      "bytes": 709,
+      "sha256": "43f6c315d2a72866578dc4449cdffb0c52526d77c075002070d6b68a2afd8520",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/base.py",
+      "bytes": 1615,
+      "sha256": "7b032a08602c6df40ec65b1ca5c133213a0f31384b0488111ee36e6c04cdcedc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/cloud.py",
+      "bytes": 1548,
+      "sha256": "aa5f74f4b80e7d212a64a7667b88c430865503ce2c185cbf2efd1f8902a05af3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/factory.py",
+      "bytes": 1930,
+      "sha256": "8e69ad17865f64b3b7e66fb5e6140487ceca32d0f8866b2fd80d2b3d999e41c2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/local_bge.py",
+      "bytes": 3861,
+      "sha256": "5dabc6db2874431dbf050709ea61b9ff5794195deaad41e5e65687ca4e44c4a8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/reranking/siliconflow.py",
+      "bytes": 10035,
+      "sha256": "ea8589e6f4433adc46edc389ee320cca2675d2d796f8122d1998f1c88c550219",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/retrieval/__init__.py",
+      "bytes": 96,
+      "sha256": "089a96abe7e375d284c64b02ff93e380f524fe4b58e9020aa1b05490308e9709",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/retrieval/retriever.py",
+      "bytes": 4850,
+      "sha256": "ac4ab7e5d1cf2f8065eca4b2019117f5667c435b3b8485ecea967b9b4d386b27",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/__init__.py",
+      "bytes": 38,
+      "sha256": "9d4ad24a2dfe2d769d7a8a9f95882e4cecdf9f951b061a378be77ef39c0b71c9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/answer.py",
+      "bytes": 1954,
+      "sha256": "46034f845fd73081161fc77cb4cf8d0c14a7fd8437f1d4ee8777d80b390988ff",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/chunk.py",
+      "bytes": 1423,
+      "sha256": "daa049336e9c25b5cfd7fb360e501c8387578061fe901cba615ae444af6f954b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/claim.py",
+      "bytes": 8608,
+      "sha256": "4ea37395362131f14a76a5571deb69f384c1d9b7ae8e1538a4006476861b4238",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/document.py",
+      "bytes": 1174,
+      "sha256": "0a308ce2dba438059b44c83a04d7df0ab0c9fb02d35a0f29d7ff7ce3cb880301",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/evidence.py",
+      "bytes": 4416,
+      "sha256": "62e054daa8b0d50142f5998f401c56ff4efbeb18b2d7767ca9e73c94d7f48947",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/policy.py",
+      "bytes": 5679,
+      "sha256": "94d4c4e0c56fdf7d0ae63f8e856bb5362af4c5de33ef2b5470bf9d4575432f71",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/policy_history.py",
+      "bytes": 874,
+      "sha256": "e992a822af8171c12fec459a7d6cba5592cf3f4e1abe819aaab2a5fb3821cbfe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/radar.py",
+      "bytes": 20005,
+      "sha256": "dac7ceaaab054e303a92c3a1ba849d08c28e3e9f2f8ad74da286034239742dd9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/radar_api.py",
+      "bytes": 4411,
+      "sha256": "663b9a0bae27fb80fabeeb1c75feecd70cf90bb77339bee0eae897062becd322",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/retrieval.py",
+      "bytes": 2189,
+      "sha256": "4cf7f18185e191d7971bee68a8a1b3d9e7890001312d9f5d7de99d669c06a51b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/source_display.py",
+      "bytes": 773,
+      "sha256": "9ca9d7b9fb62cd13aca3ef5a896f06d3eec23e04d9e7ecddfc0257e3acf24dbb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/schemas/summary.py",
+      "bytes": 9926,
+      "sha256": "56ee18c86a00286e9e99bb2db6e65bbc75c5bc9f5e18d2f7c9bf0ae0bbaea455",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/__init__.py",
+      "bytes": 26,
+      "sha256": "b58786e8beb89bae34c1a40c895c76eb1e822aa36e49e4cd9a9c5d5d9a2ee547",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/auth_store.py",
+      "bytes": 9870,
+      "sha256": "9c1e5ea6fc077f36fc50599d53142f29c0dd62e0518e13bb2713523ce37c44e7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/claim_pipeline.py",
+      "bytes": 2851,
+      "sha256": "a0f5ca00cf6bd9d041925f5c24b474de455147f47265d3b6c88e5441304e7ab2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/document_chunker.py",
+      "bytes": 4212,
+      "sha256": "cd4c6566e29ff73a426d4fd84bcd68ae802624bb13e7944a108ac45af6592c60",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/document_indexer.py",
+      "bytes": 7614,
+      "sha256": "0b59020a69c80cdd49026d7b351ce4a73751c8b02d24b80ce61d2bf5bb978dc2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/document_parser.py",
+      "bytes": 7711,
+      "sha256": "99a905cc4894ee88c4400d11b19b987a1a25e9403890b25ba9efb4a2bc3e32dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/evidence_display.py",
+      "bytes": 21895,
+      "sha256": "3b39371f3cfb8ac3c991e7c1ba0f003a880f639c565d23bbff7a75ded2ce974a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/exchange_evidence_display.py",
+      "bytes": 4730,
+      "sha256": "c1c10e9d04f9e79e055ffb956dd906c2831e69cf684261f73ed5b3734acb3b75",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/pdf_layout.py",
+      "bytes": 7435,
+      "sha256": "de8af6a2414f466a864e10481c8d38c28d5267465f1e428a6bfd3cd93f9148a7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/pdf_page_image.py",
+      "bytes": 2194,
+      "sha256": "966bde82809859c2d859b1383563c699960615ffa47b0894ade874c794ae739f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/policy_history.py",
+      "bytes": 4933,
+      "sha256": "d0ac41138770086c8a02012642717e838caf2773a403a6bec3623dbfffedd318",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/policy_ingestion.py",
+      "bytes": 5467,
+      "sha256": "0a560f192d95f0d941910711be7560347541a514972f8cd4440bfdc260abf901",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/policy_list_info.py",
+      "bytes": 1684,
+      "sha256": "1dd0fcb50964392514c09023e4a5b1265f9bf91bf61e4bdfb54793f0487ecfc1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/policy_storage.py",
+      "bytes": 11880,
+      "sha256": "8683a4816d0b3a079f4664dc799bcbe174a10bff01d289a556a1c1d42863790f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/qa_topic_hints.py",
+      "bytes": 2275,
+      "sha256": "04bf9adb43fa9caecf762017954e797f7c470034ea9ca10d021b5db281b5a9f9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_api.py",
+      "bytes": 10115,
+      "sha256": "0b155d0914baf4ba793d6bc643327850863bf8ab825a0350894bf7cd818c7d8a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_api_mapper.py",
+      "bytes": 14208,
+      "sha256": "0b0e93970b5866cd75e23603518a281f9597917e71416a09f5503626c2a980f8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_discovery_jobs.py",
+      "bytes": 11499,
+      "sha256": "593f8cabe2f4173222922719fcb92b695f0f0312a9b554fdf21273a9ac5dd56b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_explanation.py",
+      "bytes": 14168,
+      "sha256": "86ad8253db0cceee95fef968afe4ffeceb69e0355644c16b58802317a4477a3d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_matching.py",
+      "bytes": 29803,
+      "sha256": "f44a659f81c1504a81ca90f1996f6ecd20efeb25ccd412209c33844c03298c54",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_processor.py",
+      "bytes": 10051,
+      "sha256": "0fed7043b3818092856aab69b431c0326735df12b775af8343568300c9f501b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_scan.py",
+      "bytes": 25754,
+      "sha256": "a60f606c062384aa37b2b12f666ed90ce91a4719b49ba53f0d339aaa1934cf89",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_store.py",
+      "bytes": 105693,
+      "sha256": "64ea4793511305cf6bdd071778fef860d5a7984a9916559e9237d9fde1bbd744",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_upstream.py",
+      "bytes": 10753,
+      "sha256": "41f6c4228907b21534a6c0c65e64e39943a896b45f31363bc8c0effe791e1606",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/radar_web.py",
+      "bytes": 5414,
+      "sha256": "4508c21c5a547d2ec2761a81fd75293217ebc12343afa840851487ea6bf00677",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/rag_pipeline.py",
+      "bytes": 4860,
+      "sha256": "0cd8e75c09284c4fc0b1d930c7e802f5b5fe5043679945a8676c2ff927ea7613",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/retrieval_pipeline.py",
+      "bytes": 3616,
+      "sha256": "36b6e278165f8cfa95c449e41946173cf481eb31e9f670d75fee6422a42dfcbe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/summary_grounding.py",
+      "bytes": 6735,
+      "sha256": "b691d906a1502da804d4570c0a993c7d56e9ec7e73b7fb773afeefdf5e15ff42",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/summary_pipeline.py",
+      "bytes": 14799,
+      "sha256": "6786afd2ff0ba69a25bb78f7629fa4fdd5ccbd90960fe42d573d52dbdcb42236",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/services/table_projection.py",
+      "bytes": 7325,
+      "sha256": "189a079613fdc3bac1b49eeb4a0ba84db347c5f3093417cc57cd132870860d3c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/vector_store/__init__.py",
+      "bytes": 153,
+      "sha256": "15251281276903bf9f169d8973d16be6a24b30631b17a543ca97ed78491f0a51",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/app/vector_store/milvus_store.py",
+      "bytes": 16993,
+      "sha256": "b13e6ca5d35c2a4545322ba21d22166c0054f160a6826987a2d51c18a4b81f1f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/conftest.py",
+      "bytes": 2618,
+      "sha256": "f3071daa67be5df6d9555f5c8439f19f5232eadc5103b65490c3a73ec0c857dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/policy_history_api_20261028.md",
+      "bytes": 3666,
+      "sha256": "313ab5d91e9781484936cb60f09a6c9143f03551b4a6316cf04b72c8db9abf4f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_discovery_in_app_20261109.md",
+      "bytes": 2008,
+      "sha256": "0e0a29584cbe5a66e78fdfcef3034c1734efdc9e8bf5e42ef1c16d0341b04cbe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_test_assets/events.json",
+      "bytes": 1658,
+      "sha256": "34cb1a5184973234bc69613a4219c702aed0388b0871560d165915d9fbff3099",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_test_assets/gold_labels.csv",
+      "bytes": 358,
+      "sha256": "a93a4f9ce7cafb640bc3fada0300b0c5bc0a36f2bcfb4d20f1bfc0787fafe255",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_test_assets/review_template.csv",
+      "bytes": 245,
+      "sha256": "6e7e5479ea2d0dddf3c5759ca4302411a086b1b27af1dae1d5e44c2131495cdb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_test_assets/synthetic_critical_illness_policy.pdf",
+      "bytes": 115762,
+      "sha256": "a1f4a46d2e30aff0484f78bc5d73329d747011bd1e5af457a565515253a3f113",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_testing.md",
+      "bytes": 11344,
+      "sha256": "7cb96b435b09c9018b82974ee19c78a0710eb1cbd211766a290e0dd570858cbc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/radar_upstream_20261028.md",
+      "bytes": 6091,
+      "sha256": "19fcfcf7b9a1f9d41b90d62a6118e6fa4aff59899e3338f67edb2c8cdfb6e705",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/docs/summary_correctness_fixes_20261027.md",
+      "bytes": 4870,
+      "sha256": "dc6fe6688c55ce963318e504235717126eb3833f7f48d73876a2cfe0d0b5c082",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/1_Pooling/config.json",
+      "bytes": 191,
+      "sha256": "e54c164a07274f2eb45bb724f54a79d1efcc90c41573887cd9a29aeee0597352",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/MODEL_SOURCE.txt",
+      "bytes": 64,
+      "sha256": "30d7b8c3d7a4a306aaab650aa8ec59196b2f582fe7c766e331e013672ee9940b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/colbert_linear.pt",
+      "bytes": 2100674,
+      "sha256": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/config.json",
+      "bytes": 687,
+      "sha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/config_sentence_transformers.json",
+      "bytes": 123,
+      "sha256": "1eef72430e7194a1e59680e635aed81ffa083f05668dbc5bb1c56c04c0999c38",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/modules.json",
+      "bytes": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/pytorch_model.bin",
+      "bytes": 2271145830,
+      "sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/sentence_bert_config.json",
+      "bytes": 54,
+      "sha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/sentencepiece.bpe.model",
+      "bytes": 5069051,
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/sparse_linear.pt",
+      "bytes": 3516,
+      "sha256": "45c93804d2142b8f6d7ec6914ae23a1eee9c6a1d27d83d908a20d2afb3595ad9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/special_tokens_map.json",
+      "bytes": 964,
+      "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/tokenizer.json",
+      "bytes": 17098108,
+      "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/models/bge-m3/tokenizer_config.json",
+      "bytes": 444,
+      "sha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.json",
+      "bytes": 402480,
+      "sha256": "af5876933d8806a1b50d895867e0781e135cd92ff37381992828fc8d1b842d28",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.pdiparams",
+      "bytes": 87932887,
+      "sha256": "183146fe9d9910352f68482f623bcbbb9fa7b9e8fa1463b9ad288cef00524d2d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_det/inference.yml",
+      "bytes": 903,
+      "sha256": "28fb721efc3634fc8aa677e474b9602cb815a91cf569ef357a7a553d7b3ce685",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.json",
+      "bytes": 325204,
+      "sha256": "8e6e12e5d42531840310977fffb58165bf889fc5061408c5a8afdb6985f47fcb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.pdiparams",
+      "bytes": 84390117,
+      "sha256": "63853f062a5f4089befc16f565a68277618e0da5cb45468b49d11079de0ada77",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/paddle_cache/official_models/PP-OCRv5_server_rec/inference.yml",
+      "bytes": 148345,
+      "sha256": "2c719dba044c4e2228aef8ff92f5f575394d75d24c16de096a33b7cfd902f66d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/pytest.ini",
+      "bytes": 1103,
+      "sha256": "89d68a9116c3e0628025f3eaaef67cb6b47fca0d817aa25483d77227b6128840",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/requirements-dev.txt",
+      "bytes": 33,
+      "sha256": "f0fcb67f9664ecf27d16830415c7ae47065c5802b43d5e75139263a26792806c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/requirements-macos.in",
+      "bytes": 839,
+      "sha256": "678b4372bf5eb9364206a7ee49eea5b4fe080dc3068c05ea023107d0ef2cda79",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/requirements.txt",
+      "bytes": 948,
+      "sha256": "ca64fbfd29287276b09b948d5dac74972f012a01e62821b266dd0590cbeb20bf",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/run_backend.py",
+      "bytes": 1838,
+      "sha256": "b97dd0dc6c5f7b598793d0ad9fcf4731b24d9123c744e8aa6ccaf7a337072b13",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/benchmark_hybrid_retrieval.py",
+      "bytes": 19969,
+      "sha256": "0914a2e67036692b1c1f86792af603cce847b1570479f9a9d1fda53c54754a75",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/benchmark_reranker.py",
+      "bytes": 27820,
+      "sha256": "3809df0f884b7957905c61c9cd808e1b57c642b73baaeb5feef31ad4d0dece45",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/benchmark_retrieval.py",
+      "bytes": 10679,
+      "sha256": "ea83434ba36efca31794fb181f96d1f367606fee97c63a5f943766fe6f246908",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/build_golden_documents.py",
+      "bytes": 8957,
+      "sha256": "4fe72e949e5282745573fb712f8b1df371c0f898151dda9683dbac877e9434b2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/build_retrieval_eval.py",
+      "bytes": 9990,
+      "sha256": "0c69f2088963e05dcfe6718749de45a066b1ca7adc6b22bd4a9c37df6f2a1308",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/generate_evidence_pack_examples.py",
+      "bytes": 5874,
+      "sha256": "626fec73154a799a4da30ce05828877a0d0a7a4916727c370b5a0d3472223fde",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/radar_collect.py",
+      "bytes": 5560,
+      "sha256": "53ff8bf827f8f9a24ee60b66260bdcb17289e82cd266f9cc9d15ee696c7ca3e0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/radar_import.py",
+      "bytes": 7534,
+      "sha256": "39405f40d218bbceddd327e2d254c87413bb6c5a00a0fabcad7f81a75bd7b39a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/radar_scan.py",
+      "bytes": 25964,
+      "sha256": "c77b857afa9e393dbfc27503dc332619c4fd6dcf0212c563df132538256c5657",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/scripts/radar_test_setup.py",
+      "bytes": 4256,
+      "sha256": "9e6186c9c8f09cbbee2563c39694f540b8a863e746723b26f9e52f54672bee45",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/README.md",
+      "bytes": 4667,
+      "sha256": "b0516e335b4dffd07a05f12050f1cc71d2ceef0d3a80df768c14c3cfffc75962",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/claim_verification_regression/CLAIM_VERIFICATION_REPORT.md",
+      "bytes": 9369,
+      "sha256": "188f54339b0aec5945265a1d66b63cf030111e753bdddc94b5bbeb35d3da7b87",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/claim_verification_regression/claim_verification_results.baseline.json",
+      "bytes": 42429,
+      "sha256": "95f05c8c1ed09ef1812b7b40c5d5a502d020f84a65f0104ef5e71d7499e92028",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/claim_verification_regression/claim_verification_results.json",
+      "bytes": 42637,
+      "sha256": "0023839011bb40c462283541094f020d5dcabe5e50d869dfc8a1075971512453",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/claim_verification_regression/claims.json",
+      "bytes": 7477,
+      "sha256": "25bbda3dd232cb955243f5bec261c5212d80adb9836628245a15c28586360351",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/claim_verification_regression/run_claim_regression.py",
+      "bytes": 13030,
+      "sha256": "e26823e4ee08b721f5c40d834c831f5af7506f0c4096cd28e219650615d19c78",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/future/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_mixed.pdf",
+      "bytes": 12614106,
+      "sha256": "b60dd3cb1dc160379aed946007af9c4496df276063f183b706cb918ea9117e40",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/derived/pingan_1810_scanned.pdf",
+      "bytes": 34822912,
+      "sha256": "bd4506b2dfe1931fe8b361ac51b1152894f5b72195c5fcb0892cf8f55031dc3c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/anchor_phrases.json",
+      "bytes": 486,
+      "sha256": "7da57b6f42772b21339a1a086b9f6659c1068e99b3575ef35068256c06edc52f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/evidence_pack_examples.md",
+      "bytes": 36088,
+      "sha256": "7c2b03d667733e1cf557643e8e7202532a168a09c22275520029f5ae804b8129",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/metadata.json",
+      "bytes": 1155,
+      "sha256": "8266e87093510bbbe777dfa20f7da4a1d35c17d86eeb8bc874aa76caa2959352",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/rag_e2e_smoke_report.json",
+      "bytes": 3284,
+      "sha256": "14961ce0b821fdb026d4de53b702e8e52ea4cd62c8cc712017e13a620014f151",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.json",
+      "bytes": 294042,
+      "sha256": "ffff4799c73a6d69449605d693dd14c8fab5860fe1a68320efd3c77d2ccfbd49",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_hybrid.md",
+      "bytes": 39223,
+      "sha256": "42afa2d546da51f7b658e463a19c0960e26a776e6d78830dcb272a339d19d86e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.json",
+      "bytes": 75914,
+      "sha256": "a0ccbad59f9f59501bb825da9de53de9a3038625ac14f4aee98ec872a4ce3cd7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_milvus.md",
+      "bytes": 7369,
+      "sha256": "702d1644b7133861b2bdd61788e3db511d6644724398aa22a8e339aa0f706ae5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.json",
+      "bytes": 480030,
+      "sha256": "32110f535e14351f6bae1dd773d41c757a046162c121345b743102404eadd49f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_benchmark_bge_m3_reranker.md",
+      "bytes": 32611,
+      "sha256": "9853aebe1c4e29fe9d8e693bcf2dcc6281a3a9c6e920c311aa34e1f4962fb9b5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval.json",
+      "bytes": 11192,
+      "sha256": "e7e75d74e3b808019d652452ae6fc4e1d376fe9456f045dc83d568aa754a43c3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_report.md",
+      "bytes": 17774,
+      "sha256": "2732b10f69f5bf9f5604e2288f4d0662402202679a6c295129316f308fbc55f7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/expected/retrieval_eval_resolved.json",
+      "bytes": 13485,
+      "sha256": "2d8480a41bbd3b77b9b674bb50bf34e0a4590cabd676a45e1a3237a20ffe2978",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/golden_documents/pingan_1810/original/pingan_1810_original.pdf",
+      "bytes": 1125336,
+      "sha256": "100163c23510dd9d23e903e6e339675b7ae3561b95deb382b52272d231820f2f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/ingestion_results.json",
+      "bytes": 8642,
+      "sha256": "100c7d867cd4543b9b5adf4e07257269043216fb0b511d2db688f9eb62a12c67",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/manifest.json",
+      "bytes": 4186,
+      "sha256": "995025670178fbf1136c3bfb56d6b96c4a7ff33c0442e93a4eba7432b8ba972d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/multi_policy_regression_report.md",
+      "bytes": 7319,
+      "sha256": "31feb81df04c1fd74d0d0a3a234d346848045d58c03eb2d8189af31e155ff6ed",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/multi_policy_regression_results.json",
+      "bytes": 3648,
+      "sha256": "d12745f419d4b48f7f3325f6d3ad7dddc8c9185d1b01c71ccba1e5e1dfc6607f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/chinalife_kangning_xiangban.pdf",
+      "bytes": 773850,
+      "sha256": "b349a594da3ce9cc6a1bc2ad8d8dd97c1fcc9a540a60e7b6ad8a82a8ee5ba8a4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/chinalife_zhengbao_hezuo.pdf",
+      "bytes": 387582,
+      "sha256": "cf901f3004b4b65f1d1f627f0f426939e21d32a9033ea34c221140168c8f3d8f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/cpic_jindian_rensheng.pdf",
+      "bytes": 551113,
+      "sha256": "8a4f1ce4178602cda70fac508ac3ab17c0bed238a11f18babb3de3d1e79eac83",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/nci_dawanqu_chongji.pdf",
+      "bytes": 660111,
+      "sha256": "6f66cca5be8d5a70949f196ed30cf0e2f9caaa76d604c25f668da95c45b13db6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/pingan_henghuang_jinsheng_nianjin.pdf",
+      "bytes": 692996,
+      "sha256": "2d677af4a470de0957ba84339f2da56ed5772b898cbcb5ec97a65b1c5b1b2621",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/pdfs/taikang_anxin_gaoduan_yiliao.pdf",
+      "bytes": 915205,
+      "sha256": "57566fa3bf73b8d50487c36ec0a81a71f20ced86f01718420b15c44cee1d764d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/phase_9_6_report.md",
+      "bytes": 6622,
+      "sha256": "117af9b2abb6110182f8537535bda7c969e1aa4f5a60082e0ad11dbc168393df",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/reranker_benchmark_results.json",
+      "bytes": 19349,
+      "sha256": "11c524eae90218bfae76f96e3849bc1c8bf10d40068002e6bf6c333224407b83",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/retrieval_results.json",
+      "bytes": 24287,
+      "sha256": "3d6b34e70ef47168a7932173267fef840eb629f479b698ccc32179e7273ab85e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/run_ingestion.py",
+      "bytes": 2867,
+      "sha256": "6ebff43f7e90a3e246aba256b82bbee6cd36fe538c35f3437fe9eda30c09a59d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/run_reranker_benchmark.py",
+      "bytes": 11440,
+      "sha256": "b2fa97894d2acde07f3c36a4ececab94319006cef008ba5c13fe5a11726f53db",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/multi_policy_regression/run_retrieval.py",
+      "bytes": 7955,
+      "sha256": "efe9775d33f1593a3629bb23a6fbf26b68cdb6baf984afdd29fcdec81c0ee0a9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/policy_summary_regression/POLICY_SUMMARY_REPORT.md",
+      "bytes": 10790,
+      "sha256": "583da674410dc0d0dc4dfa8e46ca996df969d52510694379f425b4d5d449ca15",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/policy_summary_regression/gold.json",
+      "bytes": 5550,
+      "sha256": "8d4a214a46b7bb76ec90ff935b13dfbd44072fa5bb0ff0f864f798b73438de4f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/policy_summary_regression/policy_summary_results.baseline.json",
+      "bytes": 10247,
+      "sha256": "d9050cd85c9c9c2018e50ac87104bc6bf66b09df4ee7dfa4cedb378ff9ef98b4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/policy_summary_regression/policy_summary_results.json",
+      "bytes": 32774,
+      "sha256": "3dfe323b550d8dd1bbc0e47857c98932837d3b02d95665f7d080aed43d13890d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/test_data/policy_summary_regression/run_policy_summary_regression.py",
+      "bytes": 12869,
+      "sha256": "2c02246dd10986a42869286cfe4c9ac20d05adcbcd3187bef261728746fd39cf",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/__init__.py",
+      "bytes": 25,
+      "sha256": "14a894b550e5f963415920a8e5e1cecd916098a361b105dc18857ef215ddf587",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/fixtures/radar/duplicate_external_id.json",
+      "bytes": 578,
+      "sha256": "aba23c1fae47cd05bad93960e7bf03bc1dd6b173c6513c09d6389682ea87736e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/fixtures/radar/invalid_missing_required.json",
+      "bytes": 407,
+      "sha256": "c4cb61f77ce0935fb9694efafd42763b7e977f317fc96f0272b96efb04ca9cf0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/fixtures/radar/multiple_sources.json",
+      "bytes": 927,
+      "sha256": "140f8699bd97667ad24ccb3f90faa3af57b93004ebccba9e35b98e3b9255ac5e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/fixtures/radar/unrelated_event.json",
+      "bytes": 592,
+      "sha256": "ba4397a3f0874f645d611aca55a6663585c20b2442c8d74e0b08709d1c4a920f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/fixtures/radar/valid_critical_illness.json",
+      "bytes": 578,
+      "sha256": "aba23c1fae47cd05bad93960e7bf03bc1dd6b173c6513c09d6389682ea87736e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_api_retrieval.py",
+      "bytes": 4405,
+      "sha256": "a399f8ba71f94c793ebe21c5003af6ba8dc8dab85f4aa4d4c20e1d25cd9ea5b7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_auth.py",
+      "bytes": 13087,
+      "sha256": "dfa61c5dbc3d97518118c2d631381d5de08f4b35152b095b64d5ee650588cb02",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_chunking.py",
+      "bytes": 12241,
+      "sha256": "dbc6626cd26f3511d36027b8eb901eee5341f8f3da639105a7650779563cf348",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_citation_retry.py",
+      "bytes": 3231,
+      "sha256": "426de567234379d778d7ae86d0e086e8204cc14e326a92a9e18a9941983e2cb1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_claim_verification.py",
+      "bytes": 21171,
+      "sha256": "f7b6cad138287a314fae7b34634c81e3e365d940e52a51e5a9803f75e110da7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_compound_qa_scope.py",
+      "bytes": 1869,
+      "sha256": "03add82290251fcbfec1a9f0d9f9b40648022d70cede52fdba9f1c30a747437a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_deepseek_answer.py",
+      "bytes": 11609,
+      "sha256": "0fe343860560db534b65ecf9d832b738b6ea7903e6109331f09954ebda19bce9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_deepseek_errors.py",
+      "bytes": 2560,
+      "sha256": "d9198824b021e7ba9ddb6f15bbde545b28df968c1573ae690fd8c58c5788027a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_embedding.py",
+      "bytes": 3089,
+      "sha256": "18d41b62fdc506948919fe92fe6edee4ee884044e8295f73e1de63319c184574",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_evidence_builder.py",
+      "bytes": 11220,
+      "sha256": "4db54bc2cfa642df6be0c46f772c0fc45c3d00c4ef8de006869d30818b869ed8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_evidence_display.py",
+      "bytes": 11235,
+      "sha256": "64e467acbb74917a42b324ade68a097002a200adef9e50a127a6d1590fa922d3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_exchange_evidence_display.py",
+      "bytes": 6202,
+      "sha256": "0866a8ed4b764e63d2043df47e712db09c9dafb5c2c835c0e77832558150aa9f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_frontend_api.py",
+      "bytes": 13581,
+      "sha256": "12cac3cbbf70a6aca8489e42865a073852cff87fba760f891bd30678bde8a64b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_golden_documents.py",
+      "bytes": 9588,
+      "sha256": "cdd8c637660f2690dece26897e2fea7aad67cbcc31794b68a0d3f8c6de96ae69",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_health.py",
+      "bytes": 614,
+      "sha256": "e9533b06bb65ee561b036d6a0b2afb068504042ddba318b33a65b2cd414cb378",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_hybrid_retrieval.py",
+      "bytes": 15263,
+      "sha256": "140ab1e2f3844553cfc833bec4a71e7ed915928abd20a64832e292afa0202cc5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_hybrid_source_projection.py",
+      "bytes": 3349,
+      "sha256": "995a19652d43ef2f0f44490bafa092549304994ce117c2cd73210cec4cbe2019",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_incomplete_ingestion.py",
+      "bytes": 1578,
+      "sha256": "86b4d95f5391b2ec089ed30fb151ddb1e7ece17f589a48dfc1d07c66123cd923",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_insured_person.py",
+      "bytes": 5437,
+      "sha256": "61f67408065fabf9d4313e4d8d7f5fe0c7544d58e11197aefa323b45c5f97f3c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_milvus_store.py",
+      "bytes": 5410,
+      "sha256": "7ca62e3915a80d8db91a04b0e2e0d90f3e7dbe04ada9a22891008403ff2a93c4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_ocr.py",
+      "bytes": 14081,
+      "sha256": "1bca3ec3e1691a3ccdcacad6b03c8f27e9e424354cacdaa0b5817b50c8097048",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_parse.py",
+      "bytes": 10507,
+      "sha256": "1bcfe173d8c1816c7f5ce7b4b1fc981d97a627988fe93e9e3a9a31f685168b13",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_pdf_page_image.py",
+      "bytes": 4984,
+      "sha256": "c57d8dcc7706a917a570241f4ddb3f8fda01f6555b204bb9a06f5fd034aee380",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_policies.py",
+      "bytes": 6498,
+      "sha256": "53314cea644196a8bb5f824b1b81cc9bfa7a06a00feec9b69d1172bac0206cb5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_policy_list_info.py",
+      "bytes": 6924,
+      "sha256": "918f66668a42d1a132945e3edbe998774704bbba63fa0735625efe82cbca244e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_policy_summary.py",
+      "bytes": 17403,
+      "sha256": "98c07d5f3be391af23b0a7d02109a4b39e0979e4792433e8da496cc3d8e02f22",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_public_policy_layout.py",
+      "bytes": 7105,
+      "sha256": "07ed9d83cfdefff9305746ca28134fcca4a32396ede0428cb8fb941797551c81",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_qa_topic_hints.py",
+      "bytes": 2855,
+      "sha256": "15411a4df32090f98ab520b89d589d3f089c867056d81346b771a768bd2a0423",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_analysis_schema.py",
+      "bytes": 2980,
+      "sha256": "ae5e1f283ebd5c81c5bdfbff121884d4fb6e01d71cf4063fc277487785f2abc4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_api.py",
+      "bytes": 25508,
+      "sha256": "a2991595d14aa73e1d5b2f253f5da4b3a57e7f9399e834fd0a65b8eed13de6ac",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_discovery_jobs.py",
+      "bytes": 7596,
+      "sha256": "61a3a716a2d19a6b3114728e455333afe9dc60c2db178f5984256bfdb267c2fb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_explanation.py",
+      "bytes": 22606,
+      "sha256": "511e1436e44d2615fe5ff961fca8765b772a8ae957eed96d80d1ab5dcd3958a0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_explanation_generator.py",
+      "bytes": 10647,
+      "sha256": "f3e2e735915ea3ccac9123f8d86616ccfbef8de5e2763646fdfa6a63d759bb13",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_import.py",
+      "bytes": 6141,
+      "sha256": "cffa24a6573765e7dd18bd4f783c4ea54eb82dad553248cb6c7797d5549261c0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_matching.py",
+      "bytes": 29191,
+      "sha256": "6f550cd5ef277633f83b4b3e7b670f7c59f7c6255fab5c6dc899a5f51ceef694",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_processor.py",
+      "bytes": 30567,
+      "sha256": "2a572908cd95e6452e87a45346e171e96dc521403fa8f798b1213b0d7e333c33",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_scan.py",
+      "bytes": 39515,
+      "sha256": "14917618d7bb0d15d09856b7cae8a44cfd42f18f5c1d25a2bc44548e2808b4e8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_radar_store.py",
+      "bytes": 53994,
+      "sha256": "855f0b1676f8731c32c8346513cd8d6dca4894f90871ab9639bb6168e4a706f0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_rag_e2e.py",
+      "bytes": 5122,
+      "sha256": "b1c8dbdc3ae6ed4b558d51a73d8f61211537a09f22934b9f9229d9258f23f060",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_rag_e2e_smoke.py",
+      "bytes": 5556,
+      "sha256": "85798b9e84844d23d52c3b3cc0f1b74c3a865ac23b2ef92bf2f55e0015c2ca56",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_release_history.py",
+      "bytes": 3368,
+      "sha256": "6d3435559d10a7d4ea7d924183835f9ff77bb96c64e786d22ee15db11d276028",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_reranker.py",
+      "bytes": 14615,
+      "sha256": "2b4f3d7ade8d5a15f29f8c0799b09437071d363939cabdad6d297e6947be808e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_retrieval_benchmark.py",
+      "bytes": 1292,
+      "sha256": "c8c089b5656fe761a1460482c182892203cc1e0cfa59de6d55ebdedea9c6da23",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_retrieval_eval.py",
+      "bytes": 10717,
+      "sha256": "ac58cf8d01db2ceb66a6a5aa832b5116643e4d65188c95b4335ccc9aeb357a96",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_retriever.py",
+      "bytes": 3430,
+      "sha256": "9e0f8931ed51d281ca349401a16fbd18754f44db7b1a530018d9b68d64d2f511",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_siliconflow_reranker.py",
+      "bytes": 9862,
+      "sha256": "3a507899874748903486515067f34ae4c6f18e0b6c8aaaacbc7947dc4f9069fe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_startup_compat.py",
+      "bytes": 3435,
+      "sha256": "493893b8b6b73d55e5e72e78aa9ce8771caec0b17bde84dd91ff13dd11765e79",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_summary_correctness.py",
+      "bytes": 16811,
+      "sha256": "89f7f004fdf0580a244a6c267435c5147fe3aeb2421ab94019e2c7a15824c19f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_backend/tests/test_summary_recovery.py",
+      "bytes": 8615,
+      "sha256": "55d226f7f91fd086e60fd182227d2498ead32ebf3659e4e69f8592fa1f98325b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/.gitignore",
+      "bytes": 746,
+      "sha256": "441eaa1de5b3db9fae056e7503567e9f8dd94173e1389c60f76956abf729015a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/.metadata",
+      "bytes": 964,
+      "sha256": "6b2ccaeef1b1f57b584d66c7923d9caba88edb756b7ef9af9e0871e463ca9c6e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/README.md",
+      "bytes": 4393,
+      "sha256": "9814107a69ad60f7446a94d0b60af8f95460554dd96596b16791cd54fbd1c494",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/analysis_options.yaml",
+      "bytes": 1470,
+      "sha256": "30164f4e8260d668158388799fc387286d4bf62ea854e7466005e89d2ca2b404",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/backgrounds/caramel.jpg",
+      "bytes": 38939,
+      "sha256": "bbe1d1a039ac123c7070c15a701496843d3986a83cac08a4ca7c6f01a14adfd6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/backgrounds/gummies.jpg",
+      "bytes": 365947,
+      "sha256": "9833525440f0da711042fb6724725e3498a7518eb91140b688541dafd9570253",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/backgrounds/ice_cream.jpg",
+      "bytes": 602877,
+      "sha256": "0108be218dc3fc45115fb2bfca73c468747a2eb8da3053ee34a156406fb00258",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/backgrounds/pudding.jpg",
+      "bytes": 120166,
+      "sha256": "81eea3a013ad08abbad91e90289d581c85fce245dbcb32add63685592239cbef",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/fonts/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/fonts/Roboto-Regular.ttf",
+      "bytes": 171676,
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/assets/fonts/Roboto_LICENSE.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/.last_build_id",
+      "bytes": 32,
+      "sha256": "f5de8b5284624462f953936748bfcd77fae45a39a5628c2e9425c82aabadabdb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/AssetManifest.bin",
+      "bytes": 583,
+      "sha256": "babbc7652f6fa6c8079347bf5e1d8c5c67245a36d739b967d02783d7ac5a3772",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/AssetManifest.bin.json",
+      "bytes": 782,
+      "sha256": "865c15459af797349a37e1467ee4f2734fd23fbcab13d091af785ae206b89e64",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/FontManifest.json",
+      "bytes": 365,
+      "sha256": "e44d31c75ace7887813b9e90b3b1afafc07031787e3f8d9c2114f6a5b33937ce",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/NOTICES",
+      "bytes": 1347739,
+      "sha256": "e0b1766c77098ded68e349b65a3d30224e0e17e549d20da50032808c00e76c9a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/caramel.jpg",
+      "bytes": 38939,
+      "sha256": "bbe1d1a039ac123c7070c15a701496843d3986a83cac08a4ca7c6f01a14adfd6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/gummies.jpg",
+      "bytes": 365947,
+      "sha256": "9833525440f0da711042fb6724725e3498a7518eb91140b688541dafd9570253",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/ice_cream.jpg",
+      "bytes": 602877,
+      "sha256": "0108be218dc3fc45115fb2bfca73c468747a2eb8da3053ee34a156406fb00258",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/backgrounds/pudding.jpg",
+      "bytes": 120166,
+      "sha256": "81eea3a013ad08abbad91e90289d581c85fce245dbcb32add63685592239cbef",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/fonts/NotoSansSC-Regular.otf",
+      "bytes": 8331336,
+      "sha256": "faa6c9df652116dde789d351359f3d7e5d2285a2b2a1f04a2d7244df706d5ea9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/assets/fonts/Roboto-Regular.ttf",
+      "bytes": 171676,
+      "sha256": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/fonts/MaterialIcons-Regular.otf",
+      "bytes": 13768,
+      "sha256": "5795262cb27b37f8b710b8157e1f78f36013e37c3ab275dadb28afe13f0f00a9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+      "bytes": 1472,
+      "sha256": "3d90c370aa4cf00dc57ee2b902f6652147c0f81e03e483df584a9c08b1687c9d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/shaders/ink_sparkle.frag",
+      "bytes": 8890,
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/assets/shaders/stretch_effect.frag",
+      "bytes": 6737,
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.js",
+      "bytes": 86987,
+      "sha256": "bb559f6080c7d312ac2a912b4abec9f68ff3d3022d4a603c7796b9b31460642b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.js.symbols",
+      "bytes": 1356926,
+      "sha256": "384f80b392972c83fd4f262527e3d06215a297d33ed59732c726721e9d9311bd",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/canvaskit.wasm",
+      "bytes": 7284602,
+      "sha256": "fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.js",
+      "bytes": 86226,
+      "sha256": "6018b12bd8ed37e6952eee72d59c1cf7ad707ccdb74a0a45190010f77edd9068",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.js.symbols",
+      "bytes": 1235870,
+      "sha256": "31c86fac6042dd8b756150832c1d15495d0d07742e2718f75dbdde5a5a91455e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/chromium/canvaskit.wasm",
+      "bytes": 5428806,
+      "sha256": "ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm.js",
+      "bytes": 63537,
+      "sha256": "71d7d3e34bf71b52bdba3b588b103bba8148ba28de5754083e01b3398e7a6e1c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm.js.symbols",
+      "bytes": 1540006,
+      "sha256": "9137f1a3ae744dea575043abfc6e063a047e910e6dab1ee53e496c975d1c033e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm.wasm",
+      "bytes": 3593715,
+      "sha256": "e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.js",
+      "bytes": 63650,
+      "sha256": "cec554b46ddcf4c0e63d799e0556d546f42d2c3f69316fb4f67ed776f6104558",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.js.symbols",
+      "bytes": 1672152,
+      "sha256": "b6b79ed497e11d4cd13cc46724f9e289eacc744d2d185e31c72d595cdf62772b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/skwasm_heavy.wasm",
+      "bytes": 5216217,
+      "sha256": "565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.js",
+      "bytes": 76114,
+      "sha256": "3110e3e4d9b7b5657d336f253aaca8acca5777cde9319fb69ac302d6ff5a8b23",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.js.symbols",
+      "bytes": 963641,
+      "sha256": "44d6c47919106235cf32252252490cdf798d907ee874ba343ab53dc94bc2a9dc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/webparagraph/canvaskit.wasm",
+      "bytes": 3729129,
+      "sha256": "0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/wimp.js",
+      "bytes": 59127,
+      "sha256": "8fd8a47480c6eb0a374d159912d0b3fb15661b41f5c113ecdd39c2f01f2bee46",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/wimp.js.symbols",
+      "bytes": 1813030,
+      "sha256": "b4907ebd33131302a8cd99f7c55f52357bdfde04f421b605a616ba8764ae1de4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/canvaskit/wimp.wasm",
+      "bytes": 3581677,
+      "sha256": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/favicon.png",
+      "bytes": 917,
+      "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/flutter.js",
+      "bytes": 12136,
+      "sha256": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/flutter_bootstrap.js",
+      "bytes": 13526,
+      "sha256": "019d8b95d01087a693ea52a1a789155b7e28c2a228a97ea7b1732b311ba7a30a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/flutter_service_worker.js",
+      "bytes": 815,
+      "sha256": "dbfbe64ae5be5b462abb97338eb9af783ed4ed57a8c73a53c2a44488a26f6416",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/icons/Icon-192.png",
+      "bytes": 5292,
+      "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/icons/Icon-512.png",
+      "bytes": 8252,
+      "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/icons/Icon-maskable-192.png",
+      "bytes": 5594,
+      "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/icons/Icon-maskable-512.png",
+      "bytes": 20998,
+      "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/index.html",
+      "bytes": 15295,
+      "sha256": "f7d96eb6a294e4ddbbbacb9006e6d75f2bc1580a88c6bf3073dcfd0c24a8dd9c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/main.dart.js",
+      "bytes": 3172606,
+      "sha256": "5ef695bdbb66d45f6f3eda60445b77f0f1e8c34e2312507c508abf8ceadea9b0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/manifest.json",
+      "bytes": 786,
+      "sha256": "0e10c8094ca9b2d23b9a544d6236de2503e903d6a1e53bb7ef5c3a1d0bdba084",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/build/web/version.json",
+      "bytes": 92,
+      "sha256": "e93ebc23967a829d3ccbe1ea645fb4aae855aa16b5ac653728c74e875fd6300c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/adaptive_background.dart",
+      "bytes": 13868,
+      "sha256": "5b12c997d6a3ba53ff637524164765b7f6db3549b560d08252da15970822e182",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/background_engine.dart",
+      "bytes": 14440,
+      "sha256": "702424d1de1824e7a020731d4ea22640ac41f49b085378d23d3958294dda32e6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/background/background_settings.dart",
+      "bytes": 17543,
+      "sha256": "aab650c67599a5765317f05ba74896c127567ab76d728b7d378e02c264cdc6ed",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/main.dart",
+      "bytes": 3385,
+      "sha256": "d3e92c4aed30d8c07eda9ea576b0b7727202e3babcfa5a774dd5cbdb99ff369e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/analysis_progress_page.dart",
+      "bytes": 21703,
+      "sha256": "0898a3dd9a328d36fe1da052c057d2905c4c16c2ff8968d3604493c6e148e26c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/feature_unavailable_page.dart",
+      "bytes": 1126,
+      "sha256": "97826e02ccae790308bf528f7fe6f05ed234f12bcb0414801cdfe388c31760a8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/full_report_page.dart",
+      "bytes": 6589,
+      "sha256": "ab60f80394d110ef7eb197f1cfa82f03c39ae919c579b6b2d2cfbd09388d64b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/home_page.dart",
+      "bytes": 41153,
+      "sha256": "a224976136916096e095d821ab31983a7267484a276ecbd73758a332291acd76",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/insured_people_page.dart",
+      "bytes": 16954,
+      "sha256": "3c8606d46a8612719d0e37223ebf442f38f63d30ed478541fa7e6baae6f64797",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/login_page.dart",
+      "bytes": 9392,
+      "sha256": "2f8297d1b6c63136e6a7de515e0205bd43c0d00dbe6eac302c625c7611b0fd4b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/my_reports_page.dart",
+      "bytes": 23041,
+      "sha256": "3e6c169aaff927a72b17168cbaee30ca54deab427fc8acea171ba4a29f103826",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/placeholder_page.dart",
+      "bytes": 1205,
+      "sha256": "746c6c60545dcd2c040d43ca19d89a8e8ea5b0bfcc72b6193c5d5c6718e31461",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_document_page.dart",
+      "bytes": 7217,
+      "sha256": "10b0c24efdc45aa0268beab4173d3bb19912a3c48ec32e732d6ad985320b2ed5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_overview_page.dart",
+      "bytes": 15916,
+      "sha256": "c5740366c1a0c8e3ab137ef2eabfbf97811d82aa21c3934008b326c2e2f0f9fd",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/policy_qa_page.dart",
+      "bytes": 12787,
+      "sha256": "7da2b831ee241480cbaae84badf49b1e91f6589e1f447fdbab2525ecfcf387d1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/radar_event_detail_page.dart",
+      "bytes": 14476,
+      "sha256": "1525cf2460ec69dffc155fcd10b95aadc3534b0a812858eb9560f3425aea350a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/pages/radar_page.dart",
+      "bytes": 20178,
+      "sha256": "86e95306435738a614df7753acdfd46bb1f022273f57a9d66cb23a2cb29d1029",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/glass_back_button.dart",
+      "bytes": 879,
+      "sha256": "beed6d758fb50c87fe063857488656fcc09ef7d7ee4fda691324ec27607b3a11",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/glass_bottom_navigation.dart",
+      "bytes": 13337,
+      "sha256": "eb837b78d330219749f62268255a2f98475e478492f1dabc51baba89f94f6166",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/insured_home_shell.dart",
+      "bytes": 17781,
+      "sha256": "87c49bea57dcbe7120520fc52fa621ea5e1415dcedb3041a4a1b0e3bd1a168e4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/policy_evidence_sheet.dart",
+      "bytes": 4677,
+      "sha256": "2cbcfa0eb4bc16b137c5125fbaaebc12bbd94af589b154107cb8ad0af29d806d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/before/lib/widgets/policy_summary_content.dart",
+      "bytes": 9055,
+      "sha256": "22491cfd9c7f19bdc3cc6aff364700204d1f34f8691d04800963b66f725e537e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/changed-files.txt",
+      "bytes": 812,
+      "sha256": "6b2c5babbcc7bd4e7b551b381c83740280b45ac1ca11e5a8cd9035551de15248",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/full-tests.jsonl",
+      "bytes": 44991,
+      "sha256": "e7838fff1ab4e38aba70cde5565c88500b970ba994ff0552479bcedddf399db0",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/monochrome-update-20261027/source-before-sha256.json",
+      "bytes": 4891,
+      "sha256": "d663e79f70d5242f5d3b08db7e902e41e8aa24be4e39444e5f272259f4f94f68",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/policy-history-20261028.md",
+      "bytes": 2016,
+      "sha256": "0fb261178ad5f33e628bf8b6d3f7fbe0722a66e2d4ab1a2e47a6fff0f913b546",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/radar-alignment-20261028.md",
+      "bytes": 1071,
+      "sha256": "5d8927cfbaf3bed1768362ed9ce33a4bcf8fcccd5ba2972895dd8c81fa0ec46b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/radar-baseline-tests.jsonl",
+      "bytes": 22279,
+      "sha256": "85558eeee0ad72004b783625052a24076df21bbe664bb5d9565d7c60fefe8a66",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/radar-handoff-sha256.json",
+      "bytes": 2517,
+      "sha256": "8cf47316f4950103d7d99c33f3a8be8032a0b504c2c37ad298c4609fc5e65456",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/radar-tests.jsonl",
+      "bytes": 48334,
+      "sha256": "634205c15a943cd3ca51db45f9dec53dee9a452ea07c5e9bba44736eda9fb510",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/text-rendering-fix/preserved-ui-sha256.json",
+      "bytes": 3552,
+      "sha256": "9db49c95be824ecbf9c33954ee360ce53d1f20a033f05bebcb56246262933af2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/before/lib/background/adaptive_background.dart",
+      "bytes": 12724,
+      "sha256": "f6a31136d94f78d1d2230b2327aeb7e0ddc7109fe2fc7e9e6c7bf29d1ffaed90",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/home_page.dart",
+      "bytes": 40630,
+      "sha256": "c527d86d287815d8df31e010bf7b0d7956c3044124e7ce40300739cc7f6f54e5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/radar_event_detail_page.dart",
+      "bytes": 14201,
+      "sha256": "02d7f4e8a376a17e8f2ac64c0b4d97966485a01cd12ee8a4cf02e9c66b49b277",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/before/lib/pages/radar_page.dart",
+      "bytes": 18675,
+      "sha256": "64a4c1d93be4062dd4902e4699f540fb7187268050062be869a813f1467e2779",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/before/lib/widgets/glass_bottom_navigation.dart",
+      "bytes": 12356,
+      "sha256": "fe34deb1ddeb637391aeef9882dea98900649d2978667c1addc5d46fedd1dd7c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/docs/white-glass-update/source-before-sha256.json",
+      "bytes": 4982,
+      "sha256": "ccfb0a1b4a4dce16841de433e4867290602cfbe9cdeb999b876d52088b8ebc88",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/adaptive_background.dart",
+      "bytes": 14344,
+      "sha256": "e252b8a668a4084ec0c1457787cd7ae3da1354f06d1d2d48c41e5b3373da27d8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/background_engine.dart",
+      "bytes": 14529,
+      "sha256": "df0f88ed77ece79821829216b1a58678b0562fb6a3bb56c7c9c03e7f7f6cf4fe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/background_gallery.dart",
+      "bytes": 2749,
+      "sha256": "760a0dba55852f073e219322d8f8d76166ba34a2d852a2be4d0425e4fea7b34f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/background_settings.dart",
+      "bytes": 18183,
+      "sha256": "32ab267f3d6837bd9d65321554bafc19209ecc0659ec92c18f485e9d62cf495b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/theme_gallery.dart",
+      "bytes": 2933,
+      "sha256": "bf5fc022d9ebe3d4c01e45da6d546c294345fb51a079bc7f4ac68ba2b790b9c1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/background/theme_preview.dart",
+      "bytes": 5846,
+      "sha256": "4a0758d323b0e704f50a3cfcca7d6807a993f5fc8c5e12f86169cf0eb56906b6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/config/api_config.dart",
+      "bytes": 244,
+      "sha256": "9af14e67b7c18d021d555789758cdd0b0b1d88fe49176657d2ed8853ec9b0d7f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/config/app_appearance.dart",
+      "bytes": 3640,
+      "sha256": "84fe506915a1467e7f8c0c66bf061a28801aaac095a4be137637a9ac7eaa4d5e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/config/navigation_items.dart",
+      "bytes": 583,
+      "sha256": "18fabf7e088469b63d3ed245c1eb06d6bce28c0240513d393d675340a2adf755",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/controllers/radar_controller.dart",
+      "bytes": 5212,
+      "sha256": "5125f703d45cc70c1813676597742859e71ac66774d75cbad2dc83fb9d4af4eb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/main.dart",
+      "bytes": 1824,
+      "sha256": "9a17cdb366bba478688691410c3f3d8b3500f3284f7440419b3e087c206bf0ad",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/models/policy_answer_presentation.dart",
+      "bytes": 4842,
+      "sha256": "919478fda5751688292c72bb13d134439371f0b937c8fb986db73c8b1cb7295e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/models/policy_history.dart",
+      "bytes": 3291,
+      "sha256": "13b0978be9d9d61da3ca1d2428e78ab0ba145ec3d4ebdf02d1a37462abff1862",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/models/policy_models.dart",
+      "bytes": 19842,
+      "sha256": "18e7e6c9fe1a6bcfcd50ba55f77e44b1bede7e8a7a203aba3f672fbe61d63f51",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/models/radar_models.dart",
+      "bytes": 8220,
+      "sha256": "8854146a8cf955cb3f6d40984a39f85801b8e7215b1fd664eccb6376957912f2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/analysis_preview_page.dart",
+      "bytes": 435,
+      "sha256": "e7317f3c2463a3d7a3f0708741c09ced8a5085167ebe5508169a013b35e6f9d1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/analysis_progress_page.dart",
+      "bytes": 24878,
+      "sha256": "4fbc29457ab6bf7148164404cc8e85cef66fd01608c20ba075d91b84c7caae96",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/deep_analysis_progress_page.dart",
+      "bytes": 509,
+      "sha256": "85eaebd29ac6bc48d753838e7c57093a7de309ad2fd24997e6754b62f80c5d7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/feature_unavailable_page.dart",
+      "bytes": 1165,
+      "sha256": "3da5e75f4814d2d8efd992bed2e7928f1c5e7987b35b903c10c1064de4eb6437",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/full_report_page.dart",
+      "bytes": 6639,
+      "sha256": "1a992ac4e746382670d2f204bac6ef5edda3ede491d4cbc196622f83cb75b8a3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/home_page.dart",
+      "bytes": 34213,
+      "sha256": "95dd7befed5404ec4f62d41311c31fd3968567655ae504bf756e4b50f1c1e2c6",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/insured_people_page.dart",
+      "bytes": 16509,
+      "sha256": "b753dccc7e68b6353c5d926a2b9c8fda591864944934790fed89c6dc79487b9b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/login_page.dart",
+      "bytes": 9426,
+      "sha256": "28bcd00ec26d38bee543bea407e5e24ceb9d6049ab74b23d3fce5a1999d16da7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/my_reports_page.dart",
+      "bytes": 23610,
+      "sha256": "9cb1f3444899c84b49e2335b9f0f10fa513dadce3fae66bc0b67c11692f7defa",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/payment_page.dart",
+      "bytes": 504,
+      "sha256": "e6bf2535b5f1623409de2add1a0fd101446a0a59cda54f2abd65c0e186657a26",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/placeholder_page.dart",
+      "bytes": 1267,
+      "sha256": "6c13d15b33dd0a7295dd6395f0fb2bd097f22e417bb5a2a6c71dd745f72fb3b8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/policy_document_page.dart",
+      "bytes": 10202,
+      "sha256": "a198d9f1794e76884e698651387f8d8e4d582751241df4ca9cac69392485ed0d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/policy_overview_page.dart",
+      "bytes": 22108,
+      "sha256": "89ad2aa74c7695d1dc4b037030ec040d394a0d1461549f7782282cfedf473e77",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/policy_qa_page.dart",
+      "bytes": 29138,
+      "sha256": "84febd1a9833070d351f6046bb52ab7216057d3b6e589ff2de8eb7d0e6477cb9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/policy_upload_confirm_page.dart",
+      "bytes": 9323,
+      "sha256": "5d2a48f5dcfd49a8943d28646fd4dffc68b980bc1c0ee8d80f5150c16dbb60e9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/radar_discovery_page.dart",
+      "bytes": 14506,
+      "sha256": "6e30b677429af8c95151949e8885b7d230c0adf8c6ca237164242fff16c4155b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/radar_event_detail_page.dart",
+      "bytes": 14387,
+      "sha256": "dae8137357917bf656963bfef0244f44daef14d1bd4c8def4a1f8198e8749f75",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/radar_page.dart",
+      "bytes": 21230,
+      "sha256": "ad8a5d78d8b667bedb8b00b2bb417cacbf697656f148e0169c33ed8fe9dfc767",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/pages/user_profile_page.dart",
+      "bytes": 527,
+      "sha256": "6cd81c3186e6a4ffba50a89c998562ee736639457301886916f3678779eda1b1",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/auth_api.dart",
+      "bytes": 6299,
+      "sha256": "d874ba1e93ab8bae337fae262ec90afd891000ea62d8c637b65ad96215775c47",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/auth_session.dart",
+      "bytes": 3724,
+      "sha256": "e3087d5b33e3b90336b9622f656751c3e5f906dd86b43e9cdfff54ed92a2d1bb",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/demo_account_store.dart",
+      "bytes": 4959,
+      "sha256": "e3dca07dcaf139287f43ae6acbaec6e941a568c50a8b35d38dcc57597b95ff58",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/file_selection_options.dart",
+      "bytes": 251,
+      "sha256": "0987aebd847f38a6db32c3daa3fb525c47a013d11a23717e9067aa411323ad95",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/file_selection_options_stub.dart",
+      "bytes": 108,
+      "sha256": "e618fc3eef8d3005f18eeeb8beae929aefd5d240802957e49cf899b04d1baeda",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/file_selection_options_web.dart",
+      "bytes": 663,
+      "sha256": "30e0d57d4ae06c338cc912764d03a2e2bc1cb14aa24ea9d46fb108d7e1c77f06",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/pdf_window_stub.dart",
+      "bytes": 283,
+      "sha256": "e3e3e9c2a7192c0dfccc3a17be2b323ded94c540e5878beaf1a6f157e2d9f32e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/pdf_window_web.dart",
+      "bytes": 1139,
+      "sha256": "a18cbbb597908388f86d1d931772a302c1088f3cdbca6d397bb7e0d139ff8076",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/policy_api.dart",
+      "bytes": 14513,
+      "sha256": "198d3ab6e5f4450152bdb19b778efb20b38c9fa6c7d79b327e7f7d7ce6ee268c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/services/radar_api.dart",
+      "bytes": 6370,
+      "sha256": "72a97b7efa276d4f02df957a934092499f926e3787e431c5e685ae5ab0ec34a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/ai_chat_box.dart",
+      "bytes": 7847,
+      "sha256": "0259ec41b24fedb191bd126f3efd4a0dec479c857ec1fdbf23684448a27d0885",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/attachment_menu.dart",
+      "bytes": 1809,
+      "sha256": "15c4d619aa4a5c5c6f3fe5fdc5e76ec5209954251b3a82130bc181a215cb5d2b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/glass_back_button.dart",
+      "bytes": 957,
+      "sha256": "3216b38acff9c3e4b29afbe9a18fc2958f24d7233ff4d4425492e4b6695a4935",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/glass_bottom_navigation.dart",
+      "bytes": 13974,
+      "sha256": "b5e9dae43a30588d6c88f374ab3845a2d2483e1bef1cb649cf223f4f38177b48",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/insured_home_shell.dart",
+      "bytes": 17611,
+      "sha256": "cd5474a634f5570528635c95c3afb951afbadc5ae5b230dfb8c73c73a940ed8c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/insured_person_form.dart",
+      "bytes": 10131,
+      "sha256": "c5ee376745d206c31788e57ca1d8729193c65872b7b1f8be5226933e69956232",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/mobile_viewport.dart",
+      "bytes": 3742,
+      "sha256": "c54f6a1568c5b4ee00d37b703c618c85cd076e52a3539ab886f416fa7f78ffac",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/person_info_card.dart",
+      "bytes": 1011,
+      "sha256": "0d89369b9ed3589249302480e8a7af80ab32a829ad7e8701b95e559c2c2d2b06",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/person_menu.dart",
+      "bytes": 1591,
+      "sha256": "dfba4b17eaea67502b5e0bcbb25369fdc9a6d5ae3e680956cc206dee76d31bf8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_answer_body.dart",
+      "bytes": 3742,
+      "sha256": "e72527ef1d4f2313c757e8b0a59169c1fb1625e728571e0c6acd0240fab693de",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_chart_card.dart",
+      "bytes": 16707,
+      "sha256": "f2fc4a3a911ebd760a2fc91ff712fdf40b02d89f210557f3e7a4c1dcbe716ab4",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_evidence_sheet.dart",
+      "bytes": 25078,
+      "sha256": "992d5c54229aa07e3874dbc50938dd58348d6029f2c43d400695dc2f09a9e978",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_insured_person.dart",
+      "bytes": 5411,
+      "sha256": "329608fab8400d75d9093e65e0c0bb101b1dedd7af5da0f4f1515c9e46e34a39",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_original_page_view.dart",
+      "bytes": 4312,
+      "sha256": "9eda03b45b2dfa30c19a62c7752cebfdb4cc3843aa956d813284f669ff96098d",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_source_blocks.dart",
+      "bytes": 2312,
+      "sha256": "3c665aa104e25cc233006cb9121ecff214585dada48bfa0fcd79f124a6459a2c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_summary_content.dart",
+      "bytes": 9742,
+      "sha256": "0e9b6baa5db016116648a46067691d0bd4f7baaf24507d0a33530d683de71627",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/lib/widgets/policy_upload_materials.dart",
+      "bytes": 4316,
+      "sha256": "fc2b5570bc83440ecc7737d95aa364e175c7479d1e107294f5c92277331900cc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/pubspec.lock",
+      "bytes": 19704,
+      "sha256": "a4298c7d3c7474c9504eac25b0147015c6adc938e3610557d97038ce15537937",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/pubspec.yaml",
+      "bytes": 4367,
+      "sha256": "27bca29d04f539d5035e3d862c5137ffb6e8da4dc6f4185d00bc671ba467fb17",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/serve_web.py",
+      "bytes": 993,
+      "sha256": "83386c37ac4456a53f1cfaf73babc42406b673f03d697692520c86487d8e3a46",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/app_auth_gate_test.dart",
+      "bytes": 1527,
+      "sha256": "9be491e8862a5b6b73a7a44d5952e03d7b4ccf331ebf1ade9295ea37b1808e71",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/auth_api_test.dart",
+      "bytes": 4992,
+      "sha256": "266c8017dbabc58615ea32fb0a6f83cbe083c646734ba17e2d592fb09e980f6a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/auth_session_test.dart",
+      "bytes": 2141,
+      "sha256": "dcd1699208c8fd343620843f14f78f792eb5e18e00bb4a06f4a6a23ec59d9bc9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/background_engine_test.dart",
+      "bytes": 4773,
+      "sha256": "de05dcc264c27287ede99f36921b29e9f0246af284396a7fbb41a2ed852679cc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/citation_ui_test.dart",
+      "bytes": 14991,
+      "sha256": "b1f4fa2589f51b8fadb23fb5b9b0feaa6e21d96ae9c0c0eccc278dfbe3c66b72",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/complete_evidence_test.dart",
+      "bytes": 12873,
+      "sha256": "fc8d2b56a7531ae961acd97b0f3b4a2e50821a24de6577d49cabf714197ebeff",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/document_hybrid_routes_test.dart",
+      "bytes": 7381,
+      "sha256": "b8c2f06a0cca8b3fe2b7510bd7ad35669da40f74b0d5336bf276011f66e1d38b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/fixtures/radar_fixtures.dart",
+      "bytes": 2848,
+      "sha256": "76aadb94f96adc0bce1db13d41df21e912086875a2f78419ebb8b7e3030225bc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/inline_chart_test.dart",
+      "bytes": 8918,
+      "sha256": "40f591e5ace2983080f61943d3c6490b87961e964eed2860d7c5f83456bfed3b",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/insured_people_test.dart",
+      "bytes": 4813,
+      "sha256": "1c61ac46a28ce4893215c20df5f863c9ba25973ac4283e0372328093fc48117e",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/login_page_test.dart",
+      "bytes": 2683,
+      "sha256": "8d5a49084d7f731799d9ab08df52e69884b91ebd71ae5d6081afc7ccdb1790ee",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/mobile_layout_test.dart",
+      "bytes": 4918,
+      "sha256": "ffc2d79f0c75fe0172e379b01b4cfb599e2befdb16c4968cda4602ca4d2b2ca8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/monochrome_theme_test.dart",
+      "bytes": 5258,
+      "sha256": "4498d11cc9ea36eedec5491420c52564e83a9b9dbc31b90d3c16daa3870b36c2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/policy_api_test.dart",
+      "bytes": 9540,
+      "sha256": "957fa8dfacd0376b947443bc7937cd9dd29068f9e5924024391fb653b7633103",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/policy_assignment_test.dart",
+      "bytes": 7940,
+      "sha256": "0cca39979e4b8a8f4b82c285d8d8b19ef4745c9557a1bfdb33ef42651f5cabc7",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/policy_list_info_test.dart",
+      "bytes": 5825,
+      "sha256": "3b452c5382ef0ebcdfa7faaed83c72545f37640044ca8d3ecc1ddccba86ccf9f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/policy_models_test.dart",
+      "bytes": 4877,
+      "sha256": "34ce126e71ae293c9ee59c737fba92a6ccec011ba00252cd47cdc1daa88c53bc",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/qa_waiting_test.dart",
+      "bytes": 5971,
+      "sha256": "ab952efab726ab4ca3f3bf3bdb79f347f11f234065c20d03cb24cce9b7be46b8",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/radar_api_test.dart",
+      "bytes": 3718,
+      "sha256": "9f711012aab0eda9bc981e32c314876e8e87449b97898edec5ecaa2345214f22",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/radar_auth_gate_test.dart",
+      "bytes": 2635,
+      "sha256": "ee509194e68f523688f08f368b62bc595541dc1b4543fcac4966b15d8d93a2b5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/radar_controller_test.dart",
+      "bytes": 2971,
+      "sha256": "20f485543ceccb5b5d63ae7a9c1e0a5f96f257cdb4a488824ecc3923cf043c00",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/radar_discovery_test.dart",
+      "bytes": 5983,
+      "sha256": "6f933907caa294428533b332f8e73650c3dda60d0353b4141c2324cf0fda1321",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/radar_page_test.dart",
+      "bytes": 4738,
+      "sha256": "dd5caeb59721a832ca129a8fd7066970a0e80d999626cba657637b514489bc5a",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/release_history_test.dart",
+      "bytes": 3480,
+      "sha256": "d0420fc2c04146017ead50b9ed7c538be593466b7d60534d3e57fa794d46bad5",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/summary_recovery_test.dart",
+      "bytes": 2827,
+      "sha256": "53a407fffa0f25a1249ac7f9160a7ead7a5a46c859fa125d437ecd950ae70aa9",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/table_original_layout_test.dart",
+      "bytes": 7913,
+      "sha256": "01a9a5e322d8879be77895b317479511e265fc5af17d404bf883ecb364978a99",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/text_rendering_regression_test.dart",
+      "bytes": 4191,
+      "sha256": "fc9ebc18f738d623ff98dde8b58bc4283fa25f93925772fa934e5734326f85f3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/upload_recovery_test.dart",
+      "bytes": 21095,
+      "sha256": "851e31d6d96050671162a16c940fc3db260030151c7e145002f904c3637205ed",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/white_glass_visual_test.dart",
+      "bytes": 4212,
+      "sha256": "509c7417cce0552d565859c1ec44a9eb7f6e2f7efd122cc75340070c7917e162",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/test/widget_test.dart",
+      "bytes": 17910,
+      "sha256": "67aeaf7f186e1469bd833899862f0398abc1cf0a21eeeda93ca173f28b80fabd",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/tool/preview.dart",
+      "bytes": 3605,
+      "sha256": "f1e28a71b7857dcafffa85cf38ceaed5d1a5ea2228038d60018c28047e41e3ba",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/favicon.png",
+      "bytes": 917,
+      "sha256": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/flutter_bootstrap.js",
+      "bytes": 591,
+      "sha256": "fff0040dc9e4e882b1b3ee255940dffc6cbc00b91de287c5662fc68501d290a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/icons/Icon-192.png",
+      "bytes": 5292,
+      "sha256": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/icons/Icon-512.png",
+      "bytes": 8252,
+      "sha256": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/icons/Icon-maskable-192.png",
+      "bytes": 5594,
+      "sha256": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/icons/Icon-maskable-512.png",
+      "bytes": 20998,
+      "sha256": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/index.html",
+      "bytes": 1810,
+      "sha256": "8be649c6da6e1276255fbde93d4fb3573fa98ccd0d79195525978894f721d91f",
+      "mode": "0o644"
+    },
+    {
+      "path": "kandongbaodan_frontend/web/manifest.json",
+      "bytes": 786,
+      "sha256": "0e10c8094ca9b2d23b9a544d6236de2503e903d6a1e53bb7ef5c3a1d0bdba084",
+      "mode": "0o644"
+    },
+    {
+      "path": "mac_runtime.py",
+      "bytes": 8815,
+      "sha256": "73eb019edddb11d550ddfae21fe9c80f378603e8962e1311a93aee15e515418c",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/SOURCE.json",
+      "bytes": 2051,
+      "sha256": "6ea459ad386a9d9c7aba2a6ef386ddf867879015056718efb558b05b47c96e05",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/arm64/libgcc_s.1.1.dylib",
+      "bytes": 219744,
+      "sha256": "c384107300d607990ca6801c3c61db5d0018ba33e53c6ebe287ce5bb1e97bc1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/arm64/libgcc_s.1.dylib",
+      "bytes": 219744,
+      "sha256": "c384107300d607990ca6801c3c61db5d0018ba33e53c6ebe287ce5bb1e97bc1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/arm64/libgfortran.5.dylib",
+      "bytes": 1967328,
+      "sha256": "25295e6a3aa3c3a05375a1870c94d48b49b0c4fbec54c9b8e18a28a7a3c6162f",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/arm64/libgomp.1.dylib",
+      "bytes": 439296,
+      "sha256": "ddb02e2280aa77a75c6f5469aa8709f2b97d64658e4a70a188a0a5c402f6ceb5",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/arm64/libquadmath.0.dylib",
+      "bytes": 378592,
+      "sha256": "311f1d15315d94de0f4fedcd14ab6d163349ea0e95322f4b6f1c1302e5862a2c",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/licenses/COPYING.RUNTIME",
+      "bytes": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/licenses/COPYING3",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/x86_64/libgcc_s.1.1.dylib",
+      "bytes": 248512,
+      "sha256": "8fc071a1e69545baf668b13e813fc5339008391d6d82d0906aba4170f71ad85a",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/x86_64/libgcc_s.1.dylib",
+      "bytes": 248512,
+      "sha256": "8fc071a1e69545baf668b13e813fc5339008391d6d82d0906aba4170f71ad85a",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/x86_64/libgfortran.5.dylib",
+      "bytes": 3649088,
+      "sha256": "696b0b07e6dc77399aa23919f42791dfc77b525ce549f302ce2880a9ca5ac2ae",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/x86_64/libgomp.1.dylib",
+      "bytes": 441856,
+      "sha256": "be890dbf129525b8ed8bb4dfcee97dcfcc5a444b23a75f1a607f1f9e64b23951",
+      "mode": "0o644"
+    },
+    {
+      "path": "native/x86_64/libquadmath.0.dylib",
+      "bytes": 374224,
+      "sha256": "db7250734cc98273a68edd7c3400a5fac70f1a2833a2d94ee2bb2f85b2466458",
+      "mode": "0o644"
+    },
+    {
+      "path": "requirements-arm64.lock",
+      "bytes": 14253,
+      "sha256": "999a47247f4a5c19c661f3dd72dca6290b220eacbb3d2c3d9d85eea60d9ddbd9",
+      "mode": "0o644"
+    },
+    {
+      "path": "requirements-x86_64.lock",
+      "bytes": 14254,
+      "sha256": "ffd8d4b157aa7999e6e95c4f03119dc503894f764fef6637f4db21f173599a25",
+      "mode": "0o644"
+    },
+    {
+      "path": "runtime_archives/manifest.json",
+      "bytes": 289,
+      "sha256": "95ff573a2b770041df27ecf560e85936995ef06c62c5c1cbd1c9421d94b85cf8",
+      "mode": "0o644"
+    },
+    {
+      "path": "runtime_archives/python-arm64.tar.gz",
+      "bytes": 26776684,
+      "sha256": "f3e1cd83a7f1d70e58b0d69102c18bd6867d2f973068dc5cbfd5822e445c66df",
+      "mode": "0o644"
+    },
+    {
+      "path": "runtime_archives/python-x86_64.tar.gz",
+      "bytes": 26699992,
+      "sha256": "d38edc2df25e7e7f886c802bf2fa552422b097c509dbdcbae828827470356095",
+      "mode": "0o644"
+    },
+    {
+      "path": "start_local.py",
+      "bytes": 255,
+      "sha256": "c7bcd9c9e4a55be7dba687239092a212505d6eb24504f63abb24c4eaf1627aa3",
+      "mode": "0o644"
+    },
+    {
+      "path": "verify_integrity.py",
+      "bytes": 687,
+      "sha256": "5a6b745a91104c93fc11350b8da0ca9e8ddcb763c340f9044aa36aae9f29907a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/PyYAML-6.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 172040,
+      "sha256": "1e2120ef853f59c7419231f3bf4e7021f1b936f6ebd222406c3b60212205d2ee",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/aiohttp-3.14.5-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 552588,
+      "sha256": "a2c473a355f9239efcb72c92d5abfd8fcdb0cc78c8e9af607e72ca12dbb36593",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/chardet-7.7.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 1183911,
+      "sha256": "074a5b6efd46bd35059f53a3b385349e9b9e38111063c8d2c5b36923e2e07de6",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 5979514,
+      "sha256": "20bd43eca3b7d77e71ea56b7a558cc28e900d8abff417eb285e2d92e95d934d4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/frozenlist-1.8.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 50119,
+      "sha256": "fa47e444b8ba08fffd1c18e8cdb9a75db1b6a27f17507522834ad13ed5922b93",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl",
+      "bytes": 3600947,
+      "sha256": "3e8934784425781f0f779b91044df441f3a7af4dab47375d7e3aeaecbb8eecb4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/httptools-0.9.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 119077,
+      "sha256": "0fd73d0bbf700a30dd87e4412adf41cfa71542a533d6b390c7244bbb8a1152bb",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/jiter-0.18.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 319955,
+      "sha256": "c938de3832ca88ca879bbf0c24673cbe0176b502eec8d2364f35c9edb9bdf890",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/lxml-6.1.3-cp311-cp311-macosx_10_9_universal2.whl",
+      "bytes": 8563141,
+      "sha256": "c66f858b82497173f73366795fc6ee8171620e75a338506d6b2e7bc16f5fca11",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/lz4-4.4.5-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 207146,
+      "sha256": "61d0ee03e6c616f4a8b69987d03d514e8896c8b1b7cc7598ad029e5c6aedfd43",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/markupsafe-3.0.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 12063,
+      "sha256": "7d3391b2188d18737cb2fa147028b1096236eaa7e156446c650a489fa2cadc91",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/multidict-7.2.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 104843,
+      "sha256": "0d852d3d9638f852158d7de7200dd77f7ff8d77fc8f3d396032f3d847883f631",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/numpy-1.26.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 13997127,
+      "sha256": "edd8b5fe47dab091176d21bb6de568acdd906d1887a4584a15a9a96a1dca06ef",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/onnxruntime-1.16.3-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 6236763,
+      "sha256": "9aded21fe3d898edd86be8aa2eb995aa375e800ad3dfe4be9f618a20b8ee3630",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl",
+      "bytes": 63667391,
+      "sha256": "ee4b0919026d8c533aeb69b16c6ec4a891a2f6844efaa14121bf68838753209c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/opencv_python-4.10.0.84-cp37-abi3-macosx_11_0_arm64.whl",
+      "bytes": 54835524,
+      "sha256": "fc182f8f4cda51b45f01c64e4cbedfc2f00aff799debebc305d8d0210c43f251",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/paddlepaddle-3.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 96920695,
+      "sha256": "cb4a98192079cde5b5dac1109d334c12b376b97edc8682490b5f5065c8f708d9",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pandas-2.2.3-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 11321274,
+      "sha256": "7c2875855b0ff77b2a64a0365e24455d9990730d6431b9e0ee18ad8acee13dbd",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pillow-11.3.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 4686560,
+      "sha256": "9c412fddd1b77a75aa904615ebaa6001f169b26fd467b4be93aded278266b288",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/propcache-0.5.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 52116,
+      "sha256": "3fc24f209c1b7f7f688b66b98293954f5504279760999b58920ee12dd8471c1d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl",
+      "bytes": 129859,
+      "sha256": "1a7b04c10f32cc88ab39cbf606e117fd74721c831c98a27dc04578deb0c16979",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pyarrow-17.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 27190965,
+      "sha256": "2e19f569567efcbbd42084e87f948778eb371d308e137a0f97afe19bb860ccb3",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_universal2.whl",
+      "bytes": 264281,
+      "sha256": "adcb7ca33c5bdc33cd775e8b3eadad54873c802a6d909067a57348bcb96e7a2d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pydantic_core-2.50.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 2045761,
+      "sha256": "b6d0c2183008c188e19f4906d426b293bdc4f67ab17df8e180fe16cda208fa71",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pymupdf-1.26.6-cp310-abi3-macosx_11_0_arm64.whl",
+      "bytes": 22469764,
+      "sha256": "6844cd2396553c0fa06de4869d5d5ecb1260e6fc3b9d85abe8fa35f14dd9d688",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/pypdfium2-4.30.0-py3-none-macosx_11_0_arm64.whl",
+      "bytes": 2707624,
+      "sha256": "4e55689f4b06e2d2406203e771f78789bd4f190731b5d57383d05cf611d829de",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/regex-2026.9.29-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 292123,
+      "sha256": "066d0e3dbfdd739bce2bf8c2a41dd16f73e3d8adc2eb06dd803a36a307f56075",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "bytes": 484562,
+      "sha256": "c80201d22cbf405b80647a60ada77bba06c8fba2da2743ba1e89cdcc39a81f25",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/scikit_learn-1.5.2-cp311-cp311-macosx_12_0_arm64.whl",
+      "bytes": 10975994,
+      "sha256": "1ff45e26928d3b4eb767a8f14a9a6efbf1cbff7c05d1fb0f95f211a89fd4f5de",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/scipy-1.13.1-cp311-cp311-macosx_12_0_arm64.whl",
+      "bytes": 30317687,
+      "sha256": "54f430b00f0133e2224c3ba42b805bfd0086fe488835effa33fa291561932326",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/sentencepiece-0.2.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 1346997,
+      "sha256": "443ac618c7a2a1377cf5c82581fbb849591d14e656d5e5a3e4682d4e36a34e4e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/shapely-2.2.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 1582454,
+      "sha256": "7c0b262116bb75b86751440b42e19673911bc0a8f0d5ce723ce294c3d6e4d5c0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/sqlalchemy-2.1.6-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 2471480,
+      "sha256": "e4e4a43cde0dcdff974304ddb48246d6a094e618b6ee9642827ddbfe9fbebadb",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/tiktoken-0.14.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 1042916,
+      "sha256": "cd8ca1305c1c902fe42c486165f2e4808d9997625c98ffb05b9e0366d99d3948",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/tokenizers-0.19.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 2440254,
+      "sha256": "ddf672ed719b4ed82b51499100f5417d7d9f6fb05a65e232249268f35de5ed14",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/torch-2.2.2-cp311-none-macosx_11_0_arm64.whl",
+      "bytes": 59714938,
+      "sha256": "49aa4126ede714c5aeef7ae92969b4b0bbe67f19665106463c39f22e0a1860d1",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/ujson-6.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 54233,
+      "sha256": "ff3b33d8c8dbbe32936d2056296324371a07ed0b29177e2eb8ec46569436817f",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/uvloop-0.21.0-cp311-cp311-macosx_10_9_universal2.whl",
+      "bytes": 1447410,
+      "sha256": "c0f3fa6200b3108919f8bdabb9a7f87f20e7097ea3c543754cabc7d717d95cf8",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/watchfiles-1.3.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "bytes": 397647,
+      "sha256": "bbc1198edfdc90fda0600f825aa94150f428dfcbf8138746f55998e0e660d64c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/wcwidth-0.9.4-cp310-abi3-macosx_11_0_arm64.whl",
+      "bytes": 618904,
+      "sha256": "f279f32c8e206a9092fa350e53ca0c2bd8072e45b1c9fd31bb6d476b59b591c4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/websockets-17.4-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 216709,
+      "sha256": "b8451f31ae24620cc9372acd2728d87922f2bb0cae3fa57aed68b152844cdf08",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/xxhash-4.0.2-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 36206,
+      "sha256": "f2b2839a83b9a9d03ddf89f440bb43627832e77b9a4276988d8aa0bb49aed0df",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/yarl-1.25.1-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 104010,
+      "sha256": "564fdc7085d2245ab84f88882fdb1d6ac0723124bff6ded35bfb1c00f812630d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/arm64/zstandard-0.25.0-cp311-cp311-macosx_11_0_arm64.whl",
+      "bytes": 640559,
+      "sha256": "a3f79487c687b1fc69f19e487cd949bf3aae653d181dfb5fde3bf6d18894706f",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/accelerate-0.34.2-py3-none-any.whl",
+      "bytes": 324366,
+      "sha256": "d69159e2c4e4a473d14443b27d2d732929254e826b3ab4813b3785b5ac616c7c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/aiohappyeyeballs-2.7.1-py3-none-any.whl",
+      "bytes": 15038,
+      "sha256": "9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/aiosignal-1.4.0-py3-none-any.whl",
+      "bytes": 7490,
+      "sha256": "053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/annotated_doc-0.0.5-py3-none-any.whl",
+      "bytes": 5302,
+      "sha256": "117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/annotated_types-0.8.0-py3-none-any.whl",
+      "bytes": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/anyio-4.16.0-py3-none-any.whl",
+      "bytes": 134521,
+      "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/astor-0.8.1-py2.py3-none-any.whl",
+      "bytes": 27488,
+      "sha256": "070a54e890cefb5b3739d19f30f5a5ec840ffc9c50ffa7d23cc9fc1a38ebbfc5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/attrs-26.1.0-py3-none-any.whl",
+      "bytes": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/cachetools-7.2.8-py3-none-any.whl",
+      "bytes": 19646,
+      "sha256": "09b04a85741d0019b3fb7d02b7ee9933a422fa6923af92a0fd63b893b695830c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/certifi-2026.10.23-py3-none-any.whl",
+      "bytes": 135082,
+      "sha256": "e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/charset_normalizer-3.5.2-cp311-cp311-macosx_10_9_universal2.whl",
+      "bytes": 370642,
+      "sha256": "3d21b8b13c7592db2ac5e544a6d83187b995257472b0c9e8351b6d507ae37ed6",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/click-8.5.0-py3-none-any.whl",
+      "bytes": 125251,
+      "sha256": "255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/cloudpickle-3.1.2-py3-none-any.whl",
+      "bytes": 22228,
+      "sha256": "9acb47f6afd73f60dc1df93bb801b472f05ff42fa6c84167d25cb206be1fbf4a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/coloredlogs-15.0.1-py2.py3-none-any.whl",
+      "bytes": 46018,
+      "sha256": "612ee75c546f53e92e70049c9dbfcc18c935a2b9a53b66085ce9ef6a6e5c0934",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/colorlog-6.12.0-py3-none-any.whl",
+      "bytes": 12239,
+      "sha256": "30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/cssselect-1.6.0-py3-none-any.whl",
+      "bytes": 22244,
+      "sha256": "6df6eab9b264c0f2092a6e386b33610e1684a25e27925ecebe25e3d97cbf3525",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/cssutils-2.15.0-py3-none-any.whl",
+      "bytes": 180638,
+      "sha256": "207faa466810a1aef109261673f2458356d0839ddedaebc0ee553376290fb6a9",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/dataclasses_json-0.6.7-py3-none-any.whl",
+      "bytes": 28686,
+      "sha256": "0dbf33f26c8d5305befd61b39d2b3414e8a407bedc2834dea9b8d642666fb40a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/datasets-2.21.0-py3-none-any.whl",
+      "bytes": 527251,
+      "sha256": "25e4e097110ce28824b746a107727ada94024cba11db8bc588d468414692b65a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/decorator-5.3.1-py3-none-any.whl",
+      "bytes": 10365,
+      "sha256": "f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/dill-0.3.8-py3-none-any.whl",
+      "bytes": 116252,
+      "sha256": "c36ca9ffb54365bdd2f8eb3eff7d2a21237f8452b57ace88b1ac615b7e815bd7",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/distro-1.9.0-py3-none-any.whl",
+      "bytes": 20277,
+      "sha256": "7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/einops-0.8.2-py3-none-any.whl",
+      "bytes": 65638,
+      "sha256": "54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/encutils-1.0.0-py3-none-any.whl",
+      "bytes": 21231,
+      "sha256": "605297da19a23d1b2da7d3b9bd75513acc979e9facf03aa7ec7ba04b5f567a79",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/et_xmlfile-2.0.0-py3-none-any.whl",
+      "bytes": 18059,
+      "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/fastapi-0.156.8-py3-none-any.whl",
+      "bytes": 147358,
+      "sha256": "d5f2e052a5f985fb0bbe1114527938c25fedbe198a8197faae71c3d38851b7c3",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/filelock-4.2.6-py3-none-any.whl",
+      "bytes": 164378,
+      "sha256": "fd7d4fca497bf3e3d0945a13261f8e684f2aef12ce7cf76aef26e13bf7388b88",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/flagembedding-1.4.2-py3-none-any.whl",
+      "bytes": 250528,
+      "sha256": "35e33a08e8ed5e299eabbe3bc23518eb66a424dd29ee08fb3802bf9aef9e9bf2",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "bytes": 26661,
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/fsspec-2024.6.1-py3-none-any.whl",
+      "bytes": 177561,
+      "sha256": "3cb443f8bcd2efb31295a5b9fdb02aee81d8452c80d28f97a6d0959e6cee101e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/ftfy-6.3.1-py3-none-any.whl",
+      "bytes": 44821,
+      "sha256": "7c70eb532015cd2f9adb53f101fb6c7945988d023a085d127d1573dc49dd0083",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/gputil-1.4.0-py3-none-any.whl",
+      "bytes": 7443,
+      "sha256": "9cedc6858164596ef5cf3cefa603778f68f8cc6f43ca638f7d0fc27fb5a50014",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/grpcio-1.85.1-cp311-cp311-macosx_11_0_universal2.whl",
+      "bytes": 12654220,
+      "sha256": "cfa9bf4daed57dd5bd5fac4be3276f5dc1703f41abf4df0737f4e7952705cbc6",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/httpcore-1.0.9-py3-none-any.whl",
+      "bytes": 78784,
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/httpcore2-2.16.0-py3-none-any.whl",
+      "bytes": 85070,
+      "sha256": "5c4358319f2602d984ad93182c9fee5160f22e9da7babdda870a5e7c4e2dc34f",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/httpx-0.28.1-py3-none-any.whl",
+      "bytes": 73517,
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/httpx2-2.16.0-py3-none-any.whl",
+      "bytes": 97880,
+      "sha256": "fd2c5d7909e8d86fe92d53020c310ca0e4e431b838c207c5754b9bbf0308d49a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/httpx_sse-0.4.3-py3-none-any.whl",
+      "bytes": 8960,
+      "sha256": "0ac1c9fe3c0afad2e0ebb25a934a59f4c7823b60792691f779fad2c5568830fc",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/huggingface_hub-0.36.2-py3-none-any.whl",
+      "bytes": 566395,
+      "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/humanfriendly-10.0-py2.py3-none-any.whl",
+      "bytes": 86794,
+      "sha256": "1697e1a8a8f550fd43c2865cd84542fc175a61dcb779b6fee18cf6b6ccba1477",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/idna-3.20-py3-none-any.whl",
+      "bytes": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/imagesize-2.0.1-py3-none-any.whl",
+      "bytes": 14794,
+      "sha256": "ea0c9a0384df69ed86a943a15cde37d0360b82491b3910dc2215e202e62b5b02",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/ir_datasets-0.6.3-py3-none-any.whl",
+      "bytes": 947801,
+      "sha256": "8188ad99408dc042b3be7493fa8a9d76cf04681ca1ea010e97a5f93a0aaf1dbd",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/jinja2-3.1.6-py3-none-any.whl",
+      "bytes": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/joblib-1.6.0-py3-none-any.whl",
+      "bytes": 306115,
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/jsonpatch-1.39-py3-none-any.whl",
+      "bytes": 17444,
+      "sha256": "8c1849545b8b245623274b881e18cf5606dc4f11272cde327d3c1f3997181097",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/jsonpointer-3.7-py3-none-any.whl",
+      "bytes": 9363,
+      "sha256": "41005d228d8a6ec517b727d2821b7fa16e6bfc7c695ca3339f8331cccaba3887",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langchain-0.3.27-py3-none-any.whl",
+      "bytes": 1018194,
+      "sha256": "7b20c4f338826acb148d885b20a73a16e410ede9ee4f19bb02011852d5f98798",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langchain_community-0.3.31-py3-none-any.whl",
+      "bytes": 2532920,
+      "sha256": "1c727e3ebbacd4d891b07bd440647668001cea3e39cbe732499ad655ec5cb569",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langchain_core-0.3.79-py3-none-any.whl",
+      "bytes": 449779,
+      "sha256": "92045bfda3e741f8018e1356f83be203ec601561c6a7becfefe85be5ddc58fdb",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langchain_openai-0.3.35-py3-none-any.whl",
+      "bytes": 75952,
+      "sha256": "76d5707e6e81fd461d33964ad618bd326cb661a1975cef7c1cb0703576bdada5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langchain_text_splitters-0.3.11-py3-none-any.whl",
+      "bytes": 33845,
+      "sha256": "cf079131166a487f1372c8ab5d0bfaa6c0a4291733d9c43a34a16ac9bcd6a393",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/langsmith-0.14.17-py3-none-any.whl",
+      "bytes": 940828,
+      "sha256": "0aa2c79936c93c7cea9c55656f05e21cc5da715fecbdbda439d084adc08429be",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/marshmallow-3.26.2-py3-none-any.whl",
+      "bytes": 50964,
+      "sha256": "013fa8a3c4c276c24d26d84ce934dc964e2aa794345a0f8c7e5a7191482c8a73",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/milvus_lite-3.2.2-py3-none-any.whl",
+      "bytes": 276845,
+      "sha256": "106e2437054713afa31208cd081f1e2682253213949a5f544d983dfce1b3a16d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/more_itertools-11.2.1-py3-none-any.whl",
+      "bytes": 74405,
+      "sha256": "35a7377edd1dd6608dcb2cdf534ded55ea32d49448875ad042cd3f879fb1ded0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/mpmath-1.3.0-py3-none-any.whl",
+      "bytes": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/multiprocess-0.70.16-py311-none-any.whl",
+      "bytes": 143519,
+      "sha256": "af4cabb0dac72abfb1e794fa7855c325fd2b55a10a44628a3c1ad3311c04127a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/mypy_extensions-1.1.0-py3-none-any.whl",
+      "bytes": 4963,
+      "sha256": "1be4cccdb0f2482337c4743e60421de3a356cd97508abadd57d47403e94f5505",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/networkx-3.6.1-py3-none-any.whl",
+      "bytes": 2068504,
+      "sha256": "d47fbf302e7d9cbbb9e2555a0d267983d2aa476bac30e90dfbe5669bd57f3762",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/openai-1.109.1-py3-none-any.whl",
+      "bytes": 948627,
+      "sha256": "6bcaf57086cf59159b8e27447e4e7dd019db5d29a438072fbd49c290c7e65315",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/openpyxl-3.1.5-py2.py3-none-any.whl",
+      "bytes": 250910,
+      "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/opentelemetry_api-1.45.2-py3-none-any.whl",
+      "bytes": 60335,
+      "sha256": "2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/opt_einsum-3.3.0-py3-none-any.whl",
+      "bytes": 65486,
+      "sha256": "2455e59e3947d3c275477df7f5205b30635e266fe6dc300e3d9f9646bfcea147",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl",
+      "bytes": 223146,
+      "sha256": "948bad47f2e2e43527f14248364a0e5dee26dd3184691010ec4a1ebeb0fd6771",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/packaging-25.0-py3-none-any.whl",
+      "bytes": 66469,
+      "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/paddleocr-3.0.3-py3-none-any.whl",
+      "bytes": 64765,
+      "sha256": "f1c89d0803d2ee24d76b1ee07a26c02f2c7e5d5fd4d0f51538d0520c726808a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/paddlex-3.0.3-py3-none-any.whl",
+      "bytes": 1662418,
+      "sha256": "9b34cff312a1275695fc24a7d8003e9ad7b6a3efda723508cdfa21b983ce904e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/peft-0.12.0-py3-none-any.whl",
+      "bytes": 296377,
+      "sha256": "a47915efb08af50e9fda267b7bf1b5b6eff33ccbb08791bdb544dccb8788f674",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/premailer-3.10.0-py2.py3-none-any.whl",
+      "bytes": 19544,
+      "sha256": "021b8196364d7df96d04f9ade51b794d0b77bcc19e998321c515633a2273be1a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/prettytable-3.18.0-py3-none-any.whl",
+      "bytes": 37357,
+      "sha256": "b3346e0e6f79180833aebaac088ae926340586cf6d7d991b9eb125b65f72313a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/protobuf-5.29.5-cp38-abi3-macosx_10_9_universal2.whl",
+      "bytes": 418091,
+      "sha256": "e38c5add5a311f2a6eb0340716ef9b039c1dfa428b28f25a7838ac329204a671",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/py_cpuinfo-9.0.0-py3-none-any.whl",
+      "bytes": 22335,
+      "sha256": "859625bc251f64e21f077d099d4162689c762b5d6a4c3c97553d56241c9674d5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/pydantic-2.14.1-py3-none-any.whl",
+      "bytes": 488106,
+      "sha256": "9195d967ec791692a04438115466764fb8b9a27b31f14a760437694f40d6b454",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/pydantic_settings-2.16.1-py3-none-any.whl",
+      "bytes": 80771,
+      "sha256": "30f5313340da4e8f1b440d1910b92a5bc3ccbb6b4ba70ec2b8395bc921f418f5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/pymilvus-3.0.2-py3-none-any.whl",
+      "bytes": 417694,
+      "sha256": "0ec7ca3a7d24d2ce13b2610c577f0978b08f461176222ea4dc1440375efc1cea",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/pymilvus_model-0.3.4-py3-none-any.whl",
+      "bytes": 49033,
+      "sha256": "88d1f21b76faa51d4253604c0aa36a0ac3fea66f911cd6e9f11d996709f6dbb4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/python_dateutil-4.0.0-py3-none-any.whl",
+      "bytes": 92853,
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/python_dotenv-1.2.4-py3-none-any.whl",
+      "bytes": 23266,
+      "sha256": "42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/python_multipart-0.0.32-py3-none-any.whl",
+      "bytes": 30042,
+      "sha256": "ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/pytz-2026.6-py2.py3-none-any.whl",
+      "bytes": 506321,
+      "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/requests-2.34.2-py3-none-any.whl",
+      "bytes": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/requests_toolbelt-1.0.0-py2.py3-none-any.whl",
+      "bytes": 54481,
+      "sha256": "cccfdd665f0a24fcf4726e690f65639d272bb0637b9b92dfd91a5568ccf6bd06",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/ruamel_yaml-0.19.1-py3-none-any.whl",
+      "bytes": 118102,
+      "sha256": "27592957fedf6e0b62f281e96effd28043345e0e66001f97683aa9a40c667c93",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/sentence_transformers-3.4.1-py3-none-any.whl",
+      "bytes": 275896,
+      "sha256": "e026dc6d56801fd83f74ad29a30263f401b4b522165c19386d8bc10dcca805da",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/sniffio-1.3.1-py3-none-any.whl",
+      "bytes": 10235,
+      "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/starlette-1.10.0-py3-none-any.whl",
+      "bytes": 80571,
+      "sha256": "478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/sympy-1.14.0-py3-none-any.whl",
+      "bytes": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/tenacity-9.2.1-py3-none-any.whl",
+      "bytes": 32310,
+      "sha256": "9e56f17539296baab7beabb08b92f6ee3d7be92d8be72d763360677c2ad6580e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/threadpoolctl-3.7.0-py3-none-any.whl",
+      "bytes": 26362,
+      "sha256": "cd8b60b5641b45c67bbf73c64c843235fc2d8a480c87389f52f5dbee893b86be",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/tqdm-4.70.1-py3-none-any.whl",
+      "bytes": 80199,
+      "sha256": "c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/transformers-4.44.2-py3-none-any.whl",
+      "bytes": 9465369,
+      "sha256": "1c02c65e7bfa5e52a634aff3da52138b583fc6f263c1f28d547dc144ba3d412d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/truststore-0.10.5-py3-none-any.whl",
+      "bytes": 19017,
+      "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/typing_inspect-0.9.0-py3-none-any.whl",
+      "bytes": 8827,
+      "sha256": "9ee6fc59062311ef8547596ab6b955e1b8aa46242d854bfc78f4f6b0eff35f9f",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/typing_inspection-0.4.4-py3-none-any.whl",
+      "bytes": 14750,
+      "sha256": "65b8397ba37ccbce054456aaccddfc91e6e3083c92824df348d96ca832f3f147",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/tzdata-2026.6-py2.py3-none-any.whl",
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/urllib3-2.8.0-py3-none-any.whl",
+      "bytes": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/uuid_utils-0.19.0-cp310-abi3-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl",
+      "bytes": 574701,
+      "sha256": "84929d8c594381c6f1444afa2a25cce9ff7edac99d35e071ebc48275bae83730",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/common/uvicorn-0.54.0-py3-none-any.whl",
+      "bytes": 87427,
+      "sha256": "505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/PyYAML-6.0.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 184612,
+      "sha256": "cc1c1159b3d456576af7a3e4d1ba7e6924cb39de8f67111c735f6fc832082774",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/aiohttp-3.14.5-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 559636,
+      "sha256": "ae53924aa853a7a2ca20ed4142c7c6b56338e4d4cd999e2980075b9efc2e257a",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/chardet-7.7.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 1206347,
+      "sha256": "0d7dfd38f9061226fc6b79732d8fcc6f3af070dc757a421cab7025d2a780a74c",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/faiss_cpu-1.8.0.post1-cp311-cp311-macosx_10_14_x86_64.whl",
+      "bytes": 7345873,
+      "sha256": "8d4bade10cb63e9f9ff261751edd7eb097b1f4bf30be4d0d25d6f688559d795e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/frozenlist-1.8.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 50046,
+      "sha256": "17c883ab0ab67200b5f964d2b9ed6b00971917d5d8a92df149dc2c9779208ee9",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/hf_xet-1.8.0-cp38-abi3-macosx_10_12_x86_64.whl",
+      "bytes": 3875002,
+      "sha256": "e00d8f60170cd3dd55d98306e41dbaf28b27ff1bcfefbfa84279d197221be83e",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/httptools-0.9.0-cp311-cp311-macosx_11_0_x86_64.whl",
+      "bytes": 114529,
+      "sha256": "d2b095129b9a98eb46a271ee9631089529c4e40354576b4aa74e24de9d2bf2f7",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/jiter-0.18.0-cp311-cp311-macosx_10_12_x86_64.whl",
+      "bytes": 289390,
+      "sha256": "97cdff6fffc79d915e3d2691110e014f3f43c7529a73c0bfe8de63530b6efbd9",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/lxml-6.1.3-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 4613690,
+      "sha256": "032a0a97eed428bd143c75a11118238546424ceb2fa311cca5f073aa44658dc4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/lz4-4.4.5-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 207391,
+      "sha256": "d6da84a26b3aa5da13a62e4b89ab36a396e9327de8cd48b436a3467077f8ccd4",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/markupsafe-3.0.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 11520,
+      "sha256": "9e25feb9e330b63edb0278a0acdf85e50d0cb0fbf49c3084abbe4e24ae195346",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/multidict-7.2.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 97197,
+      "sha256": "cecb2c778f00a65c6ca01410dd194d0e797a9eebb7c6dea0db87718719f293c7",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 20630554,
+      "sha256": "4c66707fabe114439db9068ee468c26bbdf909cac0fb58686a42a24de1760c71",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/onnxruntime-1.16.3-cp311-cp311-macosx_10_15_x86_64.whl",
+      "bytes": 7088190,
+      "sha256": "a225bb683991001d111f75323d355b3590e75e16b5e0f07a0401e741a0143ea1",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/opencv_contrib_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl",
+      "bytes": 66278032,
+      "sha256": "dea80d4db73b8acccf9e16b5744bf3654f47b22745074263f0a6c10de26c5ef5",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/opencv_python-4.10.0.84-cp37-abi3-macosx_12_0_x86_64.whl",
+      "bytes": 56475426,
+      "sha256": "71e575744f1d23f79741450254660442785f45a0797212852ee5199ef12eed98",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/paddlepaddle-3.0.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 94763205,
+      "sha256": "f69b4ec5ec881e632bf80d8d2a0ca74f87925335dc57b14bb8971e72e2d87951",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pandas-2.2.3-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 12602222,
+      "sha256": "66108071e1b935240e74525006034333f98bcdb87ea116de573a6a0dccb6c039",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pillow-11.3.0-cp311-cp311-macosx_10_10_x86_64.whl",
+      "bytes": 5316531,
+      "sha256": "1cd110edf822773368b396281a2293aeb91c90a2db00d78ea43e7e861631b722",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/propcache-0.5.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 50431,
+      "sha256": "9cbfff4423eef4cc6cafc021469641a2b835f610b2647a6c5281903e21b8670d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/psutil-7.2.2-cp36-abi3-macosx_10_9_x86_64.whl",
+      "bytes": 129090,
+      "sha256": "ed0cace939114f62738d808fdcecd4c869222507e266e574799e9c0faa17d486",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pyarrow-17.0.0-cp311-cp311-macosx_10_15_x86_64.whl",
+      "bytes": 29028748,
+      "sha256": "1c8856e2ef09eb87ecf937104aacfa0708f22dfeb039c363ec99735190ffb977",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pyclipper-1.4.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 139426,
+      "sha256": "fd24849d2b94ec749ceac7c34c9f01010d23b6e9d9216cf2238b8481160e703d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pydantic_core-2.50.1-cp311-cp311-macosx_10_12_x86_64.whl",
+      "bytes": 2152145,
+      "sha256": "c531166c42ea7bdfecc8c50049581f05dd1993b09cc7c52bb36a14e96deaec7d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pymupdf-1.26.6-cp310-abi3-macosx_10_9_x86_64.whl",
+      "bytes": 23178988,
+      "sha256": "e46f320a136ad55e5219e8f0f4061bdf3e4c12b126d2740d5a49f73fae7ea176",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/pypdfium2-4.30.0-py3-none-macosx_10_13_x86_64.whl",
+      "bytes": 2837254,
+      "sha256": "b33ceded0b6ff5b2b93bc1fe0ad4b71aa6b7e7bd5875f1ca0cdfb6ba6ac01aab",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/regex-2026.9.29-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 295145,
+      "sha256": "b7b893976e7fe42053da64f2aa27239c24252fd2ec6df471e1be197c0addc3b1",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/safetensors-0.8.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "bytes": 473568,
+      "sha256": "c554f85858e05226d3c2828e32395e677434685d6d94594a41643361c5e837f0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/scikit_learn-1.5.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 12088580,
+      "sha256": "03b6158efa3faaf1feea3faa884c840ebd61b6484167c711548fce208ea09445",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/scipy-1.13.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 39333805,
+      "sha256": "27e52b09c0d3a1d5b63e1105f24177e544a222b43611aaf5bc44d4a0979e32f9",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/sentencepiece-0.2.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 1438545,
+      "sha256": "6dd76f3e5c8b2eb8a3a3efee787bbf5b9a66e52a048fe09cab85eca33fec6790",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/shapely-2.2.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 1786155,
+      "sha256": "596b7994ceafa526b6e0522ca29fbc41d19f86459161d6efe1f251d0acd49f3f",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/sqlalchemy-2.1.6-py3-none-any.whl",
+      "bytes": 2063055,
+      "sha256": "106878cf3795cd3d357e2e858609f9e44f20f19b2d8e48a3532bef3f90b03fbe",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/tiktoken-0.14.0-cp311-cp311-macosx_10_12_x86_64.whl",
+      "bytes": 1094971,
+      "sha256": "c2edf09b381fafbc014ae8e018ed25087abb9a3dafa8465a0ea63c6558c47a79",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/tokenizers-0.19.1-cp311-cp311-macosx_10_12_x86_64.whl",
+      "bytes": 2533448,
+      "sha256": "5c88d1481f1882c2e53e6bb06491e474e420d9ac7bdff172610c4f9ad3898059",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/torch-2.2.2-cp311-none-macosx_10_9_x86_64.whl",
+      "bytes": 150796474,
+      "sha256": "95b9b44f3bcebd8b6cd8d37ec802048c872d9c567ba52c894bba90863a439059",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/ujson-6.0.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 54948,
+      "sha256": "4a69419253e9367281db03355eb55b5231eef5ff338bb816eb5926ee788faf48",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/uvloop-0.21.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 805476,
+      "sha256": "0878c2640cf341b269b7e128b1a5fed890adc4455513ca710d77d5e93aa6d6a0",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/watchfiles-1.3.0-cp310-abi3-macosx_10_12_x86_64.whl",
+      "bytes": 399703,
+      "sha256": "000b9688fc8133037a8b075c8ebf98f32844ff8964dda61e85c1db547dafc441",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/wcwidth-0.9.4-cp310-abi3-macosx_10_9_x86_64.whl",
+      "bytes": 612952,
+      "sha256": "b7969c9aa258d536df54c8ac8af5cad0c74a6268c9972e1fb60a5f29feffb66d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/websockets-17.4-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 216437,
+      "sha256": "75b32cf33ea40f945f226f97bc1d43151e1a5adff21f420b5e63c468b1a28114",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/xxhash-4.0.2-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 38453,
+      "sha256": "ec851cf4a64d98e09101a18190fd20de2928b2ae1541093236664a47fb101271",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/yarl-1.25.1-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 103993,
+      "sha256": "ab2054c5531af2a9ba7b69b8ec91e4f884420e83a8c5e579b013084cb57e5e5d",
+      "mode": "0o644"
+    },
+    {
+      "path": "wheelhouse/x86_64/zstandard-0.25.0-cp311-cp311-macosx_10_9_x86_64.whl",
+      "bytes": 795254,
+      "sha256": "933b65d7680ea337180733cf9e87293cc5500cc0eb3fc8769f4d3c88d724ec5c",
+      "mode": "0o644"
+    },
+    {
+      "path": "交接完整性清单.json",
+      "bytes": 131570,
+      "sha256": "26d5fc7df207373e7a60d66abf97d88c3fc055b77561c88f07d21172de819172",
+      "mode": "0o644"
+    },
+    {
+      "path": "先读我_队友交接说明.md",
+      "bytes": 5426,
+      "sha256": "fe2356741a09aab15ab45b10ff3f98b9e233c1eab0dc8a2fee91c98db094cce3",
+      "mode": "0o644"
+    },
+    {
+      "path": "启动看懂保单.command",
+      "bytes": 283,
+      "sha256": "063ad17a67ce13550bb95b96265488e7d4c1427bdff4cefb2c83f9a3451ef8e0",
+      "mode": "0o755"
+    },
+    {
+      "path": "接口契约_openapi.json",
+      "bytes": 123204,
+      "sha256": "95c56f1d8d852095a7c9f7b84c887ce9888614e5a8a0e261d12bd0e4ae89def5",
+      "mode": "0o644"
+    },
+    {
+      "path": "检查真实模型.command",
+      "bytes": 282,
+      "sha256": "5de3cb25107626eaee9ba29d125c4b8dc6f9f583684a521b6008825057d00787",
+      "mode": "0o755"
+    },
+    {
+      "path": "检查运行环境.command",
+      "bytes": 283,
+      "sha256": "2cd49a318140d7bd011a0dc0186a410b5a38a8b521f060be198c336a98e4dcc0",
+      "mode": "0o755"
+    },
+    {
+      "path": "模型与运行时来源.json",
+      "bytes": 1683,
+      "sha256": "97382cb543b840e7634affe48921382bef29b5f7868abf8825e0c8066d5a08f9",
+      "mode": "0o644"
+    },
+    {
+      "path": "版本与测试说明.md",
+      "bytes": 2716,
+      "sha256": "c9918fa9a44b28d1c67ead850f182cefe577d2d9106428eb0e43f5f5a4d136a0",
+      "mode": "0o644"
+    },
+    {
+      "path": "看懂保单_队友开发.code-workspace",
+      "bytes": 1339,
+      "sha256": "8ad5350c54564c441f684ad07b753276fd0cb8c922eda9aa75182f939ee3ef91",
+      "mode": "0o644"
+    },
+    {
+      "path": "首次安装.command",
+      "bytes": 283,
+      "sha256": "322c9eca406e3c96e9d6d806f78057c21429732ff4b97008fec6ec899ffa86a1",
+      "mode": "0o755"
+    },
+    {
+      "path": "验收记录/audit_results.json",
+      "bytes": 1539,
+      "sha256": "1eeacc38e12f1bf8abc49f68ca94da941e5251aaadee313bfb8dfbabc6170e78",
+      "mode": "0o644"
+    },
+    {
+      "path": "验收记录/smoke_results.json",
+      "bytes": 421,
+      "sha256": "dbd0c510996d7cdefb1ab6f4709e050366869253ead3385708b98e5d8df7ba0d",
+      "mode": "0o644"
+    },
+    {
+      "path": "验收记录/雷达_deployment.json",
+      "bytes": 752,
+      "sha256": "8f99b65f90b7ce2f1cb868273f470f839ffa5a543ec22083aa21c9e91bbddb43",
+      "mode": "0o644"
+    },
+    {
+      "path": "验收记录/雷达_final_checks.json",
+      "bytes": 609,
+      "sha256": "4a97bf1d5d3ac2e793d90b162eaa380dbaf3c0a85835de4d60ddc6e07d8317b0",
+      "mode": "0o644"
+    }
+  ]
+}

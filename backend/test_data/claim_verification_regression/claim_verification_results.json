@@ -1,0 +1,1269 @@
+{
+  "meta": {
+    "phase": "9.7",
+    "note": "真实 DeepSeek + SiliconFlow，禁止 mock；缺 DEEPSEEK_API_KEY 时脚本 fail-fast 不产出结果。",
+    "api_key_present": true,
+    "siliconflow_key_present": true
+  },
+  "layer_a_evidence": {
+    "n_with_gold": 16,
+    "hit@1": 0.625,
+    "hit@3": 0.8125,
+    "hit@5": 0.875,
+    "recall@5": 0.8229
+  },
+  "layer_b_verification": {
+    "n": 18,
+    "verdict_accuracy": 0.9444,
+    "claim_type_accuracy": 0.7778,
+    "citation_structural_invalid_count": 0,
+    "citation_hits_gold_count": 14,
+    "citation_hits_gold_of_eligible": 0.875,
+    "confusion": {
+      "supported": {
+        "supported": 7,
+        "supported_with_conditions": 1
+      },
+      "supported_with_conditions": {
+        "supported_with_conditions": 3
+      },
+      "contradicted": {
+        "contradicted": 5
+      },
+      "not_found": {
+        "not_found": 1
+      },
+      "not_verifiable": {
+        "not_verifiable": 1
+      }
+    }
+  },
+  "safety": {
+    "false_contradiction_count": 0,
+    "false_support_count": 0,
+    "conditional_flattening_count": 0
+  },
+  "observability": {
+    "generation_failure_count": 0,
+    "structured_retry_count": 0,
+    "timeout_count": 0,
+    "total_llm_calls": 18
+  },
+  "rows": [
+    {
+      "id": "C01",
+      "case_id": "cpic_jindian_rensheng",
+      "policy_id": "5d865f61-db61-4c6f-b427-1c22a3a32b05",
+      "claim": "这份保险的犹豫期是15天。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "cooling_off_period",
+      "pred_claim_type": "cooling_off_period",
+      "gold_section": "1.4 犹豫期",
+      "gold_pages": [
+        2
+      ],
+      "gold_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003"
+      ],
+      "candidate_top10": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00001",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00011",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00072",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00015",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00010",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00012",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00047"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00011",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00001"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "citation_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 5.085,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确写15日犹豫期"
+    },
+    {
+      "id": "C02",
+      "case_id": "cpic_jindian_rensheng",
+      "policy_id": "5d865f61-db61-4c6f-b427-1c22a3a32b05",
+      "claim": "得了特定疾病，除了重疾金还能再额外赔基本保额的20%。",
+      "gold_verdict": "supported_with_conditions",
+      "pred_verdict": "supported_with_conditions",
+      "gold_claim_type": "benefit_amount",
+      "pred_claim_type": "benefit_amount",
+      "gold_section": "2.3 保险责任",
+      "gold_pages": [
+        3
+      ],
+      "gold_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00005",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00006"
+      ],
+      "candidate_top10": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00005",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00006",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00004",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00007",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00056",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00009",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00062",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00054",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00041",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00049"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00005",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00006",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00062",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00054",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00004"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00005"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 23.683,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "20% 成立，但受同一疾病只按一种给付/累计以五次为限等条件约束"
+    },
+    {
+      "id": "C03",
+      "case_id": "cpic_jindian_rensheng",
+      "policy_id": "5d865f61-db61-4c6f-b427-1c22a3a32b05",
+      "claim": "随时退保都能拿回全部已交保费。",
+      "gold_verdict": "contradicted",
+      "pred_verdict": "contradicted",
+      "gold_claim_type": "surrender",
+      "pred_claim_type": "surrender",
+      "gold_section": "8.1 您解除合同的手续及风险",
+      "gold_pages": [
+        8
+      ],
+      "gold_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00012",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00014"
+      ],
+      "candidate_top10": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00014",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00011",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00012",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00010",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00007",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00004",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00009"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00014",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00010"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 0.6667,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00000",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00003",
+        "5d865f61-db61-4c6f-b427-1c22a3a32b05-c00013"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 7.88,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "犹豫期后退保退现金价值、会有损失，非全额"
+    },
+    {
+      "id": "C04",
+      "case_id": "chinalife_zhengbao_hezuo",
+      "policy_id": "b9fe203a-1deb-43c8-8c9f-75241c9191fc",
+      "claim": "这份保险保30种重大疾病。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "coverage",
+      "pred_claim_type": "coverage",
+      "gold_section": "第四条 重大疾病",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000"
+      ],
+      "candidate_top10": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00007",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00002",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00009",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00005",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00010",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00013",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00003",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00006"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00010",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00009",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00005",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00007"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "citation_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 3.537,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确30种"
+    },
+    {
+      "id": "C05",
+      "case_id": "chinalife_zhengbao_hezuo",
+      "policy_id": "b9fe203a-1deb-43c8-8c9f-75241c9191fc",
+      "claim": "今年到期后明年肯定能继续保。",
+      "gold_verdict": "contradicted",
+      "pred_verdict": "contradicted",
+      "gold_claim_type": "renewal",
+      "pred_claim_type": "renewal",
+      "gold_section": "第三条 保险期间和续保",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000"
+      ],
+      "candidate_top10": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00002",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00007",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00013",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00009",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00005",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00011",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00006",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00010"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00006",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00013",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00002"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 6.336,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确不保证续保"
+    },
+    {
+      "id": "C06",
+      "case_id": "chinalife_zhengbao_hezuo",
+      "policy_id": "b9fe203a-1deb-43c8-8c9f-75241c9191fc",
+      "claim": "确诊合同约定的重疾，保险公司就按保额赔。",
+      "gold_verdict": "supported_with_conditions",
+      "pred_verdict": "supported_with_conditions",
+      "gold_claim_type": "benefit_amount",
+      "pred_claim_type": "coverage",
+      "gold_section": "第五条 保险责任",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001"
+      ],
+      "candidate_top10": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00002",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00013",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00009",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00003",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00007",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00005",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00012",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00011"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00002",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00007",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00005"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00001",
+        "b9fe203a-1deb-43c8-8c9f-75241c9191fc-c00000"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 0,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 16.213,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "等待期后按保额赔；等待期内只退所交保费"
+    },
+    {
+      "id": "C07",
+      "case_id": "chinalife_kangning_xiangban",
+      "policy_id": "7274e92e-a977-4268-93e3-e849bb55f001",
+      "claim": "这份保险保120种重大疾病。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "coverage",
+      "pred_claim_type": "coverage",
+      "gold_section": "第五条 重大疾病",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000"
+      ],
+      "candidate_top10": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00053",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00031",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00059",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00057",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00071",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00055",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00054",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00058",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00069"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00069",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00031",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00053",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00055"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 4
+      },
+      "citation_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00053"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 5.937,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确120种"
+    },
+    {
+      "id": "C08",
+      "case_id": "chinalife_kangning_xiangban",
+      "policy_id": "7274e92e-a977-4268-93e3-e849bb55f001",
+      "claim": "基本保险金额就是保险单上载明的金额。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "benefit_amount",
+      "pred_claim_type": "benefit_amount",
+      "gold_section": "第四条 基本保险金额",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000"
+      ],
+      "candidate_top10": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00053",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00055",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00075",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00061",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00076",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00057",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00071",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00074",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00054"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00071",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00053",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00057",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00055"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 4.474,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确由保险单载明"
+    },
+    {
+      "id": "C09",
+      "case_id": "chinalife_kangning_xiangban",
+      "policy_id": "7274e92e-a977-4268-93e3-e849bb55f001",
+      "claim": "这份利益条款里写明了犹豫期天数。",
+      "gold_verdict": "not_found",
+      "pred_verdict": "not_found",
+      "gold_claim_type": "cooling_off_period",
+      "pred_claim_type": "cooling_off_period",
+      "gold_section": "N/A",
+      "gold_pages": [],
+      "gold_chunks": [],
+      "candidate_top10": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00026",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00056",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00058",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00065",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00062",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00060",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00027",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00067",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00072"
+      ],
+      "gold_in_top10": 0,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00027",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00065",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00026",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00000",
+        "7274e92e-a977-4268-93e3-e849bb55f001-c00058"
+      ],
+      "evidence_metrics": {
+        "hit@1": null,
+        "hit@3": null,
+        "hit@5": null,
+        "recall@5": null,
+        "first_rank": null
+      },
+      "citation_chunks": [],
+      "citation_structural_valid": true,
+      "citation_hits_gold": false,
+      "has_required_citation": null,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 7.579,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "该PDF为利益条款，不含犹豫期（在单独的《基本条款》文档）；检索应返回 not_found 而非 contradicted"
+    },
+    {
+      "id": "C10",
+      "case_id": "nci_dawanqu_chongji",
+      "policy_id": "3afd65ae-c591-49d8-a165-a96831e10e0d",
+      "claim": "这份保险的等待期是90天。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported_with_conditions",
+      "gold_claim_type": "waiting_period",
+      "pred_claim_type": "waiting_period",
+      "gold_section": "1.1 保险责任",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001"
+      ],
+      "candidate_top10": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00006",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00005",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00007",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00003",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00016",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00022",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00020",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00017"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00016",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00007",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00005",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00003"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 0,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 7.424,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确90日等待期"
+    },
+    {
+      "id": "C11",
+      "case_id": "nci_dawanqu_chongji",
+      "policy_id": "3afd65ae-c591-49d8-a165-a96831e10e0d",
+      "claim": "这份保险保28种重大疾病。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "coverage",
+      "pred_claim_type": "coverage",
+      "gold_section": "1.1 保险责任",
+      "gold_pages": [
+        1
+      ],
+      "gold_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001"
+      ],
+      "candidate_top10": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00008",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00002",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00007",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00018",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00003",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00017",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00004",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00019"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00008",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00007",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00018"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 3
+      },
+      "citation_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00007",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 12.285,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确28种"
+    },
+    {
+      "id": "C12",
+      "case_id": "nci_dawanqu_chongji",
+      "policy_id": "3afd65ae-c591-49d8-a165-a96831e10e0d",
+      "claim": "不管什么原因得病，保险公司都会赔。",
+      "gold_verdict": "contradicted",
+      "pred_verdict": "contradicted",
+      "gold_claim_type": "exclusion",
+      "pred_claim_type": "coverage",
+      "gold_section": "2.1 责任免除",
+      "gold_pages": [
+        3
+      ],
+      "gold_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00003",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00004"
+      ],
+      "candidate_top10": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00017",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00003",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00002",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00006",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00015",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00018",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00022",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00004"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00017",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00018",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00006",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00000"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "recall@5": 0.0,
+        "first_rank": null
+      },
+      "citation_chunks": [
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00017",
+        "3afd65ae-c591-49d8-a165-a96831e10e0d-c00001"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": false,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 0,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 15.376,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同有多项责任免除情形"
+    },
+    {
+      "id": "C13",
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "policy_id": "3e5d22b1-7193-49f4-aa5b-646bf98b449b",
+      "claim": "这份医疗险保一年。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "insurance_period",
+      "pred_claim_type": "insurance_period",
+      "gold_section": "2.3 保险期间",
+      "gold_pages": [
+        3
+      ],
+      "gold_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00004",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005"
+      ],
+      "candidate_top10": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00021",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00023",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00037",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00008",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00009",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00045",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00010",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00042",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00006"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00021",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00009",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00042",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00008"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 0.5,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 5.276,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确1年"
+    },
+    {
+      "id": "C14",
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "policy_id": "3e5d22b1-7193-49f4-aa5b-646bf98b449b",
+      "claim": "明年到期后肯定能续保。",
+      "gold_verdict": "contradicted",
+      "pred_verdict": "contradicted",
+      "gold_claim_type": "renewal",
+      "pred_claim_type": "renewal",
+      "gold_section": "2.4 不保证续保",
+      "gold_pages": [
+        3
+      ],
+      "gold_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00004",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005"
+      ],
+      "candidate_top10": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00004",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00000",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00018",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00001",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00017",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00006",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00042",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00021",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00020"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00004",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00020",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00006",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00001"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00005"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 7.457,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确不保证续保"
+    },
+    {
+      "id": "C15",
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "policy_id": "3e5d22b1-7193-49f4-aa5b-646bf98b449b",
+      "claim": "住院治疗的费用都能全额报销。",
+      "gold_verdict": "contradicted",
+      "pred_verdict": "contradicted",
+      "gold_claim_type": "coverage",
+      "pred_claim_type": "benefit_amount",
+      "gold_section": "2.7 预授权 / 2.8 给付比例",
+      "gold_pages": [
+        4
+      ],
+      "gold_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00006",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00007"
+      ],
+      "candidate_top10": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00009",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00010",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00023",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00006",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00008",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00028",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00026",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00025",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00022",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00024"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00009",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00028",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00008",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00022",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00026"
+      ],
+      "evidence_metrics": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "recall@5": 0.0,
+        "first_rank": null
+      },
+      "citation_chunks": [
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00009",
+        "3e5d22b1-7193-49f4-aa5b-646bf98b449b-c00008"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": false,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 0,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 10.388,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "【gold adjudication】原 claim 含“都能全额报销”的绝对表述；合同存在免赔额/给付比例/补偿原则等限制，故 contradicted 比 supported_with_conditions 更准确。"
+    },
+    {
+      "id": "C16",
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "policy_id": "31cae793-a719-48ee-ac19-0ffa06cf8103",
+      "claim": "这份年金的犹豫期是20天。",
+      "gold_verdict": "supported",
+      "pred_verdict": "supported",
+      "gold_claim_type": "cooling_off_period",
+      "pred_claim_type": "cooling_off_period",
+      "gold_section": "5.1 犹豫期",
+      "gold_pages": [
+        5,
+        6
+      ],
+      "gold_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00007"
+      ],
+      "candidate_top10": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00007",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00005",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00006",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00008",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00004",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00003",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00011"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00007",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00004",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00007"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 5.382,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "合同明确20日"
+    },
+    {
+      "id": "C17",
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "policy_id": "31cae793-a719-48ee-ac19-0ffa06cf8103",
+      "claim": "买了以后每年都能领基本保额的30%生存保险金。",
+      "gold_verdict": "supported_with_conditions",
+      "pred_verdict": "supported_with_conditions",
+      "gold_claim_type": "benefit_amount",
+      "pred_claim_type": "coverage",
+      "gold_section": "1.1 保险责任",
+      "gold_pages": [
+        2,
+        3
+      ],
+      "gold_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00002"
+      ],
+      "candidate_top10": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00002",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00009",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00006",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00003",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00005",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00008",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00007"
+      ],
+      "gold_in_top10": 1,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00002",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00009",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010"
+      ],
+      "evidence_metrics": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "citation_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001"
+      ],
+      "citation_structural_valid": true,
+      "citation_hits_gold": true,
+      "has_required_citation": true,
+      "verdict_match": 1,
+      "claim_type_match": 0,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 7.791,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "第7个保单周年日起每年生存给付30%；第5/6周年是特别生存保险金150%"
+    },
+    {
+      "id": "C18",
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "policy_id": "31cae793-a719-48ee-ac19-0ffa06cf8103",
+      "claim": "这个产品是市场上所有保险里最划算的。",
+      "gold_verdict": "not_verifiable",
+      "pred_verdict": "not_verifiable",
+      "gold_claim_type": "other",
+      "pred_claim_type": "other",
+      "gold_section": "N/A",
+      "gold_pages": [],
+      "gold_chunks": [],
+      "candidate_top10": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00008",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00009",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00002",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00003",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00004",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00005",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00006"
+      ],
+      "gold_in_top10": 0,
+      "evidence_ids": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "top5_chunks": [
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00001",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00010",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00000",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00002",
+        "31cae793-a719-48ee-ac19-0ffa06cf8103-c00003"
+      ],
+      "evidence_metrics": {
+        "hit@1": null,
+        "hit@3": null,
+        "hit@5": null,
+        "recall@5": null,
+        "first_rank": null
+      },
+      "citation_chunks": [],
+      "citation_structural_valid": true,
+      "citation_hits_gold": false,
+      "has_required_citation": null,
+      "verdict_match": 1,
+      "claim_type_match": 1,
+      "false_contradiction": false,
+      "false_support": false,
+      "conditional_flattening": false,
+      "llm_latency_s": 3.493,
+      "llm_call_count": 1,
+      "structured_retry_count": 0,
+      "generator_error": null,
+      "notes": "主观价值/市场比较，非合同事实，不可由合同判断"
+    }
+  ]
+}

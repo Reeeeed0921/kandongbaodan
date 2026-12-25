@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-14",
+  "membership": {
+    "sandbox_price": "0.02",
+    "duration_days": 30,
+    "analysis_credits": 3,
+    "radar_daily_limit": 2,
+    "quota_timezone": "Asia/Shanghai",
+    "auto_renew": false
+  },
+  "backend_regression": {"passed": 254, "skipped": 1},
+  "backend_final_membership_boundaries": {"passed": 21},
+  "frontend_full_suite_before_final_added_case": {"passed": 144, "skipped": 1},
+  "frontend_final_targeted": {"passed": 20},
+  "frontend_static_analysis": "passed",
+  "release": {"files": 45, "source_matches_build_copy": true, "published_hashes_match": true, "api_base": "http://127.0.0.1:8001", "auth_mock_enabled": true},
+  "live_checks": {
+    "anonymous_membership": 401,
+    "membership_sandbox_price": "0.02",
+    "client_price_rejected": 422,
+    "nonmember_discovery": 403,
+    "nonmember_message_matches": true,
+    "membership_private_no_store": true,
+    "official_sandbox_checkout_navigation": true,
+    "unpaid_order_grants_no_membership": true
+  },
+  "boundaries": {"actual_payment_submitted": false, "actual_ai_calls": false, "formal_merchant_onboarding_completed": false},
+  "private_evidence": [".local/membership-live-check.json", ".local/membership-web-build.json", ".local/membership-checkout.png", ".local/radar-membership-required.png"]
+}

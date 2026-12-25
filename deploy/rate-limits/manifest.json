@@ -1,0 +1,68 @@
+{
+  "server_status": "deployed; nginx syntax, candidate smoke and production probes passed",
+  "files": [
+    {
+      "path": "app/config.py",
+      "local_before_sha256": "417b821466359583ae35d7e5308f483b7f5aeb64272ce0f106ca5a90a5f46168",
+      "local_after_sha256": "e88e79fd48b382d02cc59f5fff1462288366b4e1c6a3521e2e1c856c2dc32776",
+      "server_after_sha256": "e88e79fd48b382d02cc59f5fff1462288366b4e1c6a3521e2e1c856c2dc32776",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/main.py",
+      "local_before_sha256": "c783a6f5f44b1e9869a24d5caec56c51d4a7c947423f4bd1a2cd72f46ec33d3d",
+      "local_after_sha256": "f5ab4e5e00bf6a30cf47bdfe2378c481aa13ac4cc7fee2c95dfe9aab75b35a07",
+      "server_after_sha256": "f5ab4e5e00bf6a30cf47bdfe2378c481aa13ac4cc7fee2c95dfe9aab75b35a07",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/api/auth.py",
+      "local_before_sha256": "d70684cbd0f63c86c270a255353839b8761438f7437424d9f8ebd104ec3700d5",
+      "local_after_sha256": "eac5404cbc55e90f3251aa3a704352948a1a1b33b9e26f699c7347b5a8a36d31",
+      "server_after_sha256": "eac5404cbc55e90f3251aa3a704352948a1a1b33b9e26f699c7347b5a8a36d31",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/api/policies.py",
+      "local_before_sha256": "74f2cd6c9d258eca0ca80bad82e462e606ae686bfefb4d3c25c5137f82576fdb",
+      "local_after_sha256": "c3fd90f143a18248d34b11b01f6a0907581b7f25855454484bd0cb88fdb328b7",
+      "server_after_sha256": "ec762bff3c866b4fd5dc9a333646424608ce008199e7ec95eb98e5a39a11a2bc",
+      "server_matches_local_full_file": false
+    },
+    {
+      "path": "app/api/payments.py",
+      "local_before_sha256": "4c5fdec7c95fd7d778bfe982c3cfcb49566f4e498aabbaadd466e4ce1a5d1576",
+      "local_after_sha256": "a312afa84bf46f723a7808ea1e2c2b8cfb6cf2ebd16cb47a52776e24df4146be",
+      "server_after_sha256": "a312afa84bf46f723a7808ea1e2c2b8cfb6cf2ebd16cb47a52776e24df4146be",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/services/auth_store.py",
+      "local_before_sha256": "093792643d55e72d15636ce7e345e6168051a0d93a4e9bb1394ecc23e2085b44",
+      "local_after_sha256": "7da57a468db103b84b947a176747cadd1b8fc0c68a2e76368d367b1b648585d1",
+      "server_after_sha256": "7da57a468db103b84b947a176747cadd1b8fc0c68a2e76368d367b1b648585d1",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/services/rate_limits.py",
+      "local_before_sha256": null,
+      "local_after_sha256": "531de34638716379703aa329a3bde32ee1cacd129ce426bad34757cc8953fc25",
+      "server_after_sha256": "531de34638716379703aa329a3bde32ee1cacd129ce426bad34757cc8953fc25",
+      "server_matches_local_full_file": true
+    },
+    {
+      "path": "app/security.py",
+      "local_before_sha256": null,
+      "local_after_sha256": "579e6deb19a4e6714a55cbf21634bf27eef707a09015964235136d43fba81eaf",
+      "server_after_sha256": "579e6deb19a4e6714a55cbf21634bf27eef707a09015964235136d43fba81eaf",
+      "server_matches_local_full_file": true
+    }
+  ],
+  "test_files": [
+    "backend/tests/test_rate_limits.py",
+    "backend/tests/test_security_hardening.py",
+    "backend/conftest.py"
+  ],
+  "server_backup": "/opt/kandongbaodan/backups/security-20261124T150632Z",
+  "preserved_server_difference": "app/api/policies.py: existing analysis payment checkout channel logic preserved; Request import added for upload validation"
+}

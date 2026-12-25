@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "phase": "9.8",
+    "api_key_present": true,
+    "siliconflow_key_present": true
+  },
+  "metrics": {
+    "fact_status_accuracy": 0.92,
+    "fact_value_accuracy": 0.8696,
+    "citation_invalid_count": 0,
+    "hallucinated_fact_count": 0,
+    "missing_fact_count": 1,
+    "false_found_count": 0,
+    "core_coverage_recall": 1.0,
+    "core_exclusion_recall": 0.1667
+  },
+  "rows": [
+    {
+      "case_id": "cpic_jindian_rensheng",
+      "policy_id": "1b14a08b-ccbc-416e-9fef-67635de50ce0",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 46.371,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "金典人生重大疾病保险",
+          "pred_value": "金典人生重大疾病保险",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国太平洋人寿保险股份有限公司",
+          "pred_value": "中国太平洋人寿保险股份有限公司",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "终身",
+          "pred_value": "终身",
+          "status_match": true,
+          "value_match": true
+        },
+        "cooling_off_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "15日",
+          "pred_value": "15日",
+          "status_match": true,
+          "value_match": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 0.0,
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 38.43,
+      "prompt_tokens": 8655,
+      "completion_tokens": 4170
+    },
+    {
+      "case_id": "chinalife_zhengbao_hezuo",
+      "policy_id": "6dafd6a4-6efa-4352-9b1a-2178982ad7f1",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 108.022,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "国寿重大疾病保险(政保合作版)(A款)",
+          "pred_value": "国寿重大疾病保险（政保合作版）（A款）",
+          "status_match": true,
+          "value_match": false
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国人寿保险股份有限公司",
+          "pred_value": "中国人寿保险股份有限公司",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "一年",
+          "pred_value": "一年",
+          "status_match": true,
+          "value_match": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 0.0,
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 99.956,
+      "prompt_tokens": 5640,
+      "completion_tokens": 11768
+    },
+    {
+      "case_id": "chinalife_kangning_xiangban",
+      "policy_id": "976ae247-8428-4650-9fee-6ba4eaf91230",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 105.729,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "国寿康宁相伴重大疾病保险",
+          "pred_value": "国寿康宁相伴重大疾病保险",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国人寿保险股份有限公司",
+          "pred_value": "中国人寿保险股份有限公司",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match": true
+        },
+        "cooling_off_period": {
+          "gold_status": "not_found",
+          "pred_status": "unclear",
+          "gold_value": null,
+          "pred_value": null,
+          "status_match": false
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 0.0,
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 97.838,
+      "prompt_tokens": 7977,
+      "completion_tokens": 10742
+    },
+    {
+      "case_id": "nci_dawanqu_chongji",
+      "policy_id": "4b5ba435-789c-4118-9447-d6841b2da1a6",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 107.537,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "粤港澳大湾区深圳专属一年期重大疾病保险",
+          "pred_value": "粤港澳大湾区深圳专属一年期重大疾病保险",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "新华人寿保险股份有限公司",
+          "pred_value": "新华人寿保险股份有限公司",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "critical_illness",
+          "pred_value": "critical_illness",
+          "status_match": true,
+          "value_match": true
+        },
+        "waiting_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "90日",
+          "pred_value": "90日",
+          "status_match": true,
+          "value_match": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 0.0,
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 99.981,
+      "prompt_tokens": 5717,
+      "completion_tokens": 9675
+    },
+    {
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "policy_id": "613fa9b5-4eb1-48dd-af09-eba4343e808e",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 69.451,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "泰康安心有约高端医疗保险",
+          "pred_value": "有约高端医疗保险",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "not_found",
+          "gold_value": "泰康人寿保险股份有限公司",
+          "pred_value": null,
+          "status_match": false
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "medical",
+          "pred_value": "medical",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "一年",
+          "pred_value": "1年，自本合同生效日零时开始",
+          "status_match": true,
+          "value_match": false
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 0.0,
+      "hallucinated_facts": [],
+      "missing_facts": [
+        "insurer"
+      ],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 61.89,
+      "prompt_tokens": 8977,
+      "completion_tokens": 7774
+    },
+    {
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "policy_id": "eab0cb17-7997-4c8b-bd01-5a4ff81acfd5",
+      "generator_error": null,
+      "from_cache": false,
+      "total_latency_s": 99.278,
+      "facts": {
+        "product_name": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "平安恒耀金生年金保险(分红型)",
+          "pred_value": "平安恒耀金生年金保险（分红型）",
+          "status_match": true,
+          "value_match": false
+        },
+        "insurer": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "中国平安人寿保险股份有限公司",
+          "pred_value": "中国平安人寿保险股份有限公司",
+          "status_match": true,
+          "value_match": true
+        },
+        "insurance_type": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "annuity",
+          "pred_value": "annuity",
+          "status_match": true,
+          "value_match": true
+        },
+        "cooling_off_period": {
+          "gold_status": "found",
+          "pred_status": "found",
+          "gold_value": "20日",
+          "pred_value": "20日",
+          "status_match": true,
+          "value_match": true
+        }
+      },
+      "coverage_recall": 1.0,
+      "exclusion_recall": 1.0,
+      "hallucinated_facts": [],
+      "missing_facts": [],
+      "false_found_facts": [],
+      "citation_invalid": false,
+      "deepseek_latency_s": 91.182,
+      "prompt_tokens": 6357,
+      "completion_tokens": 10539
+    }
+  ]
+}

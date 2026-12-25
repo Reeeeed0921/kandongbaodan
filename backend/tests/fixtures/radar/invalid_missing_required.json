@@ -1,0 +1,15 @@
+{
+  "external_id": "mock_invalid_004",
+  "content": "该测试输入刻意缺少必填 title 字段。",
+  "event_type": "consumer_complaint",
+  "published_at": "2026-10-17T10:00:00+08:00",
+  "sources": [
+    {
+      "name": "模拟测试来源",
+      "url": "https://example.com/mock-invalid-004",
+      "source_type": "test",
+      "verification_status": "unverified"
+    }
+  ],
+  "is_test_data": true
+}

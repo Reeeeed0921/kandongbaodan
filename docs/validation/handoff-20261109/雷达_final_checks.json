@@ -1,0 +1,16 @@
+{
+  "served_web_matches_final_build": true,
+  "separate_keys_not_embedded_in_web": true,
+  "backend_healthy": true,
+  "browser_completed_real_pipeline": true,
+  "all_real_quotes_grounded": true,
+  "all_real_articles_analyzed": true,
+  "bounded_real_calls": true,
+  "browser_original_source_reader_verified": true,
+  "browser_cache_reuse_verified": true,
+  "browser_reopen_restore_verified": true,
+  "existing_policy_and_public_event_counts_unchanged": true,
+  "duplicate_click_did_not_create_second_job": true,
+  "same_successful_job_persisted": true,
+  "compatibility_script_preserved": true
+}

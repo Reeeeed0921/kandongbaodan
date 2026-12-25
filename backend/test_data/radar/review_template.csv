@@ -1,0 +1,3 @@
+event_external_id,policy_id,human_label,radar_status,false_positive,false_negative,evidence_error,reviewer_note
+radar_synthetic_claim_001,radar_synthetic_policy_001,related,,,,,
+radar_synthetic_auto_002,radar_synthetic_policy_001,unrelated,,,,,

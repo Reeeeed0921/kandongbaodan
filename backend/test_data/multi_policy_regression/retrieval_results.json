@@ -1,0 +1,753 @@
+[
+  {
+    "qid": "cpic-Q1",
+    "policy": "cpic",
+    "query": "犹豫期是多少天？",
+    "level": "direct",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00003"
+    ],
+    "dense": {
+      "mrr": 0.5,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 2,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00013",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00003",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00075",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00012",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00011",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00069",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00025",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00047",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00015",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00004"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00003",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00000",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00013",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00011",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00001"
+      ]
+    }
+  },
+  {
+    "qid": "cpic-Q2",
+    "policy": "cpic",
+    "query": "这份保险一份要多少钱？",
+    "level": "colloquial",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00003"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00003",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00001",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00011",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00007",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00010",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00014",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00009",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00012",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00004",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00015"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 0.0,
+      "hit@1": 0,
+      "hit@3": 0,
+      "hit@5": 0,
+      "recall@5": 0.0,
+      "first_rank": null,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00011",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00007",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00010",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00012",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00014"
+      ]
+    }
+  },
+  {
+    "qid": "cpic-Q3",
+    "policy": "cpic",
+    "query": "得了特定疾病，除了重疾金之外还能额外赔多少？",
+    "level": "detail",
+    "gold_chunks": 3,
+    "relevant_ids": [
+      "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00005",
+      "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00006",
+      "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00007"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00005",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00006",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00004",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00007",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00062",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00061",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00048",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00049",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00056",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00050"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00005",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00006",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00007",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00004",
+        "327f4cc3-dc94-4190-a3f1-a8633fbee4b1-c00062"
+      ]
+    }
+  },
+  {
+    "qid": "cl9p-Q1",
+    "policy": "chinalife_9p",
+    "query": "这份保险的保险期间是多久？",
+    "level": "direct",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00002",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00001",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00007",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00011",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00010",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00013",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00009",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00006",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00008"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00002",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00012",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00013",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00011"
+      ]
+    }
+  },
+  {
+    "qid": "cl9p-Q2",
+    "policy": "chinalife_9p",
+    "query": "今年到期了，明年还能接着保吗？",
+    "level": "colloquial",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000"
+    ],
+    "dense": {
+      "mrr": 0.25,
+      "hit@1": 0,
+      "hit@3": 0,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 4,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00002",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00001",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00007",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00006",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00009",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00010",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00013",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00011",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00005"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00002",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00006",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00001",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00013"
+      ]
+    }
+  },
+  {
+    "qid": "cl9p-Q3",
+    "policy": "chinalife_9p",
+    "query": "这份保险一共保多少种重大疾病？",
+    "level": "detail",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00001",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00007",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00002",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00009",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00005",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00008",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00006",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00010",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00013"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00000",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00007",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00009",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00005",
+        "b6f7f9fe-ac83-44da-8114-8c20297167a0-c00003"
+      ]
+    }
+  },
+  {
+    "qid": "cl41-Q1",
+    "policy": "chinalife_41p",
+    "query": "这份保险一共保多少种重大疾病？",
+    "level": "direct",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00000"
+    ],
+    "dense": {
+      "mrr": 0.5,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 2,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00000",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00069",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00059",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00031",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00005",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00071",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00048"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 0.3333,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 3,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00049",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00031",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00000",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055"
+      ]
+    }
+  },
+  {
+    "qid": "cl41-Q2",
+    "policy": "chinalife_41p",
+    "query": "确诊重疾之后，保险公司怎么给钱？",
+    "level": "colloquial",
+    "gold_chunks": 6,
+    "relevant_ids": [
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00054",
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055",
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00056",
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00058"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 0.6667,
+      "first_rank": 1,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00054",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00056",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00060",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00058",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00059",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00031",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00069"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 0.6667,
+      "first_rank": 1,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00054",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00069"
+      ]
+    }
+  },
+  {
+    "qid": "cl41-Q3",
+    "policy": "chinalife_41p",
+    "query": "基本保险金额是怎么确定的？",
+    "level": "detail",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00000"
+    ],
+    "dense": {
+      "mrr": 0.0,
+      "hit@1": 0,
+      "hit@3": 0,
+      "hit@5": 0,
+      "recall@5": 0.0,
+      "first_rank": null,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00055",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00054",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00076",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00056",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00075",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00074",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00034",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00071"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00000",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00053",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00056",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00057",
+        "0f1eae65-2c22-4047-8915-19c8b7d1b8b1-c00054"
+      ]
+    }
+  },
+  {
+    "qid": "nci-Q1",
+    "policy": "nci",
+    "query": "这份保险的等待期是多少天？",
+    "level": "direct",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00007",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00019",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00000",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00006",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00017",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00018",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00002",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00005"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00007",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00018",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00006",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003"
+      ]
+    }
+  },
+  {
+    "qid": "nci-Q2",
+    "policy": "nci",
+    "query": "刚买没多久就查出重疾，能赔吗？",
+    "level": "colloquial",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001"
+    ],
+    "dense": {
+      "mrr": 0.3333,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 3,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00002",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00000",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00006",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00017",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00004",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00007",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00018",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00005"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00000",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00017",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00002",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00007"
+      ]
+    }
+  },
+  {
+    "qid": "nci-Q3",
+    "policy": "nci",
+    "query": "哪些情况下保险公司不赔？",
+    "level": "detail",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003",
+      "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00004"
+    ],
+    "dense": {
+      "mrr": 0.5,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 0.5,
+      "first_rank": 2,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00017",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00005",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00002",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00001",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00007",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00000",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00004",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00019",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00020"
+      ]
+    },
+    "hybrid_rerank": {
+      "mrr": 0.3333,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 0.5,
+      "first_rank": 3,
+      "returned_ids": [
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00017",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00016",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00003",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00005",
+        "1236b1c3-54b6-4397-a0f2-4897d34ef248-c00008"
+      ]
+    }
+  },
+  {
+    "qid": "tk-Q1",
+    "policy": "taikang",
+    "query": "这份医疗险的保险期间是多久？",
+    "level": "direct",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00004",
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00005"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00005",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00004",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00000",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00023",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00006",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00021",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00022",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00027",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00032",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00002"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  },
+  {
+    "qid": "tk-Q2",
+    "policy": "taikang",
+    "query": "今年到期了，明年还能续保吗？",
+    "level": "colloquial",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00004",
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00005"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00005",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00004",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00000",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00021",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00019",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00018",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00020",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00042",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00001",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00002"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  },
+  {
+    "qid": "tk-Q3",
+    "policy": "taikang",
+    "query": "什么是预授权？哪些治疗需要先申请预授权？",
+    "level": "detail",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00006",
+      "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00007"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00007",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00006",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00036",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00010",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00030",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00029",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00033",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00028",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00009",
+        "64d23189-ff99-4f8a-9d7e-49723fcecc25-c00022"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  },
+  {
+    "qid": "pa-Q1",
+    "policy": "pingan",
+    "query": "这份年金的犹豫期是多久？",
+    "level": "direct",
+    "gold_chunks": 1,
+    "relevant_ids": [
+      "06111b28-f84c-4a08-a929-68025a547330-c00007"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "06111b28-f84c-4a08-a929-68025a547330-c00007",
+        "06111b28-f84c-4a08-a929-68025a547330-c00001",
+        "06111b28-f84c-4a08-a929-68025a547330-c00005",
+        "06111b28-f84c-4a08-a929-68025a547330-c00000",
+        "06111b28-f84c-4a08-a929-68025a547330-c00011",
+        "06111b28-f84c-4a08-a929-68025a547330-c00003",
+        "06111b28-f84c-4a08-a929-68025a547330-c00010",
+        "06111b28-f84c-4a08-a929-68025a547330-c00002",
+        "06111b28-f84c-4a08-a929-68025a547330-c00008",
+        "06111b28-f84c-4a08-a929-68025a547330-c00006"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  },
+  {
+    "qid": "pa-Q2",
+    "policy": "pingan",
+    "query": "买了之后每年能领到多少钱？",
+    "level": "colloquial",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "06111b28-f84c-4a08-a929-68025a547330-c00001",
+      "06111b28-f84c-4a08-a929-68025a547330-c00002"
+    ],
+    "dense": {
+      "mrr": 1.0,
+      "hit@1": 1,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 1.0,
+      "first_rank": 1,
+      "returned_ids": [
+        "06111b28-f84c-4a08-a929-68025a547330-c00002",
+        "06111b28-f84c-4a08-a929-68025a547330-c00000",
+        "06111b28-f84c-4a08-a929-68025a547330-c00008",
+        "06111b28-f84c-4a08-a929-68025a547330-c00003",
+        "06111b28-f84c-4a08-a929-68025a547330-c00001",
+        "06111b28-f84c-4a08-a929-68025a547330-c00006",
+        "06111b28-f84c-4a08-a929-68025a547330-c00005",
+        "06111b28-f84c-4a08-a929-68025a547330-c00011",
+        "06111b28-f84c-4a08-a929-68025a547330-c00007",
+        "06111b28-f84c-4a08-a929-68025a547330-c00010"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  },
+  {
+    "qid": "pa-Q3",
+    "policy": "pingan",
+    "query": "特别生存保险金是多少？什么时候能领？",
+    "level": "detail",
+    "gold_chunks": 2,
+    "relevant_ids": [
+      "06111b28-f84c-4a08-a929-68025a547330-c00001",
+      "06111b28-f84c-4a08-a929-68025a547330-c00002"
+    ],
+    "dense": {
+      "mrr": 0.3333,
+      "hit@1": 0,
+      "hit@3": 1,
+      "hit@5": 1,
+      "recall@5": 0.5,
+      "first_rank": 3,
+      "returned_ids": [
+        "06111b28-f84c-4a08-a929-68025a547330-c00006",
+        "06111b28-f84c-4a08-a929-68025a547330-c00000",
+        "06111b28-f84c-4a08-a929-68025a547330-c00002",
+        "06111b28-f84c-4a08-a929-68025a547330-c00005",
+        "06111b28-f84c-4a08-a929-68025a547330-c00010",
+        "06111b28-f84c-4a08-a929-68025a547330-c00001",
+        "06111b28-f84c-4a08-a929-68025a547330-c00009",
+        "06111b28-f84c-4a08-a929-68025a547330-c00007",
+        "06111b28-f84c-4a08-a929-68025a547330-c00003",
+        "06111b28-f84c-4a08-a929-68025a547330-c00008"
+      ]
+    },
+    "hybrid_rerank": {
+      "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=180)"
+    }
+  }
+]

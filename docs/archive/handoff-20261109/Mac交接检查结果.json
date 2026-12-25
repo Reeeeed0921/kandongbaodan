@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-09",
+  "minimum_macos": "12",
+  "native_mac_execution_verified": false,
+  "windows_runtime_included": false,
+  "architectures": {
+    "arm64": {
+      "native_dependencies": 145,
+      "hashes_verified": true,
+      "macos_dependency_closure_verified": true,
+      "python_macho_architecture_verified": true,
+      "ensurepip_included": true
+    },
+    "x86_64": {
+      "native_dependencies": 145,
+      "hashes_verified": true,
+      "macos_dependency_closure_verified": true,
+      "python_macho_architecture_verified": true,
+      "ensurepip_included": true
+    }
+  },
+  "core_source": {
+    "frontend_lib": {
+      "files": 61,
+      "different": 0
+    },
+    "frontend_test": {
+      "files": 30,
+      "different": 0
+    },
+    "backend_app": {
+      "files": 88,
+      "different": 0
+    },
+    "backend_tests": {
+      "files": 55,
+      "different": 0
+    }
+  },
+  "native_runtime_library_resolution_prepared": true,
+  "native_library_resolution_method": "Bundled GCC runtime and DYLD_LIBRARY_PATH; no system directories changed.",
+  "python311_syntax_verified": true,
+  "shell_syntax_verified": true,
+  "runtime_and_ocr_models_match_previous_audited_mac_base": true,
+  "authorized_team_credentials": 3,
+  "credentials_only_in_backend_env": true,
+  "local_test_login_build_enabled": true,
+  "private_user_data_included": false,
+  "frontend_web_sha256": "5ef695bdbb66d45f6f3eda60445b77f0f1e8c34e2312507c508abf8ceadea9b0",
+  "preparation_checks_passed": true
+}

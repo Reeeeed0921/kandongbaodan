@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-16",
+  "feature": "radar_by_policy",
+  "backend": {
+    "passed": 78,
+    "tests": [
+      "test_radar_policy_views.py",
+      "test_radar_api.py",
+      "test_radar_local_preview.py",
+      "test_membership_api.py",
+      "test_membership_audit.py",
+      "test_radar_discovery_jobs.py"
+    ]
+  },
+  "frontend": {
+    "passed": 165,
+    "skipped": 1,
+    "skipped_reason": "external summary fixture unavailable",
+    "new_policy_page_tests": 8,
+    "targeted_analysis": "No issues found",
+    "web_release_build": "passed",
+    "deployed_files_hash_verified": 45,
+    "dependency_files_preserved": true
+  },
+  "live": {
+    "owned_inventory": 5,
+    "policy_cards": 5,
+    "zero_event_cards": 5,
+    "synthetic_policy_cached_detail": true,
+    "missing_policy_status": 404,
+    "browser_list_and_detail_verified": true,
+    "model_generation_requested": false,
+    "search_started": false,
+    "payment_submitted": false,
+    "fake_policy_events_created": false
+  },
+  "related_events_only_refinement": {
+    "scope": "frontend display only",
+    "full_frontend_passed": 165,
+    "full_frontend_skipped": 1,
+    "targeted_analysis": "No issues found",
+    "backend_and_dependency_files_changed": false,
+    "complete_report_hidden_even_when_response_contains_summary": true,
+    "related_clause_document_remains_policy_scoped": true,
+    "session_isolation_preserved": true,
+    "live_release_artifact": ".local/radar-events-only-web-build.json",
+    "web_release_files_hash_verified": 45,
+    "browser_list_and_detail_verified": true
+  }
+}

@@ -1,0 +1,567 @@
+[
+  {
+    "id": "Q01",
+    "query": "犹豫期是多少天？",
+    "intent": "cooling_off_period",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "5.1 犹豫期",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "20 日的犹豫期",
+          "退还您所支付的全部保险费"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00010",
+      "pingan_1810-c00011"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q02",
+    "query": "买完保险以后多久之内可以反悔？",
+    "intent": "cooling_off_period",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "5.1 犹豫期",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "20 日的犹豫期"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00010"
+    ],
+    "notes": "Q01 的同义改写，ground truth 与 Q01 相同。"
+  },
+  {
+    "id": "Q03",
+    "query": "我刚买完觉得不合适，现在退会扣钱吗？",
+    "intent": "cooling_off_refund",
+    "difficulty": "colloquial",
+    "gold_evidence": [
+      {
+        "section": "5.1 犹豫期",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "犹豫期",
+          "解除本合同",
+          "退还您所支付的全部保险费"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00010",
+      "pingan_1810-c00011"
+    ],
+    "notes": "原始建议 anchor '退还全部保险费' 在真实 PDF 中不是连续子串，已改为真实存在的 '退还您所支付的全部保险费'。"
+  },
+  {
+    "id": "Q04",
+    "query": "宽限期是多少天？",
+    "intent": "premium_grace_period",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "3.2 宽限期",
+        "pages": [
+          6
+        ],
+        "anchors": [
+          "60 日为宽限期"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00008"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q05",
+    "query": "保费到期忘记交，还能晚点补吗？",
+    "intent": "premium_grace_period",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "3.2 宽限期",
+        "pages": [
+          6
+        ],
+        "anchors": [
+          "到期未支付保险费",
+          "60 日为宽限期"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00008"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q06",
+    "query": "这个月保费没交，保险是不是马上就没用了？",
+    "intent": "premium_grace_period",
+    "difficulty": "colloquial",
+    "gold_evidence": [
+      {
+        "section": "3.2 宽限期",
+        "pages": [
+          6
+        ],
+        "anchors": [
+          "宽限期内发生的保险事故，我们仍会承担保险责任",
+          "效力中止"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00008",
+      "pingan_1810-c00009"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q07",
+    "query": "疾病等待期多久？",
+    "intent": "waiting_period",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "1.1.2 等待期",
+        "pages": [
+          2
+        ],
+        "anchors": [
+          "90 日",
+          "重大疾病等待期"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00002"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q08",
+    "query": "刚买保险两个月就查出重大疾病怎么办？",
+    "intent": "critical_illness_waiting_period",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "1.1.2 等待期",
+        "pages": [
+          2
+        ],
+        "anchors": [
+          "90 日内",
+          "不承担重疾豁免保险费的责任",
+          "退还您所支付的本合同的保险费",
+          "本合同终止"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00001",
+      "pingan_1810-c00002"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q09",
+    "query": "意外导致的情况也要等90天吗？",
+    "intent": "accident_waiting_period_exception",
+    "difficulty": "hard",
+    "gold_evidence": [
+      {
+        "section": "1.1.2 等待期",
+        "pages": [
+          2
+        ],
+        "anchors": [
+          "因意外伤害",
+          "无等待期"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00002"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q10",
+    "query": "哪些情况属于责任免除？",
+    "intent": "exclusions",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "2.1 责任免除",
+        "pages": [
+          4,
+          5
+        ],
+        "anchors": [
+          "责任免除"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00005",
+      "pingan_1810-c00006",
+      "pingan_1810-c00007"
+    ],
+    "notes": "责任免除正文跨 page 4-5；'我们不承担' 在全文高频出现，故仅用 '责任免除' 作为稳健 anchor。"
+  },
+  {
+    "id": "Q11",
+    "query": "被保险人酒驾出了事还能赔吗？",
+    "intent": "exclusion_drunk_driving",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "2.1 责任免除",
+        "pages": [
+          5
+        ],
+        "anchors": [
+          "酒后驾驶"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00006",
+      "pingan_1810-c00007"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q12",
+    "query": "哪些情况下保险公司可以不承担责任？",
+    "intent": "exclusions",
+    "difficulty": "colloquial",
+    "gold_evidence": [
+      {
+        "section": "2.1 责任免除",
+        "pages": [
+          4,
+          5
+        ],
+        "anchors": [
+          "责任免除"
+        ]
+      },
+      {
+        "section": "2.2 其他免责条款",
+        "pages": [
+          5
+        ],
+        "anchors": [
+          "其他免责条款"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00005",
+      "pingan_1810-c00006",
+      "pingan_1810-c00007"
+    ],
+    "notes": "multi-evidence：责任免除 + 其他免责条款，正文在 page 4-5。"
+  },
+  {
+    "id": "Q13",
+    "query": "犹豫期后退保退什么钱？",
+    "intent": "surrender_cash_value",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "5.2 您解除合同的手续及风险",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "现金价值"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00011"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q14",
+    "query": "我交了几年不想继续了，大概按什么退？",
+    "intent": "surrender_cash_value",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "5.2 您解除合同的手续及风险",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "现金价值"
+        ]
+      },
+      {
+        "section": "6.1 现金价值",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "保险单所具有的价值",
+          "根据精算原理计算"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00011"
+    ],
+    "notes": "multi-evidence：解除合同手续 + 现金价值定义，均在 page 7。"
+  },
+  {
+    "id": "Q15",
+    "query": "退保是不是把以前交的钱全退给我？",
+    "intent": "cash_value_definition",
+    "difficulty": "colloquial",
+    "gold_evidence": [
+      {
+        "section": "6.1 现金价值",
+        "pages": [
+          7
+        ],
+        "anchors": [
+          "保险单所具有的价值",
+          "根据精算原理计算",
+          "退还的那部分金额"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00011"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q16",
+    "query": "这个附加险提供哪些豁免保障？",
+    "intent": "premium_waiver_coverage",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "1.1 保险责任",
+        "pages": [
+          2
+        ],
+        "anchors": [
+          "身故豁免保险费",
+          "全残豁免保险费",
+          "重疾豁免保险费"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00001",
+      "pingan_1810-c00002"
+    ],
+    "notes": "豁免责任明细实际落在 page 2（page 1 为目录、page 4 仅为责任免除中提及）。"
+  },
+  {
+    "id": "Q17",
+    "query": "被保险人得了重疾以后，后面的保费还需要交吗？",
+    "intent": "critical_illness_premium_waiver",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "1.1.4 重疾豁免保险费",
+        "pages": [
+          2
+        ],
+        "anchors": [
+          "免予收取",
+          "剩余各期应交保险费"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00001",
+      "pingan_1810-c00002"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q18",
+    "query": "申请豁免保费我要准备什么材料？",
+    "intent": "premium_waiver_application",
+    "difficulty": "colloquial",
+    "gold_evidence": [
+      {
+        "section": "4.1 豁免保险费申请",
+        "pages": [
+          6
+        ],
+        "anchors": [
+          "豁免保险费申请",
+          "有效身份证件"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00009",
+      "pingan_1810-c00010"
+    ],
+    "notes": "通用词 '保险合同/身故/全残/重疾' 全文高频，仅保留节标题 '豁免保险费申请' 与 '有效身份证件' 作为稳健 anchor。"
+  },
+  {
+    "id": "Q19",
+    "query": "甲状腺癌都属于重疾保障吗？",
+    "intent": "thyroid_cancer_coverage",
+    "difficulty": "hard",
+    "gold_evidence": [
+      {
+        "section": "7. 重大疾病释义 恶性肿瘤——重度",
+        "pages": [
+          8
+        ],
+        "anchors": [
+          "Ⅰ期或更轻分期的甲状腺癌",
+          "不属于“恶性肿瘤——重度”"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00012"
+    ],
+    "notes": "定义实际在 page 8（page 3 的 '恶性肿瘤——重度' 为目录/释义索引）。"
+  },
+  {
+    "id": "Q20",
+    "query": "得了严重慢性肾衰竭需要达到什么条件？",
+    "intent": "chronic_kidney_failure_definition",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "54 严重慢性肾衰竭",
+        "pages": [
+          17
+        ],
+        "anchors": [
+          "慢性肾脏病 5 期",
+          "至少 90 天",
+          "规律性透析"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00028"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q21",
+    "query": "阿尔茨海默病什么程度才算合同里的重大疾病？",
+    "intent": "alzheimers_definition",
+    "difficulty": "hard",
+    "gold_evidence": [
+      {
+        "section": "30 严重阿尔茨海默病",
+        "pages": [
+          13
+        ],
+        "anchors": [
+          "严重阿尔茨海默病",
+          "自主生活能力完全丧失"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00021",
+      "pingan_1810-c00022",
+      "pingan_1810-c00023"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q22",
+    "query": "这个保险多大年龄可以买？",
+    "intent": "eligible_age",
+    "difficulty": "direct",
+    "gold_evidence": [
+      {
+        "section": "8.3 投保范围",
+        "pages": [
+          27
+        ],
+        "anchors": [
+          "16 周岁",
+          "60 周岁"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00045"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q23",
+    "query": "主险没了，这个附加险还能继续吗？",
+    "intent": "termination_with_main_policy",
+    "difficulty": "paraphrase",
+    "gold_evidence": [
+      {
+        "section": "8.8 合同终止",
+        "pages": [
+          27
+        ],
+        "anchors": [
+          "主险合同效力终止",
+          "本合同终止"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00046"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "Q24",
+    "query": "合同停效两年一直没恢复会怎么样？",
+    "intent": "lapse_two_years",
+    "difficulty": "multi_evidence",
+    "gold_evidence": [
+      {
+        "section": "3.3 效力中止与恢复",
+        "pages": [
+          6
+        ],
+        "anchors": [
+          "效力中止",
+          "满 2 年",
+          "有权解除合同",
+          "现金价值"
+        ]
+      }
+    ],
+    "expected_chunk_ids": [
+      "pingan_1810-c00008",
+      "pingan_1810-c00009"
+    ],
+    "notes": "multi_evidence：效力中止、复效失败满 2 年解除、退还现金价值，均在 page 6。"
+  }
+]

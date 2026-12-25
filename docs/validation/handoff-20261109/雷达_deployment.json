@@ -1,0 +1,25 @@
+{
+  "files": {
+    "backend": [
+      "app/api/radar.py",
+      "app/services/radar_discovery_jobs.py",
+      "tests/test_radar_discovery_jobs.py",
+      "docs/radar_discovery_in_app_20261109.md"
+    ],
+    "frontend": [
+      "lib/pages/radar_page.dart",
+      "lib/pages/radar_discovery_page.dart",
+      "lib/services/radar_api.dart",
+      "lib/models/radar_models.dart",
+      "test/radar_discovery_test.dart"
+    ]
+  },
+  "all_sources_match": true,
+  "web_sha256": "fa59e78661bb91876f00bdd9803cc07c727131ba8f92b7fd5e6f765e76198e39",
+  "initial_database_counts": {
+    "policy_owners": 18,
+    "radar_events": 0
+  },
+  "compatibility_script_changed": false,
+  "url": "http://127.0.0.1:8080/?v=radar-search-fetch-20261109"
+}

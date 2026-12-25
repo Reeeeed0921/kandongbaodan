@@ -1,0 +1,4351 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "看懂保单 API",
+    "description": "看懂保单 Web 与移动端后端服务",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/v1/policies/upload": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Upload Policy",
+        "description": "上传一份 PDF 保单，落盘后返回基础信息。",
+        "operationId": "upload_policy_api_v1_policies_upload_post",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_policy_api_v1_policies_upload_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyUploadResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "List Policies",
+        "description": "Return only this user's policies; unowned legacy files stay hidden.",
+        "operationId": "list_policies_api_v1_policies_get",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response List Policies Api V1 Policies Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/upload-batch": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Upload Policy Batch",
+        "operationId": "upload_policy_batch_api_v1_policies_upload_batch_post",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_upload_policy_batch_api_v1_policies_upload_batch_post"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyBatchUploadResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/insured-person": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Insured Person",
+        "operationId": "get_insured_person_api_v1_policies__policy_id__insured_person_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Get Insured Person Api V1 Policies  Policy Id  Insured Person Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Update Insured Person",
+        "operationId": "update_insured_person_api_v1_policies__policy_id__insured_person_patch",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InsuredPersonInfo"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Update Insured Person Api V1 Policies  Policy Id  Insured Person Patch"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/parse": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Parse Policy",
+        "description": "解析 PDF 原生文本层并写出 parsed.json。\n\n本阶段只做原生文本解析，扫描件同样返回成功，仅以 needs_ocr 标记。",
+        "operationId": "parse_policy_api_v1_policies__policy_id__parse_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyParseResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/chunk": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Chunk Policy",
+        "description": "对已解析的保单执行确定性分块，写出 chunks.json。\n\n前置条件：该保单已有 parsed.json（先调用 /parse）。\nparsed.json 只读；分块结果落在同目录的 chunks.json。",
+        "operationId": "chunk_policy_api_v1_policies__policy_id__chunk_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyChunkResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/status": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Ingestion Status",
+        "description": "Phase 10A：查询 ingestion 生命周期状态（Flutter 轮询用）。\n\n返回概念：\n    {\"policy_id\", \"status\": \"processing|ready|failed|uploaded\",\n     \"stage\": \"parse|chunk|index|ready|null\", \"error\": null}",
+        "operationId": "get_ingestion_status_api_v1_policies__policy_id__status_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Get Ingestion Status Api V1 Policies  Policy Id  Status Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/document": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy Document",
+        "operationId": "get_policy_document_api_v1_policies__policy_id__document_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/document-text": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy Document Text",
+        "operationId": "get_policy_document_text_api_v1_policies__policy_id__document_text_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Get Policy Document Text Api V1 Policies  Policy Id  Document Text Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/document-pages/{page_number}/image": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy Page Image",
+        "operationId": "get_policy_page_image_api_v1_policies__policy_id__document_pages__page_number__image_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "page_number",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Page Number"
+            }
+          },
+          {
+            "name": "focus_visual",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "default": false,
+              "title": "Focus Visual"
+            }
+          },
+          {
+            "name": "table_index",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Table Index"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/retry": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Retry Policy Ingestion",
+        "operationId": "retry_policy_ingestion_api_v1_policies__policy_id__retry_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Retry Policy Ingestion Api V1 Policies  Policy Id  Retry Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}": {
+      "delete": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Delete Policy",
+        "description": "Phase 10A：彻底删除一份保单（用户删除权）。\n\n删除：原始 PDF、parsed 数据、chunks、Milvus 向量、状态 metadata。\n幂等：不存在的保单返回 404；已删除的再次删除返回 404。",
+        "operationId": "delete_policy_api_v1_policies__policy_id__delete",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Delete Policy Api V1 Policies  Policy Id  Delete"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy",
+        "description": "查询保单状态。\n\n以磁盘上的文件作为依据（本阶段不接数据库）：\n    有 original.pdf、无 parsed.json        → uploaded\n    有 parsed.json 且 needs_ocr=false      → parsed\n    有 parsed.json 且 needs_ocr=true       → needs_ocr",
+        "operationId": "get_policy_api_v1_policies__policy_id__get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyStatusResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/index": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Index Policy",
+        "description": "将已分块保单写入向量库（chunks.json → embedding → Milvus）。\n\n前置条件：该保单已有 chunks.json（先调用 /chunk）。\n索引成功返回 status=indexed；失败返回正确 HTTP 错误，保持 chunked 状态，\n不伪装成功。",
+        "operationId": "index_policy_api_v1_policies__policy_id__index_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyIndexResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/search": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Search Policy",
+        "description": "在指定保单范围内检索 Top-K 相关 chunk。\n\n检索恒带 policy_id 过滤（数据隔离）。不提供 /ask、/chat、/rag（LLM 阶段未开始）。\n\nmode 路由：\n    dense / sparse / hybrid → HybridRetriever（不重排）\n    hybrid_rerank           → Hybrid TopN 候选 → Reranker → Final TopK",
+        "operationId": "search_policy_api_v1_policies__policy_id__search_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SearchRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/PolicySearchResponse"
+                    },
+                    {
+                      "$ref": "#/components/schemas/PolicyRerankResponse"
+                    }
+                  ],
+                  "title": "Response Search Policy Api V1 Policies  Policy Id  Search Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/history": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy History",
+        "description": "Newest completed exchanges first. Reading does not regenerate answers.",
+        "operationId": "get_policy_history_api_v1_policies__policy_id__history_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 50,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "before_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Before Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyHistoryPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/ask": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Ask Policy",
+        "description": "统一产品问答接口（Phase 8C 端到端 RAG）。\n\n前端只需提供 policy_id（路径）+ query（请求体）。后端内部完整执行：\n    hybrid 检索 → Reranker TopK → EvidencePack → AnswerGenerator(DeepSeek)\n不臆造合同事实；无证据时返回 insufficient_evidence=true（不调用 LLM）。\n真实 LLM 调用需要临时环境变量 DEEPSEEK_API_KEY，否则 provider 会 fail-fast。",
+        "operationId": "ask_policy_api_v1_policies__policy_id__ask_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AskRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicyAskResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/verify-claim": {
+      "post": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Verify Claim",
+        "description": "Phase 9.7：核查一条销售说法是否被合同支持。\n\n薄 route：只做校验（policy 存在 / ready / claim 合法性）与错误映射，\n检索、LLM、verdict 逻辑全部在 ClaimVerificationPipeline 内。",
+        "operationId": "verify_claim_api_v1_policies__policy_id__verify_claim_post",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClaimVerificationRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClaimVerificationResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/policies/{policy_id}/summary": {
+      "get": {
+        "tags": [
+          "policies"
+        ],
+        "summary": "Get Policy Summary",
+        "description": "Phase 9.8：保单体检（结构化 summary，带 citation，允许 not_found）。\n\n语义与 /ask、/verify-claim 一致：不存在→404，未 ready→409，ready→200。\n首次生成并缓存，之后直接返回缓存（schema 不兼容时重新生成）。",
+        "operationId": "get_policy_summary_api_v1_policies__policy_id__summary_get",
+        "parameters": [
+          {
+            "name": "policy_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Policy Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PolicySummaryResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/sms/request": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Request Sms Code",
+        "operationId": "request_sms_code_api_v1_auth_sms_request_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PhoneRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Request Sms Code Api V1 Auth Sms Request Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/sms/verify": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Verify Sms Code",
+        "operationId": "verify_sms_code_api_v1_auth_sms_verify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/me": {
+      "get": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Auth Me",
+        "operationId": "auth_me_api_v1_auth_me_get",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/logout": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Auth Logout",
+        "operationId": "auth_logout_api_v1_auth_logout_post",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "title": "Response Auth Logout Api V1 Auth Logout Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/auth/mock-login": {
+      "post": {
+        "tags": [
+          "auth"
+        ],
+        "summary": "Mock Login",
+        "operationId": "mock_login_api_v1_auth_mock_login_post",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SessionResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/discovery": {
+      "post": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Start Discovery",
+        "operationId": "start_discovery_api_v1_radar_discovery_post",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DiscoveryRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/discovery/latest": {
+      "get": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Latest Discovery",
+        "operationId": "latest_discovery_api_v1_radar_discovery_latest_get",
+        "parameters": [
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "regulation",
+              "title": "Category"
+            }
+          },
+          {
+            "name": "lookback_days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "default": 90,
+              "title": "Lookback Days"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/discovery/{job_id}": {
+      "get": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Read Discovery",
+        "operationId": "read_discovery_api_v1_radar_discovery__job_id__get",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "title": "Job Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/overview": {
+      "get": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Radar Overview",
+        "operationId": "radar_overview_api_v1_radar_overview_get",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RadarOverviewResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/feed": {
+      "get": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Radar Feed",
+        "operationId": "radar_feed_api_v1_radar_feed_get",
+        "parameters": [
+          {
+            "name": "tab",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "mine",
+                "industry"
+              ],
+              "type": "string",
+              "default": "mine",
+              "title": "Tab"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 512
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "name": "event_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "$ref": "#/components/schemas/RadarEventType"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Event Type"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RadarFeedPageResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/events/{event_id}": {
+      "get": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Radar Event Detail",
+        "operationId": "radar_event_detail_api_v1_radar_events__event_id__get",
+        "parameters": [
+          {
+            "name": "event_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "title": "Event Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RadarEventDetailResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/radar/events/{event_id}/user-state": {
+      "patch": {
+        "tags": [
+          "radar"
+        ],
+        "summary": "Radar Patch User State",
+        "operationId": "radar_patch_user_state_api_v1_radar_events__event_id__user_state_patch",
+        "parameters": [
+          {
+            "name": "event_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "title": "Event Id"
+            }
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Authorization"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RadarUserStatePatch"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RadarUserStateResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/health": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "summary": "Api Health",
+        "description": "占位接口，用于验证 /api/v1 路由挂载是否正常。",
+        "operationId": "api_health_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Api Health Api V1 Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "summary": "Root",
+        "description": "服务根路径，用于快速确认后端是否运行。",
+        "operationId": "root__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Root  Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "summary": "Health",
+        "description": "健康检查接口。",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AskHistoryRecord": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "kind": {
+            "type": "string",
+            "const": "ask",
+            "title": "Kind",
+            "default": "ask"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "response": {
+            "$ref": "#/components/schemas/PolicyAskResponse"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "question",
+          "created_at",
+          "response"
+        ],
+        "title": "AskHistoryRecord"
+      },
+      "AskRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "用户自然语言问题"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "AskRequest",
+        "description": "/ask 请求体：前端只需提供自然语言问题。\n\n注意：前端不提供 chunks / evidence / scores / model / prompt——\n这些全部由后端 RAGPipeline 内部生成（检索 → 重排 → 证据 → 生成）。"
+      },
+      "AttentionItem": {
+        "properties": {
+          "type": {
+            "$ref": "#/components/schemas/AttentionType"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          },
+          "citation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citation Ids"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "type",
+          "title",
+          "explanation"
+        ],
+        "title": "AttentionItem",
+        "description": "需特别注意的合同事实条目。"
+      },
+      "AttentionType": {
+        "type": "string",
+        "enum": [
+          "payment",
+          "coverage_limit",
+          "waiting_period",
+          "exclusion",
+          "surrender",
+          "renewal",
+          "claim_condition",
+          "other"
+        ],
+        "title": "AttentionType",
+        "description": "体检「需特别注意的合同事实」类型（不是风险评分/购买建议）。"
+      },
+      "BasicInfo": {
+        "properties": {
+          "product_name": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "insurer": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "insurance_type": {
+            "$ref": "#/components/schemas/SummaryFact"
+          }
+        },
+        "type": "object",
+        "required": [
+          "product_name",
+          "insurer",
+          "insurance_type"
+        ],
+        "title": "BasicInfo"
+      },
+      "Body_upload_policy_api_v1_policies_upload_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "contentMediaType": "application/octet-stream",
+            "title": "File",
+            "description": "待上传的 PDF 保单文件"
+          },
+          "insured_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Insured Name"
+          },
+          "insured_relationship": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Insured Relationship"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_upload_policy_api_v1_policies_upload_post"
+      },
+      "Body_upload_policy_batch_api_v1_policies_upload_batch_post": {
+        "properties": {
+          "files": {
+            "items": {
+              "type": "string",
+              "contentMediaType": "application/octet-stream"
+            },
+            "type": "array",
+            "title": "Files",
+            "description": "同一份保单的有序 PDF/图片附件"
+          },
+          "insured_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Insured Name"
+          },
+          "insured_relationship": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Insured Relationship"
+          }
+        },
+        "type": "object",
+        "required": [
+          "files"
+        ],
+        "title": "Body_upload_policy_batch_api_v1_policies_upload_batch_post"
+      },
+      "ClaimHistoryRecord": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "kind": {
+            "type": "string",
+            "const": "verify_claim",
+            "title": "Kind",
+            "default": "verify_claim"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "response": {
+            "$ref": "#/components/schemas/ClaimVerificationResponse"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "question",
+          "created_at",
+          "response"
+        ],
+        "title": "ClaimHistoryRecord"
+      },
+      "ClaimVerificationRequest": {
+        "properties": {
+          "claim": {
+            "type": "string",
+            "title": "Claim",
+            "description": "待核查的销售说法"
+          }
+        },
+        "type": "object",
+        "required": [
+          "claim"
+        ],
+        "title": "ClaimVerificationRequest",
+        "description": "/verify-claim 请求体。"
+      },
+      "ClaimVerificationResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "claim": {
+            "type": "string",
+            "title": "Claim"
+          },
+          "claim_type": {
+            "type": "string",
+            "title": "Claim Type"
+          },
+          "verdict": {
+            "type": "string",
+            "title": "Verdict"
+          },
+          "reason_codes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reason Codes"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "citation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citation Ids"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/DisplayClaimCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "claim",
+          "claim_type",
+          "verdict",
+          "explanation"
+        ],
+        "title": "ClaimVerificationResponse",
+        "description": "API 响应（与 result 同构，便于前端直接消费）。"
+      },
+      "CoveragePeriods": {
+        "properties": {
+          "insurance_period": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "waiting_period": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "grace_period": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "cooling_off_period": {
+            "$ref": "#/components/schemas/SummaryFact"
+          }
+        },
+        "type": "object",
+        "required": [
+          "insurance_period",
+          "waiting_period",
+          "grace_period",
+          "cooling_off_period"
+        ],
+        "title": "CoveragePeriods"
+      },
+      "DiscoveryRequest": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "regulation",
+              "claim_dispute",
+              "company_notice",
+              "court_case",
+              "consumer_complaint",
+              "media_report"
+            ],
+            "title": "Category",
+            "default": "regulation"
+          },
+          "lookback_days": {
+            "type": "integer",
+            "enum": [
+              7,
+              30,
+              90
+            ],
+            "title": "Lookback Days",
+            "default": 90
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DiscoveryRequest"
+      },
+      "DisplayAnswerCitation": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "default": ""
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt",
+            "default": ""
+          },
+          "source_status": {
+            "type": "string",
+            "title": "Source Status",
+            "default": "unavailable"
+          },
+          "source_passages": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Passages"
+          },
+          "source_context": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Context"
+          },
+          "source_note": {
+            "type": "string",
+            "title": "Source Note",
+            "default": ""
+          },
+          "evidence_id": {
+            "type": "string",
+            "title": "Evidence Id",
+            "description": "引用的证据 ID（须对应 EvidencePack 中的 E*）"
+          },
+          "page_start": {
+            "type": "integer",
+            "title": "Page Start",
+            "description": "引用页码起点（来自 EvidenceItem）",
+            "default": 0
+          },
+          "page_end": {
+            "type": "integer",
+            "title": "Page End",
+            "description": "引用页码终点（来自 EvidenceItem）",
+            "default": 0
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id",
+            "description": "命中的分块 ID（来自 EvidenceItem，provenance）",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "evidence_id"
+        ],
+        "title": "DisplayAnswerCitation",
+        "description": "API display fields; internal generation/provenance remains unchanged."
+      },
+      "DisplayClaimCitation": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt",
+            "default": ""
+          },
+          "source_status": {
+            "type": "string",
+            "title": "Source Status",
+            "default": "unavailable"
+          },
+          "source_passages": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Passages"
+          },
+          "source_context": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Context"
+          },
+          "source_note": {
+            "type": "string",
+            "title": "Source Note",
+            "default": ""
+          },
+          "evidence_id": {
+            "type": "string",
+            "title": "Evidence Id"
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "page_start": {
+            "type": "integer",
+            "title": "Page Start"
+          },
+          "page_end": {
+            "type": "integer",
+            "title": "Page End"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text",
+          "evidence_id",
+          "chunk_id",
+          "page_start",
+          "page_end"
+        ],
+        "title": "DisplayClaimCitation",
+        "description": "API display fields, separate from the internal verification result."
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "InsuredPersonInfo": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 50,
+            "minLength": 1,
+            "title": "Name"
+          },
+          "relationship": {
+            "type": "string",
+            "maxLength": 20,
+            "minLength": 1,
+            "title": "Relationship"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "relationship"
+        ],
+        "title": "InsuredPersonInfo",
+        "description": "User-supplied filing label; never treated as contract/model evidence."
+      },
+      "Payment": {
+        "properties": {
+          "premium": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "payment_period": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "payment_frequency": {
+            "$ref": "#/components/schemas/SummaryFact"
+          }
+        },
+        "type": "object",
+        "required": [
+          "premium",
+          "payment_period",
+          "payment_frequency"
+        ],
+        "title": "Payment"
+      },
+      "PhoneRequest": {
+        "properties": {
+          "phone": {
+            "type": "string",
+            "title": "Phone"
+          }
+        },
+        "type": "object",
+        "required": [
+          "phone"
+        ],
+        "title": "PhoneRequest"
+      },
+      "PolicyAskResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          },
+          "insufficient_evidence": {
+            "type": "boolean",
+            "title": "Insufficient Evidence",
+            "description": "证据不足、无法给出确定回答时为 True"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/DisplayAnswerCitation"
+            },
+            "type": "array",
+            "title": "Citations",
+            "description": "引用列表；每条含 evidence_id / page_start / page_end / chunk_id（均来自 EvidencePack，后端程序映射）"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "query",
+          "answer",
+          "insufficient_evidence",
+          "citations"
+        ],
+        "title": "PolicyAskResponse",
+        "description": "/ask 响应：带引用的合同回答 + 引用溯源。"
+      },
+      "PolicyBatchUploadResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "系统生成的唯一保单 ID（UUID4）"
+          },
+          "original_filename": {
+            "type": "string",
+            "title": "Original Filename",
+            "description": "用户上传时的原始文件名"
+          },
+          "content_type": {
+            "type": "string",
+            "title": "Content Type",
+            "description": "上传时的 Content-Type"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "title": "Size Bytes",
+            "description": "文件字节数"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态",
+            "default": "uploaded"
+          },
+          "insured_person": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/InsuredPersonInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "attachment_count": {
+            "type": "integer",
+            "maximum": 9.0,
+            "minimum": 1.0,
+            "title": "Attachment Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "original_filename",
+          "content_type",
+          "size_bytes",
+          "attachment_count"
+        ],
+        "title": "PolicyBatchUploadResponse",
+        "description": "Multiple ordered attachments merged into one policy PDF."
+      },
+      "PolicyChunkResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态",
+            "default": "chunked"
+          },
+          "chunk_count": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Chunk Count",
+            "description": "分块数量"
+          },
+          "chunk_size": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Chunk Size",
+            "description": "本次使用的 chunk_size"
+          },
+          "chunk_overlap": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Chunk Overlap",
+            "description": "本次使用的 chunk_overlap"
+          },
+          "total_characters": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total Characters",
+            "description": "所有 chunk 的字符数合计（含 overlap 重复部分）"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "chunk_count",
+          "chunk_size",
+          "chunk_overlap",
+          "total_characters"
+        ],
+        "title": "PolicyChunkResponse",
+        "description": "分块完成后的返回结构。\n\n分块只依赖 parsed.json（只读），因此本接口不会改变解析结果。"
+      },
+      "PolicyHistoryPage": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "items": {
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/AskHistoryRecord"
+                },
+                {
+                  "$ref": "#/components/schemas/ClaimHistoryRecord"
+                }
+              ],
+              "discriminator": {
+                "propertyName": "kind",
+                "mapping": {
+                  "ask": "#/components/schemas/AskHistoryRecord",
+                  "verify_claim": "#/components/schemas/ClaimHistoryRecord"
+                }
+              }
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_before_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Before Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "items"
+        ],
+        "title": "PolicyHistoryPage"
+      },
+      "PolicyIndexResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID"
+          },
+          "indexed_chunks": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Indexed Chunks",
+            "description": "成功写入向量库的 chunk 数量"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态",
+            "default": "indexed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "indexed_chunks"
+        ],
+        "title": "PolicyIndexResponse",
+        "description": "索引完成后的返回结构。\n\n索引成功则 status=indexed；失败应由调用方返回正确 HTTP 错误，保持 chunked 状态，\n不要伪装成功。"
+      },
+      "PolicyParseResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态",
+            "default": "parsed"
+          },
+          "page_count": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Page Count",
+            "description": "总页数"
+          },
+          "total_characters": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Total Characters",
+            "description": "全文字符数合计"
+          },
+          "needs_ocr": {
+            "type": "boolean",
+            "title": "Needs Ocr",
+            "description": "原生文本不足，是否需要 OCR"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "page_count",
+          "total_characters",
+          "needs_ocr"
+        ],
+        "title": "PolicyParseResponse",
+        "description": "解析完成后的返回结构。\n\n扫描件同样返回解析成功（status=parsed），仅以 needs_ocr=true 标记需要 OCR 兜底。"
+      },
+      "PolicyRerankResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID（检索隔离范围）"
+          },
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "原始查询"
+          },
+          "top_k": {
+            "type": "integer",
+            "title": "Top K",
+            "description": "实际使用的 top_k（rerank 后）"
+          },
+          "candidate_k": {
+            "type": "integer",
+            "title": "Candidate K",
+            "description": "进入 reranker 的候选数量"
+          },
+          "reranker": {
+            "type": "string",
+            "title": "Reranker",
+            "description": "实际使用的 reranker provider 名称"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/RerankedResult"
+            },
+            "type": "array",
+            "title": "Results",
+            "description": "按 reranker_score 降序的重排结果"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "query",
+          "top_k",
+          "candidate_k",
+          "reranker",
+          "results"
+        ],
+        "title": "PolicyRerankResponse",
+        "description": "重排检索完成后的返回结构（hybrid_rerank 模式）。\n\n同时保留重排前（retrieval_*）与重排后（reranker_*）信号，便于前端展示「为什么这条被提前」。"
+      },
+      "PolicyRoles": {
+        "properties": {
+          "main_policyholder": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "main_insured": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "rider_insured": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "waived_contracts": {
+            "$ref": "#/components/schemas/SummaryFact"
+          }
+        },
+        "type": "object",
+        "title": "PolicyRoles",
+        "description": "主附险角色分开记录；角色规则不等于已确认个人姓名。"
+      },
+      "PolicySearchResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID（检索隔离范围）"
+          },
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "原始查询"
+          },
+          "top_k": {
+            "type": "integer",
+            "title": "Top K",
+            "description": "实际使用的 top_k"
+          },
+          "results": {
+            "items": {
+              "$ref": "#/components/schemas/RetrievalResult"
+            },
+            "type": "array",
+            "title": "Results",
+            "description": "按相似度降序的检索结果"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "query",
+          "top_k",
+          "results"
+        ],
+        "title": "PolicySearchResponse",
+        "description": "检索完成后的返回结构（dense / sparse / hybrid 模式）。"
+      },
+      "PolicyStatusResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "保单 ID"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "status"
+        ],
+        "title": "PolicyStatusResponse",
+        "description": "查询保单状态的返回结构。\n\n当前可能取值：\n    uploaded   已上传，尚未解析\n    parsed     已解析，原生文本充足\n    needs_ocr  已解析，原生文本不足，需要 OCR 兜底\n\n状态体系后续再扩展：parsing → indexed → ready / failed"
+      },
+      "PolicySummaryResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "summary_schema_version": {
+            "type": "integer",
+            "title": "Summary Schema Version"
+          },
+          "generated_at": {
+            "type": "string",
+            "title": "Generated At"
+          },
+          "basic_info": {
+            "$ref": "#/components/schemas/BasicInfo"
+          },
+          "payment": {
+            "$ref": "#/components/schemas/Payment"
+          },
+          "coverage_periods": {
+            "$ref": "#/components/schemas/CoveragePeriods"
+          },
+          "major_coverages": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryItem"
+            },
+            "type": "array",
+            "title": "Major Coverages"
+          },
+          "major_exclusions": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryItem"
+            },
+            "type": "array",
+            "title": "Major Exclusions"
+          },
+          "surrender": {
+            "$ref": "#/components/schemas/Surrender"
+          },
+          "attention_items": {
+            "items": {
+              "$ref": "#/components/schemas/AttentionItem"
+            },
+            "type": "array",
+            "title": "Attention Items"
+          },
+          "roles": {
+            "$ref": "#/components/schemas/PolicyRoles"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "summary_schema_version",
+          "generated_at",
+          "basic_info",
+          "payment",
+          "coverage_periods",
+          "major_coverages",
+          "major_exclusions",
+          "surrender",
+          "attention_items"
+        ],
+        "title": "PolicySummaryResponse",
+        "description": "GET /summary 响应（Flutter 无需任何保险逻辑即可渲染）。"
+      },
+      "PolicyUploadResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "系统生成的唯一保单 ID（UUID4）"
+          },
+          "original_filename": {
+            "type": "string",
+            "title": "Original Filename",
+            "description": "用户上传时的原始文件名"
+          },
+          "content_type": {
+            "type": "string",
+            "title": "Content Type",
+            "description": "上传时的 Content-Type"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "title": "Size Bytes",
+            "description": "文件字节数"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "description": "当前处理状态",
+            "default": "uploaded"
+          },
+          "insured_person": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/InsuredPersonInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_id",
+          "original_filename",
+          "content_type",
+          "size_bytes"
+        ],
+        "title": "PolicyUploadResponse",
+        "description": "上传成功后的返回结构。"
+      },
+      "RadarActionLevel": {
+        "type": "string",
+        "enum": [
+          "info",
+          "attention",
+          "check"
+        ],
+        "title": "RadarActionLevel"
+      },
+      "RadarActionResponse": {
+        "properties": {
+          "level": {
+            "$ref": "#/components/schemas/RadarActionLevel"
+          },
+          "guidance": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Guidance"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "level",
+          "guidance"
+        ],
+        "title": "RadarActionResponse"
+      },
+      "RadarAllegationStatus": {
+        "type": "string",
+        "enum": [
+          "unconfirmed",
+          "confirmed",
+          "refuted",
+          "not_applicable"
+        ],
+        "title": "RadarAllegationStatus"
+      },
+      "RadarClauseResponse": {
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "title": "Evidence Id"
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "page_start": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page Start"
+          },
+          "page_end": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page End"
+          },
+          "section_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section Title"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt"
+          },
+          "match_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Match Reason"
+          },
+          "relevance_reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Relevance Reason"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "chunk_id",
+          "page_start",
+          "page_end",
+          "section_title",
+          "excerpt",
+          "match_reason",
+          "relevance_reason"
+        ],
+        "title": "RadarClauseResponse"
+      },
+      "RadarEventDetailResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "event_type": {
+            "$ref": "#/components/schemas/RadarEventType"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Published At"
+          },
+          "relevance": {
+            "$ref": "#/components/schemas/RadarRelevanceResponse"
+          },
+          "matched_policies": {
+            "items": {
+              "$ref": "#/components/schemas/RadarMatchedPolicyResponse"
+            },
+            "type": "array",
+            "title": "Matched Policies"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/RadarSourceResponse"
+            },
+            "type": "array",
+            "title": "Sources"
+          },
+          "verification": {
+            "$ref": "#/components/schemas/RadarVerificationResponse"
+          },
+          "action": {
+            "$ref": "#/components/schemas/RadarActionResponse"
+          },
+          "user_state": {
+            "$ref": "#/components/schemas/RadarUserStateResponse"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "summary",
+          "event_type",
+          "published_at",
+          "relevance",
+          "matched_policies",
+          "sources",
+          "verification",
+          "action",
+          "user_state"
+        ],
+        "title": "RadarEventDetailResponse"
+      },
+      "RadarEventType": {
+        "type": "string",
+        "enum": [
+          "claim_dispute",
+          "regulation",
+          "company_notice",
+          "court_case",
+          "consumer_complaint",
+          "media_report"
+        ],
+        "title": "RadarEventType"
+      },
+      "RadarFeedCardResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "event_type": {
+            "$ref": "#/components/schemas/RadarEventType"
+          },
+          "published_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Published At"
+          },
+          "relevance": {
+            "$ref": "#/components/schemas/RadarRelevanceResponse"
+          },
+          "verification": {
+            "$ref": "#/components/schemas/RadarVerificationResponse"
+          },
+          "matched_policies": {
+            "items": {
+              "$ref": "#/components/schemas/RadarFeedPolicyResponse"
+            },
+            "type": "array",
+            "title": "Matched Policies"
+          },
+          "action": {
+            "$ref": "#/components/schemas/RadarActionResponse"
+          },
+          "user_state": {
+            "$ref": "#/components/schemas/RadarUserStateResponse"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "summary",
+          "event_type",
+          "published_at",
+          "relevance",
+          "verification",
+          "matched_policies",
+          "action",
+          "user_state"
+        ],
+        "title": "RadarFeedCardResponse"
+      },
+      "RadarFeedPageResponse": {
+        "properties": {
+          "tab": {
+            "type": "string",
+            "enum": [
+              "mine",
+              "industry"
+            ],
+            "title": "Tab"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/RadarFeedCardResponse"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "tab",
+          "items",
+          "next_cursor"
+        ],
+        "title": "RadarFeedPageResponse"
+      },
+      "RadarFeedPolicyResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "relevance_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Relevance Level"
+          },
+          "matched_topics": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Matched Topics"
+          },
+          "clauses": {
+            "items": {
+              "$ref": "#/components/schemas/RadarClauseResponse"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Clauses"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "policy_id",
+          "relevance_level",
+          "matched_topics",
+          "clauses"
+        ],
+        "title": "RadarFeedPolicyResponse"
+      },
+      "RadarInformationBasis": {
+        "type": "string",
+        "enum": [
+          "regulatory_finding",
+          "judicial_finding",
+          "consumer_allegation",
+          "company_statement",
+          "media_report",
+          "unconfirmed",
+          "unknown"
+        ],
+        "title": "RadarInformationBasis",
+        "description": "What kind of finding or allegation the event text actually describes.\n\nA verified source URL is insufficient to classify a complaint as a formal\nregulatory or judicial finding. The processor must also compare this value\nwith the original event type and content before storing model output."
+      },
+      "RadarMatchedPolicyResponse": {
+        "properties": {
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id"
+          },
+          "relevance_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Relevance Level"
+          },
+          "matched_topics": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Matched Topics"
+          },
+          "clauses": {
+            "items": {
+              "$ref": "#/components/schemas/RadarClauseResponse"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Clauses"
+          },
+          "match_status": {
+            "type": "string",
+            "const": "matched",
+            "title": "Match Status"
+          },
+          "explanation_status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "pending"
+            ],
+            "title": "Explanation Status"
+          },
+          "explanation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Explanation"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "policy_id",
+          "relevance_level",
+          "matched_topics",
+          "clauses",
+          "match_status",
+          "explanation_status",
+          "explanation",
+          "limitations"
+        ],
+        "title": "RadarMatchedPolicyResponse"
+      },
+      "RadarOverviewResponse": {
+        "properties": {
+          "radar_status": {
+            "type": "string",
+            "enum": [
+              "never_scanned",
+              "running",
+              "completed",
+              "partial_failed",
+              "failed"
+            ],
+            "title": "Radar Status"
+          },
+          "monitored_policy_count": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Monitored Policy Count"
+          },
+          "new_related_count": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "New Related Count"
+          },
+          "last_scanned_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Scanned At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "radar_status",
+          "monitored_policy_count",
+          "new_related_count",
+          "last_scanned_at"
+        ],
+        "title": "RadarOverviewResponse"
+      },
+      "RadarRelevanceResponse": {
+        "properties": {
+          "match_status": {
+            "anyOf": [
+              {
+                "type": "string",
+                "const": "matched"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Match Status"
+          },
+          "level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Level"
+          },
+          "explanation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Explanation"
+          },
+          "explanation_status": {
+            "type": "string",
+            "enum": [
+              "available",
+              "pending",
+              "not_applicable"
+            ],
+            "title": "Explanation Status"
+          },
+          "explanation_policy_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Explanation Policy Id"
+          },
+          "matched_topics": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Matched Topics"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "match_status",
+          "level",
+          "explanation",
+          "explanation_status",
+          "explanation_policy_id",
+          "matched_topics",
+          "limitations"
+        ],
+        "title": "RadarRelevanceResponse"
+      },
+      "RadarSourceResponse": {
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "title": "Source Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "url": {
+            "type": "string",
+            "maxLength": 2083,
+            "minLength": 1,
+            "format": "uri",
+            "title": "Url"
+          },
+          "source_type": {
+            "type": "string",
+            "title": "Source Type"
+          },
+          "verification_status": {
+            "$ref": "#/components/schemas/RadarSourceVerificationStatus"
+          },
+          "published_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Published At"
+          },
+          "is_primary": {
+            "type": "boolean",
+            "title": "Is Primary"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_id",
+          "name",
+          "url",
+          "source_type",
+          "verification_status",
+          "published_at",
+          "is_primary"
+        ],
+        "title": "RadarSourceResponse"
+      },
+      "RadarSourceVerificationStatus": {
+        "type": "string",
+        "enum": [
+          "unverified",
+          "source_verified",
+          "corroborated"
+        ],
+        "title": "RadarSourceVerificationStatus"
+      },
+      "RadarUserStatePatch": {
+        "properties": {
+          "is_read": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Is Read"
+          },
+          "is_saved": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Is Saved"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "RadarUserStatePatch"
+      },
+      "RadarUserStateResponse": {
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "title": "Event Id"
+          },
+          "is_read": {
+            "type": "boolean",
+            "title": "Is Read"
+          },
+          "is_saved": {
+            "type": "boolean",
+            "title": "Is Saved"
+          },
+          "updated_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Updated At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "event_id",
+          "is_read",
+          "is_saved",
+          "updated_at"
+        ],
+        "title": "RadarUserStateResponse"
+      },
+      "RadarVerificationResponse": {
+        "properties": {
+          "source_status": {
+            "$ref": "#/components/schemas/RadarSourceVerificationStatus"
+          },
+          "allegation_status": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RadarAllegationStatus"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "information_basis": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RadarInformationBasis"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "source_status",
+          "allegation_status",
+          "information_basis"
+        ],
+        "title": "RadarVerificationResponse"
+      },
+      "RerankedResult": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id",
+            "description": "命中的分块 ID"
+          },
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "所属保单 ID（用于数据隔离校验）"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "分块文本",
+            "default": ""
+          },
+          "page_start": {
+            "type": "integer",
+            "title": "Page Start",
+            "description": "起始页码",
+            "default": 0
+          },
+          "page_end": {
+            "type": "integer",
+            "title": "Page End",
+            "description": "结束页码",
+            "default": 0
+          },
+          "source_file": {
+            "type": "string",
+            "title": "Source File",
+            "description": "来源文件名",
+            "default": ""
+          },
+          "retrieval_score": {
+            "type": "number",
+            "title": "Retrieval Score",
+            "description": "重排前相似度分数（COSINE：越高越相似）"
+          },
+          "retrieval_rank": {
+            "type": "integer",
+            "title": "Retrieval Rank",
+            "description": "重排前的排序名次"
+          },
+          "reranker_score": {
+            "type": "number",
+            "title": "Reranker Score",
+            "description": "Cross-Encoder 相关性分数（越高越相关）"
+          },
+          "rerank_rank": {
+            "type": "integer",
+            "title": "Rerank Rank",
+            "description": "重排后的排序名次，1 为最相关"
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "policy_id",
+          "retrieval_score",
+          "retrieval_rank",
+          "reranker_score",
+          "rerank_rank"
+        ],
+        "title": "RerankedResult",
+        "description": "经过 Cross-Encoder Reranker 重排后的结果。\n\n同时保留「重排前」的检索信号（retrieval_score / retrieval_rank）与\n「重排后」的信号（reranker_score / rerank_rank），便于在报告里观察：\n    before: rank 7\n    after:  rank 1"
+      },
+      "RetrievalResult": {
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id",
+            "description": "命中的分块 ID"
+          },
+          "policy_id": {
+            "type": "string",
+            "title": "Policy Id",
+            "description": "所属保单 ID（用于数据隔离校验）"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "分块文本",
+            "default": ""
+          },
+          "page_start": {
+            "type": "integer",
+            "title": "Page Start",
+            "description": "起始页码",
+            "default": 0
+          },
+          "page_end": {
+            "type": "integer",
+            "title": "Page End",
+            "description": "结束页码",
+            "default": 0
+          },
+          "score": {
+            "type": "number",
+            "title": "Score",
+            "description": "相似度分数（COSINE：越高越相似）"
+          },
+          "rank": {
+            "type": "integer",
+            "title": "Rank",
+            "description": "排序名次，1 为最相似"
+          },
+          "source_file": {
+            "type": "string",
+            "title": "Source File",
+            "description": "来源文件名",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "chunk_id",
+          "policy_id",
+          "score",
+          "rank"
+        ],
+        "title": "RetrievalResult",
+        "description": "单条检索命中结果。\n\nscore 的语义由向量库度量决定：本项目使用 Milvus COSINE 度量，\n返回值为余弦相似度，**score 越高越相似**（范围约 [-1, 1]）。\nrank 由高到低排序，1 表示最相似。"
+      },
+      "SearchRequest": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query",
+            "description": "用户自然语言能力查询"
+          },
+          "top_k": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 50.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Top K",
+            "description": "返回条数（缺省用配置默认值）"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "dense",
+              "sparse",
+              "hybrid",
+              "hybrid_rerank"
+            ],
+            "title": "Mode",
+            "description": "检索模式：dense=纯向量；sparse=纯词权；hybrid=两路 RRF 融合；hybrid_rerank=hybrid Top10 + Cross-Encoder Reranker 重排到 TopK",
+            "default": "dense"
+          }
+        },
+        "type": "object",
+        "required": [
+          "query"
+        ],
+        "title": "SearchRequest",
+        "description": "检索请求体。\n\nmode 扩展于 Phase 7A/7B：dense / sparse / hybrid / hybrid_rerank。\n默认 \"dense\" 以保持 Phase 6 API 向后兼容（不支持 sparse/hybrid 的客户端不传即可）。"
+      },
+      "SessionResponse": {
+        "properties": {
+          "access_token": {
+            "type": "string",
+            "title": "Access Token"
+          },
+          "token_type": {
+            "type": "string",
+            "title": "Token Type",
+            "default": "bearer"
+          },
+          "user": {
+            "$ref": "#/components/schemas/UserResponse"
+          }
+        },
+        "type": "object",
+        "required": [
+          "access_token",
+          "user"
+        ],
+        "title": "SessionResponse"
+      },
+      "SourcePassage": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "page_start": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page Start"
+          },
+          "page_end": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page End"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title",
+            "default": ""
+          },
+          "related": {
+            "type": "boolean",
+            "title": "Related",
+            "default": false
+          },
+          "parent_title": {
+            "type": "string",
+            "title": "Parent Title",
+            "default": ""
+          },
+          "original_layout": {
+            "type": "boolean",
+            "title": "Original Layout",
+            "default": false
+          },
+          "layout_kind": {
+            "type": "string",
+            "title": "Layout Kind",
+            "default": "text"
+          },
+          "display_blocks": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Display Blocks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text",
+          "page_start",
+          "page_end"
+        ],
+        "title": "SourcePassage",
+        "description": "A contiguous, verbatim span on one parsed source page."
+      },
+      "SummaryCitation": {
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "title": "Evidence Id"
+          },
+          "page_start": {
+            "type": "integer",
+            "title": "Page Start"
+          },
+          "page_end": {
+            "type": "integer",
+            "title": "Page End"
+          },
+          "chunk_id": {
+            "type": "string",
+            "title": "Chunk Id"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt",
+            "default": ""
+          },
+          "source_status": {
+            "type": "string",
+            "title": "Source Status",
+            "default": "unavailable"
+          },
+          "source_passages": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Passages"
+          },
+          "source_context": {
+            "items": {
+              "$ref": "#/components/schemas/SourcePassage"
+            },
+            "type": "array",
+            "title": "Source Context"
+          },
+          "source_note": {
+            "type": "string",
+            "title": "Source Note",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "page_start",
+          "page_end",
+          "chunk_id",
+          "text"
+        ],
+        "title": "SummaryCitation",
+        "description": "单条合同引用（全部由后端从 EvidenceItem 映射）。"
+      },
+      "SummaryFact": {
+        "properties": {
+          "status": {
+            "$ref": "#/components/schemas/SummaryFactStatus"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation",
+            "default": ""
+          },
+          "citation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citation Ids"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "status"
+        ],
+        "title": "SummaryFact",
+        "description": "统一单值事实结构。\n\n- found：value 非空，且至少 1 条 citation。\n- not_found：value 必须为 None（禁止脑补），citation 可为空。\n- unclear：explanation 说明为何无法形成单一结论。\n- not_applicable：对该合同类型不适用。"
+      },
+      "SummaryFactStatus": {
+        "type": "string",
+        "enum": [
+          "found",
+          "not_found",
+          "unclear",
+          "not_applicable",
+          "missing_material",
+          "check_failed",
+          "conflict"
+        ],
+        "title": "SummaryFactStatus",
+        "description": "单值事实的状态。"
+      },
+      "SummaryItem": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "citation_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Citation Ids"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/SummaryCitation"
+            },
+            "type": "array",
+            "title": "Citations"
+          }
+        },
+        "type": "object",
+        "required": [
+          "title",
+          "summary"
+        ],
+        "title": "SummaryItem",
+        "description": "核心保障 / 核心免责条目。"
+      },
+      "Surrender": {
+        "properties": {
+          "rule": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "cash_value": {
+            "$ref": "#/components/schemas/SummaryFact"
+          },
+          "cooling_off_effect": {
+            "$ref": "#/components/schemas/SummaryFact"
+          }
+        },
+        "type": "object",
+        "required": [
+          "rule",
+          "cash_value",
+          "cooling_off_effect"
+        ],
+        "title": "Surrender"
+      },
+      "UserResponse": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "phone": {
+            "type": "string",
+            "title": "Phone"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "phone"
+        ],
+        "title": "UserResponse"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "VerifyRequest": {
+        "properties": {
+          "phone": {
+            "type": "string",
+            "title": "Phone"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^[0-9]{6}$",
+            "title": "Code"
+          }
+        },
+        "type": "object",
+        "required": [
+          "phone",
+          "code"
+        ],
+        "title": "VerifyRequest"
+      }
+    }
+  }
+}

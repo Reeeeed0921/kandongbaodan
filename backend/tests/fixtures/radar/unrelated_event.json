@@ -1,0 +1,18 @@
+{
+  "external_id": "mock_auto_002",
+  "title": "模拟机动车保险维修通知",
+  "content": "本事件仅用于测试，内容涉及机动车辆维修费用和道路救援，与重大疾病保险无关。",
+  "event_type": "company_notice",
+  "published_at": "2026-10-19T12:00:00+08:00",
+  "insurance_type": "auto",
+  "keywords": ["机动车保险", "道路救援"],
+  "sources": [
+    {
+      "name": "模拟车险测试来源",
+      "url": "https://example.com/mock-auto-002",
+      "source_type": "test",
+      "verification_status": "unverified"
+    }
+  ],
+  "is_test_data": true
+}

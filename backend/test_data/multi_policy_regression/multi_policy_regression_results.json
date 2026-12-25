@@ -1,0 +1,95 @@
+{
+  "phase": "Phase 9.5 Multi-Policy Regression",
+  "generated_at": "2026-09-28T21:40:00+08:00",
+  "scope_note": "目标非 benchmark 提升，而是验证当前 pipeline 对多公司/多险种/多版式真实公开保单的稳定性。未改算法/未调 chunk_size/未改 benchmark。",
+
+  "corpus": {
+    "total_pdfs": 6,
+    "companies": ["中国太平洋人寿", "中国人寿(×2)", "新华人寿", "泰康人寿", "中国平安"],
+    "product_types": {"重疾险": 4, "医疗险": 1, "年金险": 1},
+    "all_native_text": true,
+    "scanned_pdf_found": false,
+    "note": "官方条款均为原生文本 PDF，未找到扫描件样本（扫描型多见于历史/纸质扫描，官方电子条款基本为 native）。"
+  },
+
+  "ingestion": {
+    "upload_success": "6/6",
+    "parse_success": "6/6",
+    "chunk_success": "6/6",
+    "index_success": "6/6",
+    "needs_ocr_all_false": true,
+    "total_chunks": 255,
+    "entity_count_equals_chunk_count": "6/6",
+    "policy_isolation": "6/6 OK（跨 policy 检索无泄漏）",
+    "per_case_chunks": {
+      "cpic_jindian_rensheng": 77,
+      "chinalife_zhengbao_hezuo": 17,
+      "chinalife_kangning_xiangban": 77,
+      "nci_dawanqu_chongji": 23,
+      "taikang_anxin_gaoduan_yiliao": 48,
+      "pingan_henghuang_jinsheng_nianjin": 13
+    }
+  },
+
+  "retrieval": {
+    "total_questions": 18,
+    "dense": {
+      "completed": "18/18",
+      "hit@1": 0.611,
+      "hit@3": 0.889,
+      "hit@5": 0.944,
+      "mrr": 0.745,
+      "recall@5": 0.870
+    },
+    "hybrid_rerank": {
+      "completed": "12/18",
+      "timed_out": "6/18 (>180s, taikang×3 + pingan×3)",
+      "hit@1": 0.75,
+      "hit@3": 0.917,
+      "hit@5": 0.917,
+      "mrr": 0.806,
+      "recall@5": 0.847,
+      "note": "reranker 完成 12 题中 11 命中；1 题(cpic-Q2) dense rank1 被 reranker 降出 top5。6 题超时为 CPU 上 bge-reranker-v2-m3 延迟问题。"
+    },
+    "per_policy_dense_hit@5": {
+      "cpic": "3/3",
+      "chinalife_9p": "3/3",
+      "chinalife_41p": "2/3",
+      "nci": "3/3",
+      "taikang": "3/3",
+      "pingan": "3/3"
+    },
+    "worst_case": "chinalife_41p-Q3（基本保险金额）dense 未命中（anchor 定位偏弱，为 gold 精度问题而非检索系统问题）"
+  },
+
+  "rag": {
+    "status": "BLOCKED",
+    "reason": "缺少 DEEPSEEK_API_KEY（无 .env、无环境变量）。6 次真实 DeepSeek 调用与 citation 人工核查无法执行。"
+  },
+
+  "flutter": {
+    "status": "PENDING",
+    "reason": "需在 iOS Simulator 手动点选 2 份（native 短/复杂长）。上一阶段已验证 file_selector 上传链路端到端可用。"
+  },
+
+  "key_findings": [
+    "upload/parse/chunk/index 六份全部 200，无中文文件名/空格/括号/大小导致的失败。",
+    "6 份官方条款全部为原生文本，needs_ocr 全 false（符合预期）。",
+    "policy isolation 完全正确，跨保单检索无泄漏。",
+    "dense 检索对多公司多险种泛化良好（Hit@5=0.944），未见对 pingan_1810 的明显 overfitting。",
+    "cross-encoder reranker 是瓶颈：CPU 上 6/18 超时(>180s)，且 1 题(cpic-Q2) dense rank1 被错误降权出 top5。",
+    "chinalife_41p（康宁相伴利益条款）无「犹豫期」章节——该内容在单独的《基本条款》文档，不在本 PDF 内（属数据边界，非系统缺陷）。"
+  ],
+
+  "failure_classification": {
+    "upload": 0,
+    "parser": 0,
+    "ocr": 0,
+    "chunk": 0,
+    "table": "未专项实测（见 report 表格观察节）",
+    "retrieval": 1,
+    "reranking": "6 超时 + 1 降权",
+    "generation": "BLOCKED(无 key)",
+    "citation": "BLOCKED(无 key)"
+  }
+}

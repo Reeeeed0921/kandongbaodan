@@ -1,0 +1,24 @@
+{
+  "name": "看懂保单",
+  "short_name": "看懂保单",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F8FB",
+  "theme_color": "#168BFF",
+  "description": "查看保单摘要、核对合同依据、询问保障条款。",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/kdbd-192-v3e864df11ddf.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/kdbd-512-v3e864df11ddf.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Generated local Python installations and environments
+.local/
+# Bundled offline binaries; keep manifests, locks, source and license records
+runtime/archives/*.tar.gz
+runtime/wheels/
+runtime/native/arm64/
+runtime/native/x86_64/
+runtime/native/current
+# Backend credentials, model weights, caches and business data
+backend/.env
+backend/models/
+backend/paddle_cache/
+backend/model_cache/
+backend/data/
+# Frontend generated files (the handoff still includes build/web)
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+# Tool and system caches
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+
+# Generated frontend bundle for navigation icon deployment
+icon/navigation/package/*.tar.gz

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-16",
+  "backend_tests_passed": 88,
+  "frontend_tests_passed": 170,
+  "frontend_tests_skipped": 1,
+  "targeted_static_analysis": "No issues found",
+  "web_release_files_hash_verified": 45,
+  "live": {
+    "saved_unique_sources": 3,
+    "ready_materials_checked": 3,
+    "source_policy_pairs_checked": 9,
+    "matched": 0,
+    "insufficient": 8,
+    "not_matched": 1,
+    "failed": 0,
+    "discovery_provider_request_counts_unchanged": true,
+    "public_events_unchanged": true,
+    "payment_receipts_unchanged": true,
+    "browser_main_and_detail_verified": true
+  },
+  "positive_match_verification": "isolated synthetic fixtures only",
+  "limits": "Conservative clause association; old cached sources use bounded lexical extraction and can miss semantic paraphrases. No risk or claim outcome is inferred."
+}

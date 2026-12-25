@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "external_id": "radar_synthetic_claim_001",
+      "title": "模拟重大疾病定义与理赔条件争议",
+      "content": "测试数据：一名消费者称恶性肿瘤诊断材料与重大疾病保险合同定义存在争议。该说法仅为模拟投诉，未经监管或司法确认；请核对重大疾病定义和理赔条件。",
+      "event_type": "consumer_complaint",
+      "published_at": "2026-10-20T10:00:00+08:00",
+      "insurance_type": "critical_illness",
+      "keywords": ["恶性肿瘤", "重大疾病", "理赔条件"],
+      "sources": [
+        {
+          "name": "Radar 合成测试来源",
+          "url": "https://example.com/radar-synthetic-claim-001",
+          "source_type": "test",
+          "verification_status": "unverified"
+        }
+      ],
+      "is_test_data": true,
+      "allegation_status": "unconfirmed"
+    },
+    {
+      "external_id": "radar_synthetic_auto_002",
+      "title": "模拟机动车道路救援责任争议",
+      "content": "测试数据：一名消费者讨论机动车保险道路救援责任是否适用。该说法仅为模拟投诉，未经监管或司法确认。",
+      "event_type": "consumer_complaint",
+      "published_at": "2026-10-19T10:00:00+08:00",
+      "insurance_type": "auto",
+      "keywords": ["机动车", "道路救援"],
+      "sources": [
+        {
+          "name": "Radar 合成测试来源",
+          "url": "https://example.com/radar-synthetic-auto-002",
+          "source_type": "test",
+          "verification_status": "unverified"
+        }
+      ],
+      "is_test_data": true,
+      "allegation_status": "unconfirmed"
+    }
+  ]
+}

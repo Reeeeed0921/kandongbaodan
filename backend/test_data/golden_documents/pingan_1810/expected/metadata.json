@@ -1,0 +1,41 @@
+{
+  "document_id": "pingan_1810",
+  "company": "中国平安人寿保险股份有限公司",
+  "product_name": "平安附加重疾豁免保险费（A）重大疾病保险",
+  "plan_code": "1810",
+  "version_no": "1810-1",
+  "document_type": "insurance_clause",
+  "source": "official_public_document",
+  "source_url": "https://life.pingan.com/ilife-home/product/getPlanClausePdf?attachmentType=1&planCode=1810&versionNo=1810-1",
+  "is_public_official": true,
+  "is_third_party_repost": false,
+  "original_filename": "pingan_1810_original.pdf",
+  "download_date": "2026-09-17",
+  "expected_page_count": 33,
+  "sha256": "100163c23510dd9d23e903e6e339675b7ae3561b95deb382b52272d231820f2f",
+  "allow_regenerate_derived": true,
+  "derived_spec": {
+    "scanned_pages": [
+      3,
+      4,
+      5
+    ],
+    "scanned_dpi": 200,
+    "mixed_layout": [
+      [
+        "native",
+        3
+      ],
+      [
+        "scanned",
+        5
+      ],
+      [
+        "native",
+        6
+      ]
+    ],
+    "mixed_dpi": 200
+  },
+  "note": "expected_page_count 取自真实文件实读数；若官方更新条款导致页数变化，以真实 PDF 为准并更新此值。"
+}

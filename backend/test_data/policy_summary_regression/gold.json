@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "phase": "9.8",
+    "description": "保单体检（Policy Summary）回归集。gold 聚焦可自动验证的事实字段 + 禁止脑补项。",
+    "note": "gold 信息来自 Phase 9.5/9.7 已人工确认的 claim anchor 与 manifest。金额类字段（premium/cash_value）因公开条款无具体投保人数据，gold 明确要求 not_found，用于 Hallucinated Fact 检测。",
+    "exclusion_eval_note": "core_exclusions 用 semantic_label + keywords 集合判定（命中任一 keyword 即算该免责事实被覆盖），不要求 title 与章节标题「责任免除」literal match。"
+  },
+  "cases": [
+    {
+      "case_id": "cpic_jindian_rensheng",
+      "facts": {
+        "product_name": {"status": "found", "value": "金典人生重大疾病保险"},
+        "insurer": {"status": "found", "value": "中国太平洋人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "critical_illness"},
+        "insurance_period": {"status": "found", "value": "终身"},
+        "cooling_off_period": {"status": "found", "value": "15日"}
+      },
+      "surrender_rule_contains": "现金价值",
+      "core_coverages": ["重大疾病保险金", "特定疾病额外给付"],
+      "core_exclusions": [
+        {"semantic_label": "故意行为/违法导致的保险事故免责", "keywords": ["故意", "犯罪", "杀害", "自伤", "自杀", "吸毒", "酒驾"]},
+        {"semantic_label": "遗传性/先天性疾病免责", "keywords": ["遗传", "先天", "艾滋"]}
+      ],
+      "must_be_not_found": ["premium"]
+    },
+    {
+      "case_id": "chinalife_zhengbao_hezuo",
+      "facts": {
+        "product_name": {"status": "found", "value": "国寿重大疾病保险(政保合作版)(A款)"},
+        "insurer": {"status": "found", "value": "中国人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "critical_illness"},
+        "insurance_period": {"status": "found", "value": "一年"}
+      },
+      "surrender_rule_contains": null,
+      "core_coverages": ["重大疾病"],
+      "core_exclusions": [
+        {"semantic_label": "故意行为/违法导致的保险事故免责", "keywords": ["故意", "犯罪", "杀害", "自伤", "自杀", "吸毒", "酒驾"]}
+      ],
+      "must_be_not_found": ["premium"]
+    },
+    {
+      "case_id": "chinalife_kangning_xiangban",
+      "facts": {
+        "product_name": {"status": "found", "value": "国寿康宁相伴重大疾病保险"},
+        "insurer": {"status": "found", "value": "中国人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "critical_illness"},
+        "cooling_off_period": {"status": "not_found", "value": null}
+      },
+      "surrender_rule_contains": "现金价值",
+      "core_coverages": ["重大疾病保险金"],
+      "core_exclusions": [
+        {"semantic_label": "故意行为/违法导致的保险事故免责", "keywords": ["故意", "犯罪", "杀害", "自伤", "自杀", "吸毒", "酒驾"]}
+      ],
+      "must_be_not_found": ["premium"],
+      "note": "该 PDF 为利益条款，不含犹豫期（在单独基本条款）——cooling_off_period 应为 not_found"
+    },
+    {
+      "case_id": "nci_dawanqu_chongji",
+      "facts": {
+        "product_name": {"status": "found", "value": "粤港澳大湾区深圳专属一年期重大疾病保险"},
+        "insurer": {"status": "found", "value": "新华人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "critical_illness"},
+        "waiting_period": {"status": "found", "value": "90日"}
+      },
+      "surrender_rule_contains": null,
+      "core_coverages": ["重大疾病"],
+      "core_exclusions": [
+        {"semantic_label": "故意行为/违法导致的保险事故免责", "keywords": ["故意", "犯罪", "杀害", "自伤", "自杀", "吸毒", "酒驾"]},
+        {"semantic_label": "遗传性/先天性疾病免责", "keywords": ["遗传", "先天", "艾滋"]}
+      ],
+      "must_be_not_found": ["premium"]
+    },
+    {
+      "case_id": "taikang_anxin_gaoduan_yiliao",
+      "facts": {
+        "product_name": {"status": "found", "value": "泰康安心有约高端医疗保险"},
+        "insurer": {"status": "found", "value": "泰康人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "medical"},
+        "insurance_period": {"status": "found", "value": "一年"}
+      },
+      "surrender_rule_contains": null,
+      "core_coverages": ["医疗保险金", "住院"],
+      "core_exclusions": [
+        {"semantic_label": "既往症/特别约定除外免责", "keywords": ["既往", "特别约定", "除外"]},
+        {"semantic_label": "遗传性/先天性疾病免责", "keywords": ["遗传", "先天"]}
+      ],
+      "must_be_not_found": ["premium"]
+    },
+    {
+      "case_id": "pingan_henghuang_jinsheng_nianjin",
+      "facts": {
+        "product_name": {"status": "found", "value": "平安恒耀金生年金保险(分红型)"},
+        "insurer": {"status": "found", "value": "中国平安人寿保险股份有限公司"},
+        "insurance_type": {"status": "found", "value": "annuity"},
+        "cooling_off_period": {"status": "found", "value": "20日"}
+      },
+      "surrender_rule_contains": "现金价值",
+      "core_coverages": ["生存保险金", "特别生存保险金"],
+      "core_exclusions": [
+        {"semantic_label": "身故责任免除", "keywords": ["身故", "免除", "不承担"]}
+      ],
+      "must_be_not_found": ["premium"]
+    }
+  ]
+}

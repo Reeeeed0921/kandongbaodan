@@ -1,0 +1,18 @@
+{
+  "external_id": "mock_claim_001",
+  "title": "模拟重大疾病保险理赔争议",
+  "content": "本事件为测试数据，涉及重大疾病定义条款的争议。相关指控尚未确认。",
+  "event_type": "claim_dispute",
+  "published_at": "2026-10-20T08:00:00+08:00",
+  "insurance_type": "critical_illness",
+  "keywords": ["重大疾病", "理赔条件"],
+  "sources": [
+    {
+      "name": "模拟测试来源",
+      "url": "https://example.com/mock-001",
+      "source_type": "test",
+      "verification_status": "unverified"
+    }
+  ],
+  "is_test_data": true
+}

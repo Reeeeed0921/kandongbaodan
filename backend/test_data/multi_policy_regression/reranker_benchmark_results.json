@@ -1,0 +1,894 @@
+{
+  "A_dense": {
+    "n": 18,
+    "hit@1": 0.611,
+    "hit@3": 0.889,
+    "hit@5": 0.944,
+    "mrr": 0.745,
+    "recall@5": 0.87
+  },
+  "B_local": {
+    "n": 18,
+    "hit@1": 0.778,
+    "hit@3": 0.944,
+    "hit@5": 0.944,
+    "mrr": 0.843,
+    "recall@5": 0.87
+  },
+  "C_cloud": {
+    "n": 18,
+    "hit@1": 0.667,
+    "hit@3": 0.944,
+    "hit@5": 0.944,
+    "mrr": 0.796,
+    "recall@5": 0.898
+  },
+  "cloud_latency": {
+    "avg": 0.919,
+    "p50": 0.893,
+    "p95": 1.259,
+    "max": 1.259,
+    "min": 0.798
+  },
+  "cloud_observability": {
+    "api_key_present": true,
+    "fallback_count": 0,
+    "call_count": 18,
+    "http_error_count": 0,
+    "timeout_count": 0
+  },
+  "per_policy": {
+    "cpic": {
+      "product": "中国太平洋人寿 · 金典人生重大疾病保险",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.833,
+        "recall@5": 1.0
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 0.667,
+        "hit@5": 0.667,
+        "mrr": 0.667,
+        "recall@5": 0.667
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 0.667,
+        "hit@5": 0.667,
+        "mrr": 0.667,
+        "recall@5": 0.667
+      }
+    },
+    "chinalife_9p": {
+      "product": "中国人寿 · 国寿重大疾病保险(政保合作版)(A款)",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 0.667,
+        "hit@5": 1.0,
+        "mrr": 0.75,
+        "recall@5": 1.0
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "recall@5": 1.0
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.833,
+        "recall@5": 1.0
+      }
+    },
+    "chinalife_41p": {
+      "product": "中国人寿 · 国寿康宁相伴重大疾病保险",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 0.333,
+        "hit@3": 0.667,
+        "hit@5": 0.667,
+        "mrr": 0.5,
+        "recall@5": 0.556
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.778,
+        "recall@5": 0.889
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.833,
+        "recall@5": 0.889
+      }
+    },
+    "nci": {
+      "product": "新华人寿 · 粤港澳大湾区深圳专属一年期重大疾病保险",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 0.333,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.611,
+        "recall@5": 0.833
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.778,
+        "recall@5": 0.833
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 0.333,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.611,
+        "recall@5": 1.0
+      }
+    },
+    "taikang": {
+      "product": "泰康人寿 · 安心有约高端医疗保险",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "recall@5": 1.0
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "recall@5": 0.833
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 1.0,
+        "recall@5": 0.833
+      }
+    },
+    "pingan": {
+      "product": "中国平安 · 恒耀金生年金保险(分红型)",
+      "A_dense": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.778,
+        "recall@5": 0.833
+      },
+      "B_local": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.833,
+        "recall@5": 1.0
+      },
+      "C_cloud": {
+        "n": 3,
+        "hit@1": 0.667,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr": 0.833,
+        "recall@5": 1.0
+      }
+    }
+  },
+  "tracked_queries": {
+    "cpic-Q2": {
+      "note": "dense rank1 被 local 降权",
+      "A_dense_rank": 1,
+      "B_local_rank": null,
+      "C_cloud_rank": null,
+      "C_fallback": false,
+      "C_latency_s": 1.013
+    },
+    "tk-Q1": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 1,
+      "B_local_rank": 1,
+      "C_cloud_rank": 1,
+      "C_fallback": false,
+      "C_latency_s": 0.842
+    },
+    "tk-Q2": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 1,
+      "B_local_rank": 1,
+      "C_cloud_rank": 1,
+      "C_fallback": false,
+      "C_latency_s": 0.836
+    },
+    "tk-Q3": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 1,
+      "B_local_rank": 1,
+      "C_cloud_rank": 1,
+      "C_fallback": false,
+      "C_latency_s": 0.895
+    },
+    "pa-Q1": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 1,
+      "B_local_rank": 2,
+      "C_cloud_rank": 2,
+      "C_fallback": false,
+      "C_latency_s": 0.889
+    },
+    "pa-Q2": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 1,
+      "B_local_rank": 1,
+      "C_cloud_rank": 1,
+      "C_fallback": false,
+      "C_latency_s": 1.259
+    },
+    "pa-Q3": {
+      "note": "Phase9.5 local 超时题",
+      "A_dense_rank": 3,
+      "B_local_rank": 1,
+      "C_cloud_rank": 1,
+      "C_fallback": false,
+      "C_latency_s": 0.893
+    }
+  },
+  "rows": [
+    {
+      "qid": "cpic-Q1",
+      "policy": "cpic",
+      "query": "犹豫期是多少天？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "B_local_latency_s": 12.294,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.798,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cpic-Q2",
+      "policy": "cpic",
+      "query": "这份保险一份要多少钱？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.768,
+      "B_local": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "recall@5": 0.0,
+        "first_rank": null
+      },
+      "C_cloud_latency_s": 1.013,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "recall@5": 0.0,
+        "first_rank": null
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cpic-Q3",
+      "policy": "cpic",
+      "query": "得了特定疾病，除了重疾金之外还能额外赔多少？",
+      "gold": 3,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.732,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.808,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl9p-Q1",
+      "policy": "chinalife_9p",
+      "query": "这份保险的保险期间是多久？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.906,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.858,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl9p-Q2",
+      "policy": "chinalife_9p",
+      "query": "今年到期了，明年还能接着保吗？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "mrr": 0.25,
+        "recall@5": 1.0,
+        "first_rank": 4
+      },
+      "B_local_latency_s": 6.558,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.854,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl9p-Q3",
+      "policy": "chinalife_9p",
+      "query": "这份保险一共保多少种重大疾病？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 7.134,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.92,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl41-Q1",
+      "policy": "chinalife_41p",
+      "query": "这份保险一共保多少种重大疾病？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "B_local_latency_s": 6.581,
+      "B_local": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.3333,
+        "recall@5": 1.0,
+        "first_rank": 3
+      },
+      "C_cloud_latency_s": 1.115,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl41-Q2",
+      "policy": "chinalife_41p",
+      "query": "确诊重疾之后，保险公司怎么给钱？",
+      "gold": 6,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 0.6667,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.728,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 0.6667,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.826,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 0.6667,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "cl41-Q3",
+      "policy": "chinalife_41p",
+      "query": "基本保险金额是怎么确定的？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "mrr": 0.0,
+        "recall@5": 0.0,
+        "first_rank": null
+      },
+      "B_local_latency_s": 6.888,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.873,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "nci-Q1",
+      "policy": "nci",
+      "query": "这份保险的等待期是多少天？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.662,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.939,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "nci-Q2",
+      "policy": "nci",
+      "query": "刚买没多久就查出重疾，能赔吗？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.3333,
+        "recall@5": 1.0,
+        "first_rank": 3
+      },
+      "B_local_latency_s": 6.735,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.894,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "nci-Q3",
+      "policy": "nci",
+      "query": "哪些情况下保险公司不赔？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 0.5,
+        "first_rank": 2
+      },
+      "B_local_latency_s": 6.908,
+      "B_local": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.3333,
+        "recall@5": 0.5,
+        "first_rank": 3
+      },
+      "C_cloud_latency_s": 1.028,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.3333,
+        "recall@5": 1.0,
+        "first_rank": 3
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "tk-Q1",
+      "policy": "taikang",
+      "query": "这份医疗险的保险期间是多久？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 7.572,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 0.5,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.842,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 0.5,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "tk-Q2",
+      "policy": "taikang",
+      "query": "今年到期了，明年还能续保吗？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.981,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.836,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "tk-Q3",
+      "policy": "taikang",
+      "query": "什么是预授权？哪些治疗需要先申请预授权？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.919,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.895,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "pa-Q1",
+      "policy": "pingan",
+      "query": "这份年金的犹豫期是多久？",
+      "gold": 1,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 6.707,
+      "B_local": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "C_cloud_latency_s": 0.889,
+      "C_cloud": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.5,
+        "recall@5": 1.0,
+        "first_rank": 2
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "pa-Q2",
+      "policy": "pingan",
+      "query": "买了之后每年能领到多少钱？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "B_local_latency_s": 7.034,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 1.259,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    },
+    {
+      "qid": "pa-Q3",
+      "policy": "pingan",
+      "query": "特别生存保险金是多少？什么时候能领？",
+      "gold": 2,
+      "A_dense": {
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 0.3333,
+        "recall@5": 0.5,
+        "first_rank": 3
+      },
+      "B_local_latency_s": 6.908,
+      "B_local": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_cloud_latency_s": 0.893,
+      "C_cloud": {
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "mrr": 1.0,
+        "recall@5": 1.0,
+        "first_rank": 1
+      },
+      "C_fallback": false,
+      "C_last_error": null,
+      "C_http_status": 200
+    }
+  ]
+}

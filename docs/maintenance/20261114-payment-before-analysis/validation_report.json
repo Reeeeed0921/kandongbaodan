@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-14",
+  "flow": [
+    "confirm_materials",
+    "upload",
+    "confirm_payment",
+    "start_analysis",
+    "view_results"
+  ],
+  "backend_tests": {
+    "passed": 217,
+    "skipped": 1,
+    "skipped_reason": "Real OCR smoke was not enabled.",
+    "isolated_data_and_fake_gateway": true
+  },
+  "frontend_tests": {
+    "passed": 139,
+    "skipped": 1,
+    "skipped_reason": "External summary sample was not provided.",
+    "payment_targeted_after_browser_fix": 9,
+    "browser_dom_regression": 7,
+    "static_analysis": "passed"
+  },
+  "web_build": {
+    "files": 45,
+    "api_base": "http://127.0.0.1:8001",
+    "auth_mock_enabled": true,
+    "source_matches_build_copy": true,
+    "delivered_files_match_build_hashes": true
+  },
+  "live_checks": {
+    "synthetic_fixture_upload": "uploaded",
+    "payment_required": true,
+    "analysis_before_payment": {
+      "analyze": 402,
+      "retry": 402,
+      "parse": 402,
+      "chunk": 402,
+      "index": 402,
+      "summary": 402
+    },
+    "no_auto_analysis": true,
+    "checkout_creation_does_not_grant_analysis": true,
+    "pending_payment_page": true,
+    "manual_query_does_not_fake_payment": true,
+    "later_payment_preserves_policy": true,
+    "resume_original_policy": true,
+    "official_sandbox_checkout_navigation": true
+  },
+  "boundaries": {
+    "sandbox_only": true,
+    "actual_payment_submitted": false,
+    "actual_ai_calls": false,
+    "formal_merchant_onboarding_completed": false,
+    "production_price_configured": false
+  },
+  "evidence": {
+    "private_live_result": ".local/payment-flow-smoke.json",
+    "screenshot": ".local/payment-before-analysis.png"
+  }
+}

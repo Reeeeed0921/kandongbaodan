@@ -1,0 +1,43 @@
+{
+  "local_tests_passed": 111,
+  "test_files": [
+    "test_security_hardening.py",
+    "test_rate_limits.py",
+    "test_auth.py",
+    "test_password_auth.py",
+    "test_policies.py",
+    "test_payments.py",
+    "test_analysis_payment.py",
+    "test_membership_api.py",
+    "test_membership_audit.py",
+    "test_api_retrieval.py"
+  ],
+  "deployment_patch_dry_run": "passed against local baseline copies",
+  "server_deployed": true,
+  "nginx_runtime_validation": "nginx -t passed; reload completed",
+  "server_backup": "/opt/kandongbaodan/backups/security-20261124T150632Z",
+  "services": [
+    "nginx active",
+    "kandongbaodan active"
+  ],
+  "public_probes": {
+    "/": 200,
+    "/api/v1/health": 200,
+    "/api/v1/auth/me": 401
+  },
+  "nginx_ip_burst_probe": {
+    "total": 100,
+    "200": 62,
+    "429": 38
+  },
+  "nginx_shared_upload_probe": {
+    "total": 8,
+    "401": 3,
+    "429": 5
+  },
+  "production_effective_limits_confirmed": true,
+  "real_sms_sent_in_verification": 0,
+  "production_documents_created_in_verification": 0,
+  "payments_created_in_verification": 0,
+  "candidate_smoke": "passed health, headers, error redaction, atomic concurrent quotas, upload shared limit"
+}
